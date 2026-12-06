@@ -1,0 +1,199 @@
+{
+ "wake": {
+  "super": [
+   "super_rush"
+  ],
+  "reversal": [
+   "special_anti_air"
+  ],
+  "backstep": "step_back"
+ },
+ "antiAir": [
+  "special_anti_air"
+ ],
+ "air": [
+  "jump_kick",
+  "jump_punch"
+ ],
+ "oki": {
+  "low": "crouch_kick",
+  "mid": "kick_forward",
+  "meaty": "kick_near"
+ },
+ "neutral": {
+  "far": [
+   {
+    "do": "walkF",
+    "w": 400
+   },
+   {
+    "do": "stepF",
+    "w": 150,
+    "by": "aggro"
+   },
+   {
+    "do": "guardC",
+    "w": 100
+   },
+   {
+    "do": "idle",
+    "w": 70
+   },
+   {
+    "do": "walkB",
+    "w": 40
+   },
+   {
+    "route": [
+     "special_spin",
+     "special_push"
+    ],
+    "w": 150,
+    "by": "zoning"
+   },
+   {
+    "do": "jumpF",
+    "w": 60,
+    "by": "jumpy"
+   },
+   {
+    "do": "sjumpF",
+    "w": 50,
+    "by": "jumpy"
+   },
+   {
+    "atk": "special_rush",
+    "w": 15,
+    "by": "aggro",
+    "reach": "lt"
+   }
+  ],
+  "mid": [
+   {
+    "do": "walkF",
+    "w": 180
+   },
+   {
+    "do": "walkB",
+    "w": 120
+   },
+   {
+    "do": "guardC",
+    "w": 180
+   },
+   {
+    "do": "idle",
+    "w": 60
+   },
+   {
+    "do": "stepF",
+    "w": 50
+   },
+   {
+    "atk": "punch_far",
+    "w": 130,
+    "by": "aggro",
+    "reach": "le"
+   },
+   {
+    "atk": "kick_far",
+    "w": 110,
+    "by": "aggro",
+    "reach": "le"
+   },
+   {
+    "atk": "crouch_punch",
+    "w": 70,
+    "by": "aggro",
+    "reach": "le"
+   },
+   {
+    "route": [
+     "special_spin",
+     "special_push"
+    ],
+    "w": 40,
+    "by": "zoning"
+   },
+   {
+    "do": "jumpF",
+    "w": 80,
+    "by": "jumpy"
+   },
+   {
+    "atk": "special_rush",
+    "w": 25,
+    "by": "aggro"
+   }
+  ],
+  "near": [
+   {
+    "do": "guardC",
+    "w": 220
+   },
+   {
+    "do": "walkB",
+    "w": 60
+   },
+   {
+    "do": "stepB",
+    "w": 50
+   },
+   {
+    "do": "idle",
+    "w": 40
+   },
+   {
+    "atk": "crouch_kick",
+    "w": 150,
+    "by": "aggro"
+   },
+   {
+    "atk": "punch_near",
+    "w": 120,
+    "by": "aggro",
+    "near": "p"
+   },
+   {
+    "atk": "kick_near",
+    "w": 110,
+    "by": "aggro",
+    "near": "k"
+   },
+   {
+    "atk": "throw",
+    "w": 150,
+    "by": "aggro",
+    "maxGap": 40,
+    "notDown": true
+   },
+   {
+    "atk": "leap",
+    "w": 50,
+    "by": "aggro",
+    "maxGap": 60,
+    "notDown": true
+   },
+   {
+    "atk": "kick_forward",
+    "w": 60,
+    "by": "aggro"
+   },
+   {
+    "atk": "special_spin",
+    "w": 30,
+    "by": "aggro"
+   },
+   {
+    "do": "jumpB",
+    "w": 30,
+    "by": "jumpy"
+   },
+   {
+    "do": "jumpN",
+    "w": 20,
+    "by": "jumpy"
+   }
+  ]
+ }
+}

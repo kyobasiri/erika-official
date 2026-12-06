@@ -1,0 +1,172 @@
+[
+  {
+    "level": 1,
+    "title": "飛び込みから傘突",
+    "hint": "前ジャンプの落ち際に P。着地して近P、当たったらすぐ S",
+    "setup": {
+      "gap": 300
+    },
+    "steps": [
+      {
+        "move": "jump_punch",
+        "label": "ジャンプP",
+        "cmd": "ジャンプ中に P"
+      },
+      {
+        "move": "punch_near",
+        "label": "近P",
+        "cmd": "P（近くで）"
+      },
+      {
+        "move": "umbrella_thrust",
+        "label": "傘突",
+        "cmd": "S"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "title": "傘刺しから EX傘上げ",
+    "hint": "傘刺しで崩したら近P→もう一度P。2段目が当たったらすぐ 2+K+S",
+    "setup": {
+      "meter": 500
+    },
+    "steps": [
+      {
+        "move": "umbrella_stab",
+        "label": "傘刺し",
+        "cmd": "6+S"
+      },
+      {
+        "move": "punch_near",
+        "label": "近P",
+        "cmd": "P（近くで）"
+      },
+      {
+        "move": "punch_near_2",
+        "label": "近P 2段目",
+        "cmd": "P"
+      },
+      {
+        "move": "umbrella_rise_2",
+        "label": "EX傘上げ",
+        "cmd": "2+K+S"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "title": "EX傘浮遊から傘一閃",
+    "hint": "前ジャンプの落ち際に 2+K+S（EX傘浮遊）。着地したら、相手が落ちてくるのを待って 2+S。当たったらすぐ S、当たったらすぐ 6+P+S",
+    "setup": {
+      "meter": 1500
+    },
+    "steps": [
+      {
+        "move": "umbrella_float_2",
+        "label": "EX傘浮遊",
+        "cmd": "ジャンプ中に 2+K+S"
+      },
+      {
+        "move": "umbrella_rise",
+        "label": "傘上げ",
+        "cmd": "2+S",
+        "wait": 42
+      },
+      {
+        "move": "umbrella_thrust",
+        "label": "傘突",
+        "cmd": "S"
+      },
+      {
+        "move": "umbrella_slash",
+        "label": "傘一閃",
+        "cmd": "6+P+S"
+      }
+    ]
+  },
+  {
+    "level": 4,
+    "title": "画面端：EX2回から傘一閃",
+    "hint": "画面端限定。近Kから EX傘突（K+S）、浮いた相手に EX傘上げ。キャンセルせず、相手が落ちてくるのを少し待ってから 6+P+S",
+    "setup": {
+      "meter": 2000,
+      "corner": true
+    },
+    "steps": [
+      {
+        "move": "umbrella_stab",
+        "label": "傘刺し",
+        "cmd": "6+S"
+      },
+      {
+        "move": "kick_near",
+        "label": "近K",
+        "cmd": "K（近くで）"
+      },
+      {
+        "move": "umbrella_thrust_2",
+        "label": "EX傘突",
+        "cmd": "K+S"
+      },
+      {
+        "move": "umbrella_rise_2",
+        "label": "EX傘上げ",
+        "cmd": "2+K+S"
+      },
+      {
+        "move": "umbrella_slash",
+        "label": "傘一閃",
+        "cmd": "6+P+S",
+        "wait": 32
+      }
+    ]
+  },
+  {
+    "level": 5,
+    "title": "溜め傘突からMAXまで",
+    "hint": "近Kから S を押しっぱなしにして溜め（段階1）で放す。2K→傘突→傘一閃→MAX",
+    "setup": {
+      "meter": 3000,
+      "maxIn": true
+    },
+    "steps": [
+      {
+        "move": "umbrella_stab",
+        "label": "傘刺し",
+        "cmd": "6+S"
+      },
+      {
+        "move": "kick_near",
+        "label": "近K",
+        "cmd": "K（近くで）"
+      },
+      {
+        "move": "umbrella_thrust",
+        "label": "傘突（溜め）",
+        "cmd": "S（押しっぱなしで溜め段階1）",
+        "hold": 1
+      },
+      {
+        "move": "crouch_kick",
+        "label": "2K",
+        "cmd": "2+K"
+      },
+      {
+        "move": "umbrella_thrust",
+        "label": "傘突",
+        "cmd": "S"
+      },
+      {
+        "move": "umbrella_slash",
+        "label": "傘一閃",
+        "cmd": "6+P+S"
+      },
+      {
+        "move": "umbrella_max",
+        "label": "傘五段回し",
+        "cmd": "2+P+K+S"
+      }
+    ]
+  }
+]

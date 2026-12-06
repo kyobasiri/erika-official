@@ -11,12 +11,13 @@
         if (location.protocol.indexOf('http') === 0 && p.slice(-1) !== '/' && !/\.html?$/.test(p)) location.replace(p + '/' + location.search + location.hash);
       })();
     </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- スマホ・タブレット：すばやく2回たたいたときや、2本指で広げたときに画面が拡大しないようにする（stage10） -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
     <title>ERIKAKUGE ～king of erika～</title>
     <meta name="description" content="ブラウザで遊べる2D格闘ゲーム「ERIKAKUGE ～king of erika～」" />
     <link rel="icon" type="image/png" href="./chars/moon_erika/face_medal.png" />
-    <script type="module" crossorigin src="./assets/index-Bk_YFIaC.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CgCVZT3o.css">
+    <script type="module" crossorigin src="./assets/index-qcOpwUzS.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cvg6EIBc.css">
   </head>
   <body>
     <div id="app"></div>

@@ -1,0 +1,3472 @@
+{
+ "meta": {
+  "pages": [
+   {
+    "image": "atlas_0.webp",
+    "w": 4096,
+    "h": 5404
+   }
+  ],
+  "standHeight": 360,
+  "canvas": [
+   1024,
+   768
+  ],
+  "groundY": 677,
+  "note": "pivotX/pivotYは切り抜いた画像の左上からの基準点。人物は足元（下駄の底）。空中のコマは横の基準を体の重心にしている。 ver2（stage11）：絵を差し替え。縮尺は頭の大きさでそろえた。20-10・20-11 は ver2 の絵が来るまで 20-2 の絵。"
+ },
+ "frames": {
+  "15": {
+   "src": "sprites/00_6_p/15.webp",
+   "w": 222,
+   "h": 348,
+   "pivotX": 83,
+   "pivotY": 346,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1626,
+   "y": 2522
+  },
+  "15-1": {
+   "src": "sprites/00_6_p/15-1.webp",
+   "w": 287,
+   "h": 309,
+   "pivotX": 100,
+   "pivotY": 307,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1508,
+   "y": 3563
+  },
+  "15-2": {
+   "src": "sprites/00_6_p/15-2.webp",
+   "w": 341,
+   "h": 337,
+   "pivotX": 109,
+   "pivotY": 334,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1791,
+   "y": 2880
+  },
+  "15-3": {
+   "src": "sprites/00_6_p/15-3.webp",
+   "w": 315,
+   "h": 357,
+   "pivotX": 69,
+   "pivotY": 355,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2518,
+   "y": 2145
+  },
+  "15-4": {
+   "src": "sprites/00_6_p/15-4.webp",
+   "w": 324,
+   "h": 315,
+   "pivotX": 93,
+   "pivotY": 313,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3169,
+   "y": 3226
+  },
+  "15-5": {
+   "src": "sprites/00_6_p/15-5.webp",
+   "w": 256,
+   "h": 316,
+   "pivotX": 79,
+   "pivotY": 314,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2909,
+   "y": 3226
+  },
+  "15-6": {
+   "src": "sprites/00_6_p/15-6.webp",
+   "w": 214,
+   "h": 345,
+   "pivotX": 88,
+   "pivotY": 342,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2925,
+   "y": 2522
+  },
+  "9": {
+   "src": "sprites/01_しゃがみ食らい_ダウン/9.webp",
+   "w": 247,
+   "h": 346,
+   "pivotX": 142,
+   "pivotY": 344,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2674,
+   "y": 2522
+  },
+  "9-1": {
+   "src": "sprites/01_しゃがみ食らい_ダウン/9-1.webp",
+   "w": 287,
+   "h": 365,
+   "pivotX": 160,
+   "pivotY": 363,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1197,
+   "y": 2145
+  },
+  "18": {
+   "src": "sprites/02_しゃがみｋ/18.webp",
+   "w": 355,
+   "h": 293,
+   "pivotX": 132,
+   "pivotY": 290,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 808,
+   "y": 3881
+  },
+  "18-1": {
+   "src": "sprites/02_しゃがみｋ/18-1.webp",
+   "w": 390,
+   "h": 240,
+   "pivotX": 112,
+   "pivotY": 237,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2090,
+   "y": 4732
+  },
+  "18-2": {
+   "src": "sprites/02_しゃがみｋ/18-2.webp",
+   "w": 355,
+   "h": 293,
+   "pivotX": 132,
+   "pivotY": 290,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1167,
+   "y": 3881
+  },
+  "17": {
+   "src": "sprites/03_しゃがみｐ/17.webp",
+   "w": 369,
+   "h": 248,
+   "pivotX": 112,
+   "pivotY": 246,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1005,
+   "y": 4732
+  },
+  "17-1": {
+   "src": "sprites/03_しゃがみｐ/17-1.webp",
+   "w": 393,
+   "h": 249,
+   "pivotX": 120,
+   "pivotY": 247,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 211,
+   "y": 4732
+  },
+  "17-2": {
+   "src": "sprites/03_しゃがみｐ/17-2.webp",
+   "w": 430,
+   "h": 250,
+   "pivotX": 124,
+   "pivotY": 248,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3564,
+   "y": 4467
+  },
+  "17-3": {
+   "src": "sprites/03_しゃがみｐ/17-3.webp",
+   "w": 520,
+   "h": 253,
+   "pivotX": 188,
+   "pivotY": 250,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2116,
+   "y": 4467
+  },
+  "17-4": {
+   "src": "sprites/03_しゃがみｐ/17-4.webp",
+   "w": 393,
+   "h": 249,
+   "pivotX": 120,
+   "pivotY": 247,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 608,
+   "y": 4732
+  },
+  "48": {
+   "src": "sprites/04_ガードクラッシュ振り向き/48.webp",
+   "w": 225,
+   "h": 441,
+   "pivotX": 123,
+   "pivotY": 439,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3374,
+   "y": 2
+  },
+  "48-1": {
+   "src": "sprites/04_ガードクラッシュ振り向き/48-1.webp",
+   "w": 272,
+   "h": 390,
+   "pivotX": 170,
+   "pivotY": 388,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1692,
+   "y": 1359
+  },
+  "48-2": {
+   "src": "sprites/04_ガードクラッシュ振り向き/48-2.webp",
+   "w": 280,
+   "h": 389,
+   "pivotX": 166,
+   "pivotY": 387,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2244,
+   "y": 1359
+  },
+  "48-3": {
+   "src": "sprites/04_ガードクラッシュ振り向き/48-3.webp",
+   "w": 272,
+   "h": 390,
+   "pivotX": 170,
+   "pivotY": 388,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1968,
+   "y": 1359
+  },
+  "49": {
+   "src": "sprites/04_ガードクラッシュ振り向き/49.webp",
+   "w": 129,
+   "h": 318,
+   "pivotX": 61,
+   "pivotY": 316,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2495,
+   "y": 3226
+  },
+  "49-1": {
+   "src": "sprites/04_ガードクラッシュ振り向き/49-1.webp",
+   "w": 150,
+   "h": 324,
+   "pivotX": 59,
+   "pivotY": 322,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1257,
+   "y": 3226
+  },
+  "49-2": {
+   "src": "sprites/04_ガードクラッシュ振り向き/49-2.webp",
+   "w": 138,
+   "h": 343,
+   "pivotX": 76,
+   "pivotY": 341,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3778,
+   "y": 2522
+  },
+  "38": {
+   "src": "sprites/05_ジャンプ_ジャンプくらい/38.webp",
+   "w": 159,
+   "h": 287,
+   "pivotX": 80,
+   "pivotY": 297,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3215,
+   "y": 3881
+  },
+  "39": {
+   "src": "sprites/05_ジャンプ_ジャンプくらい/39.webp",
+   "w": 168,
+   "h": 275,
+   "pivotX": 84,
+   "pivotY": 294,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1456,
+   "y": 4181
+  },
+  "40": {
+   "src": "sprites/05_ジャンプ_ジャンプくらい/40.webp",
+   "w": 161,
+   "h": 319,
+   "pivotX": 79,
+   "pivotY": 308,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2023,
+   "y": 3226
+  },
+  "41": {
+   "src": "sprites/05_ジャンプ_ジャンプくらい/41.webp",
+   "w": 167,
+   "h": 222,
+   "pivotX": 85,
+   "pivotY": 220,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 464,
+   "y": 4986
+  },
+  "41-1": {
+   "src": "sprites/05_ジャンプ_ジャンプくらい/41-1.webp",
+   "w": 156,
+   "h": 275,
+   "pivotX": 69,
+   "pivotY": 273,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1628,
+   "y": 4181
+  },
+  "42": {
+   "src": "sprites/05_ジャンプ_ジャンプくらい/42.webp",
+   "w": 304,
+   "h": 304,
+   "pivotX": 163,
+   "pivotY": 309,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2412,
+   "y": 3563
+  },
+  "42-1": {
+   "src": "sprites/05_ジャンプ_ジャンプくらい/42-1.webp",
+   "w": 298,
+   "h": 315,
+   "pivotX": 128,
+   "pivotY": 293,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3497,
+   "y": 3226
+  },
+  "42-2": {
+   "src": "sprites/05_ジャンプ_ジャンプくらい/42-2.webp",
+   "w": 199,
+   "h": 279,
+   "pivotX": 107,
+   "pivotY": 285,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 234,
+   "y": 4181
+  },
+  "29-1": {
+   "src": "sprites/06_ジャンプｋ/29-1.webp",
+   "w": 340,
+   "h": 327,
+   "pivotX": 167,
+   "pivotY": 332,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 706,
+   "y": 3226
+  },
+  "29-2": {
+   "src": "sprites/06_ジャンプｋ/29-2.webp",
+   "w": 402,
+   "h": 314,
+   "pivotX": 201,
+   "pivotY": 320,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 3563
+  },
+  "29-3": {
+   "src": "sprites/06_ジャンプｋ/29-3.webp",
+   "w": 405,
+   "h": 380,
+   "pivotX": 209,
+   "pivotY": 342,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3687,
+   "y": 1359
+  },
+  "29-4": {
+   "src": "sprites/06_ジャンプｋ/29-4.webp",
+   "w": 390,
+   "h": 352,
+   "pivotX": 182,
+   "pivotY": 338,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 945,
+   "y": 2522
+  },
+  "29-5": {
+   "src": "sprites/06_ジャンプｋ/29-5.webp",
+   "w": 347,
+   "h": 333,
+   "pivotX": 170,
+   "pivotY": 335,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 3226
+  },
+  "29-6": {
+   "src": "sprites/06_ジャンプｋ/29-6.webp",
+   "w": 318,
+   "h": 323,
+   "pivotX": 153,
+   "pivotY": 299,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1411,
+   "y": 3226
+  },
+  "29-7": {
+   "src": "sprites/06_ジャンプｋ/29-7.webp",
+   "w": 249,
+   "h": 429,
+   "pivotX": 123,
+   "pivotY": 342,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3016,
+   "y": 487
+  },
+  "28-1": {
+   "src": "sprites/07_ジャンプｐ/28-1.webp",
+   "w": 475,
+   "h": 342,
+   "pivotX": 271,
+   "pivotY": 327,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 2880
+  },
+  "28-2": {
+   "src": "sprites/07_ジャンプｐ/28-2.webp",
+   "w": 398,
+   "h": 403,
+   "pivotX": 196,
+   "pivotY": 348,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2906,
+   "y": 929
+  },
+  "28-3": {
+   "src": "sprites/07_ジャンプｐ/28-3.webp",
+   "w": 313,
+   "h": 435,
+   "pivotX": 150,
+   "pivotY": 398,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1352,
+   "y": 487
+  },
+  "28-4": {
+   "src": "sprites/07_ジャンプｐ/28-4.webp",
+   "w": 420,
+   "h": 415,
+   "pivotX": 213,
+   "pivotY": 355,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1302,
+   "y": 929
+  },
+  "28-5": {
+   "src": "sprites/07_ジャンプｐ/28-5.webp",
+   "w": 475,
+   "h": 342,
+   "pivotX": 203,
+   "pivotY": 314,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 481,
+   "y": 2880
+  },
+  "28-6": {
+   "src": "sprites/07_ジャンプｐ/28-6.webp",
+   "w": 398,
+   "h": 402,
+   "pivotX": 201,
+   "pivotY": 353,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3308,
+   "y": 929
+  },
+  "28-7": {
+   "src": "sprites/07_ジャンプｐ/28-7.webp",
+   "w": 359,
+   "h": 373,
+   "pivotX": 171,
+   "pivotY": 326,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 2145
+  },
+  "26-1": {
+   "src": "sprites/08_傘一閃/26-1.webp",
+   "w": 303,
+   "h": 318,
+   "pivotX": 118,
+   "pivotY": 315,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2188,
+   "y": 3226
+  },
+  "26-2": {
+   "src": "sprites/08_傘一閃/26-2.webp",
+   "w": 267,
+   "h": 233,
+   "pivotX": 120,
+   "pivotY": 230,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 4986
+  },
+  "26-3": {
+   "src": "sprites/08_傘一閃/26-3.webp",
+   "w": 419,
+   "h": 215,
+   "pivotX": 176,
+   "pivotY": 211,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 965,
+   "y": 4986
+  },
+  "26-4": {
+   "src": "sprites/08_傘一閃/26-4.webp",
+   "w": 406,
+   "h": 234,
+   "pivotX": 124,
+   "pivotY": 232,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3109,
+   "y": 4732
+  },
+  "26-5": {
+   "src": "sprites/08_傘一閃/26-5.webp",
+   "w": 225,
+   "h": 247,
+   "pivotX": 106,
+   "pivotY": 245,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1861,
+   "y": 4732
+  },
+  "26-6": {
+   "src": "sprites/08_傘一閃/26-6.webp",
+   "w": 221,
+   "h": 437,
+   "pivotX": 112,
+   "pivotY": 435,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 458,
+   "y": 487
+  },
+  "26-7": {
+   "src": "sprites/08_傘一閃/26-7.webp",
+   "w": 221,
+   "h": 437,
+   "pivotX": 112,
+   "pivotY": 435,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 683,
+   "y": 487
+  },
+  "26-8": {
+   "src": "sprites/08_傘一閃/26-8.webp",
+   "w": 159,
+   "h": 334,
+   "pivotX": 66,
+   "pivotY": 332,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3586,
+   "y": 2880
+  },
+  "26-9": {
+   "src": "sprites/08_傘一閃/26-9.webp",
+   "w": 143,
+   "h": 341,
+   "pivotX": 64,
+   "pivotY": 339,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 960,
+   "y": 2880
+  },
+  "21": {
+   "src": "sprites/09_傘上げ/21.webp",
+   "w": 217,
+   "h": 336,
+   "pivotX": 76,
+   "pivotY": 333,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2349,
+   "y": 2880
+  },
+  "21-1": {
+   "src": "sprites/09_傘上げ/21-1.webp",
+   "w": 237,
+   "h": 343,
+   "pivotX": 91,
+   "pivotY": 341,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3537,
+   "y": 2522
+  },
+  "21-2": {
+   "src": "sprites/09_傘上げ/21-2.webp",
+   "w": 180,
+   "h": 427,
+   "pivotX": 86,
+   "pivotY": 425,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3737,
+   "y": 487
+  },
+  "21-3": {
+   "src": "sprites/09_傘上げ/21-3.webp",
+   "w": 178,
+   "h": 449,
+   "pivotX": 88,
+   "pivotY": 447,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3004,
+   "y": 2
+  },
+  "21-4": {
+   "src": "sprites/09_傘上げ/21-4.webp",
+   "w": 184,
+   "h": 444,
+   "pivotX": 90,
+   "pivotY": 442,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3186,
+   "y": 2
+  },
+  "21-5": {
+   "src": "sprites/09_傘上げ/21-5.webp",
+   "w": 224,
+   "h": 449,
+   "pivotX": 89,
+   "pivotY": 447,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2776,
+   "y": 2
+  },
+  "21-6": {
+   "src": "sprites/09_傘上げ/21-6.webp",
+   "w": 250,
+   "h": 398,
+   "pivotX": 117,
+   "pivotY": 396,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 1359
+  },
+  "27-1": {
+   "src": "sprites/37_傘五段回し_v2/27-1.webp",
+   "w": 441,
+   "h": 254,
+   "pivotX": 136,
+   "pivotY": 251,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1459,
+   "y": 4467
+  },
+  "27-2": {
+   "src": "sprites/37_傘五段回し_v2/27-2.webp",
+   "w": 393,
+   "h": 278,
+   "pivotX": 115,
+   "pivotY": 276,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 834,
+   "y": 4181
+  },
+  "27-3": {
+   "src": "sprites/37_傘五段回し_v2/27-3.webp",
+   "w": 243,
+   "h": 374,
+   "pivotX": 96,
+   "pivotY": 372,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3333,
+   "y": 1761
+  },
+  "27-4": {
+   "src": "sprites/37_傘五段回し_v2/27-4.webp",
+   "w": 263,
+   "h": 364,
+   "pivotX": 158,
+   "pivotY": 362,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1698,
+   "y": 2145
+  },
+  "27-5": {
+   "src": "sprites/37_傘五段回し_v2/27-5.webp",
+   "w": 243,
+   "h": 374,
+   "pivotX": 96,
+   "pivotY": 372,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3580,
+   "y": 1761
+  },
+  "27-6": {
+   "src": "sprites/37_傘五段回し_v2/27-6.webp",
+   "w": 188,
+   "h": 454,
+   "pivotX": 88,
+   "pivotY": 452,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2584,
+   "y": 2
+  },
+  "27-7": {
+   "src": "sprites/37_傘五段回し_v2/27-7.webp",
+   "w": 182,
+   "h": 459,
+   "pivotX": 94,
+   "pivotY": 457,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2213,
+   "y": 2
+  },
+  "27-8": {
+   "src": "sprites/37_傘五段回し_v2/27-8.webp",
+   "w": 229,
+   "h": 459,
+   "pivotX": 95,
+   "pivotY": 457,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1980,
+   "y": 2
+  },
+  "22": {
+   "src": "sprites/11_傘刺し/22.webp",
+   "w": 202,
+   "h": 313,
+   "pivotX": 71,
+   "pivotY": 310,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1027,
+   "y": 3563
+  },
+  "22-1": {
+   "src": "sprites/11_傘刺し/22-1.webp",
+   "w": 232,
+   "h": 265,
+   "pivotX": 85,
+   "pivotY": 263,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2337,
+   "y": 4181
+  },
+  "22-2": {
+   "src": "sprites/11_傘刺し/22-2.webp",
+   "w": 210,
+   "h": 264,
+   "pivotX": 105,
+   "pivotY": 263,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3196,
+   "y": 4181
+  },
+  "22-3": {
+   "src": "sprites/11_傘刺し/22-3.webp",
+   "w": 211,
+   "h": 265,
+   "pivotX": 184,
+   "pivotY": 263,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2573,
+   "y": 4181
+  },
+  "22-4": {
+   "src": "sprites/11_傘刺し/22-4.webp",
+   "w": 231,
+   "h": 288,
+   "pivotX": 185,
+   "pivotY": 283,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2510,
+   "y": 3881
+  },
+  "22-5": {
+   "src": "sprites/11_傘刺し/22-5.webp",
+   "w": 231,
+   "h": 288,
+   "pivotX": 185,
+   "pivotY": 283,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2745,
+   "y": 3881
+  },
+  "22-6": {
+   "src": "sprites/11_傘刺し/22-6.webp",
+   "w": 210,
+   "h": 264,
+   "pivotX": 105,
+   "pivotY": 263,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3410,
+   "y": 4181
+  },
+  "22-7": {
+   "src": "sprites/11_傘刺し/22-7.webp",
+   "w": 210,
+   "h": 264,
+   "pivotX": 105,
+   "pivotY": 263,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3624,
+   "y": 4181
+  },
+  "22-8": {
+   "src": "sprites/12_傘刺しミス/22-8.webp",
+   "w": 211,
+   "h": 265,
+   "pivotX": 184,
+   "pivotY": 263,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2788,
+   "y": 4181
+  },
+  "22-9": {
+   "src": "sprites/12_傘刺しミス/22-9.webp",
+   "w": 231,
+   "h": 288,
+   "pivotX": 185,
+   "pivotY": 283,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2980,
+   "y": 3881
+  },
+  "22-10": {
+   "src": "sprites/12_傘刺しミス/22-10.webp",
+   "w": 208,
+   "h": 254,
+   "pivotX": 104,
+   "pivotY": 253,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1904,
+   "y": 4467
+  },
+  "22-11": {
+   "src": "sprites/12_傘刺しミス/22-11.webp",
+   "w": 205,
+   "h": 250,
+   "pivotX": 103,
+   "pivotY": 249,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 4732
+  },
+  "22-12": {
+   "src": "sprites/12_傘刺しミス/22-12.webp",
+   "w": 213,
+   "h": 255,
+   "pivotX": 196,
+   "pivotY": 250,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1242,
+   "y": 4467
+  },
+  "24": {
+   "src": "sprites/13_傘浮遊/24.webp",
+   "w": 168,
+   "h": 274,
+   "pivotX": 84,
+   "pivotY": 293,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1788,
+   "y": 4181
+  },
+  "24-1": {
+   "src": "sprites/13_傘浮遊/24-1.webp",
+   "w": 251,
+   "h": 481,
+   "pivotX": 128,
+   "pivotY": 354,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 2
+  },
+  "24-2": {
+   "src": "sprites/13_傘浮遊/24-2.webp",
+   "w": 244,
+   "h": 477,
+   "pivotX": 132,
+   "pivotY": 391,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1732,
+   "y": 2
+  },
+  "24-3": {
+   "src": "sprites/13_傘浮遊/24-3.webp",
+   "w": 291,
+   "h": 477,
+   "pivotX": 132,
+   "pivotY": 416,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 257,
+   "y": 2
+  },
+  "24-4": {
+   "src": "sprites/13_傘浮遊/24-4.webp",
+   "w": 291,
+   "h": 477,
+   "pivotX": 132,
+   "pivotY": 416,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 552,
+   "y": 2
+  },
+  "24-5": {
+   "src": "sprites/13_傘浮遊/24-5.webp",
+   "w": 291,
+   "h": 477,
+   "pivotX": 132,
+   "pivotY": 416,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 847,
+   "y": 2
+  },
+  "24-6": {
+   "src": "sprites/13_傘浮遊/24-6.webp",
+   "w": 291,
+   "h": 477,
+   "pivotX": 132,
+   "pivotY": 416,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1142,
+   "y": 2
+  },
+  "24-7": {
+   "src": "sprites/13_傘浮遊/24-7.webp",
+   "w": 291,
+   "h": 477,
+   "pivotX": 132,
+   "pivotY": 416,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1437,
+   "y": 2
+  },
+  "20": {
+   "src": "sprites/14_傘突/20.webp",
+   "w": 202,
+   "h": 314,
+   "pivotX": 68,
+   "pivotY": 312,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 615,
+   "y": 3563
+  },
+  "20-1": {
+   "src": "sprites/14_傘突/20-1.webp",
+   "w": 277,
+   "h": 291,
+   "pivotX": 204,
+   "pivotY": 286,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1948,
+   "y": 3881
+  },
+  "20-2": {
+   "src": "sprites/14_傘突/20-2.webp",
+   "w": 304,
+   "h": 253,
+   "pivotX": 216,
+   "pivotY": 247,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3256,
+   "y": 4467
+  },
+  "20-3": {
+   "src": "sprites/14_傘突/20-3.webp",
+   "w": 267,
+   "h": 233,
+   "pivotX": 120,
+   "pivotY": 230,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3790,
+   "y": 4732
+  },
+  "20-4": {
+   "src": "sprites/14_傘突/20-4.webp",
+   "w": 326,
+   "h": 218,
+   "pivotX": 139,
+   "pivotY": 216,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 635,
+   "y": 4986
+  },
+  "20-5": {
+   "src": "sprites/14_傘突/20-5.webp",
+   "w": 383,
+   "h": 196,
+   "pivotX": 161,
+   "pivotY": 193,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2955,
+   "y": 4986
+  },
+  "20-6": {
+   "src": "sprites/14_傘突/20-6.webp",
+   "w": 371,
+   "h": 214,
+   "pivotX": 113,
+   "pivotY": 212,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1388,
+   "y": 4986
+  },
+  "20-7": {
+   "src": "sprites/14_傘突/20-7.webp",
+   "w": 393,
+   "h": 278,
+   "pivotX": 119,
+   "pivotY": 276,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 437,
+   "y": 4181
+  },
+  "20-8": {
+   "src": "sprites/14_傘突/20-8.webp",
+   "w": 225,
+   "h": 247,
+   "pivotX": 106,
+   "pivotY": 245,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1632,
+   "y": 4732
+  },
+  "20-9": {
+   "src": "sprites/14_傘突/20-9.webp",
+   "w": 227,
+   "h": 370,
+   "pivotX": 83,
+   "pivotY": 368,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 596,
+   "y": 2145
+  },
+  "20-10": {
+   "src": "sprites/15_傘突溜めとキャンセル/20-10.webp",
+   "w": 304,
+   "h": 253,
+   "pivotX": 216,
+   "pivotY": 247,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2640,
+   "y": 4467
+  },
+  "20-11": {
+   "src": "sprites/15_傘突溜めとキャンセル/20-11.webp",
+   "w": 304,
+   "h": 253,
+   "pivotX": 216,
+   "pivotY": 247,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2948,
+   "y": 4467
+  },
+  "20-12": {
+   "src": "sprites/15_傘突溜めとキャンセル/20-12.webp",
+   "w": 267,
+   "h": 233,
+   "pivotX": 120,
+   "pivotY": 230,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3519,
+   "y": 4732
+  },
+  "20-13": {
+   "src": "sprites/15_傘突溜めとキャンセル/20-13.webp",
+   "w": 277,
+   "h": 261,
+   "pivotX": 106,
+   "pivotY": 259,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 4467
+  },
+  "20-14": {
+   "src": "sprites/15_傘突溜めとキャンセル/20-14.webp",
+   "w": 277,
+   "h": 291,
+   "pivotX": 204,
+   "pivotY": 286,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2229,
+   "y": 3881
+  },
+  "20-15": {
+   "src": "sprites/15_傘突溜めとキャンセル/20-15.webp",
+   "w": 227,
+   "h": 370,
+   "pivotX": 83,
+   "pivotY": 368,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 365,
+   "y": 2145
+  },
+  "23": {
+   "src": "sprites/16_傘降ろし/23.webp",
+   "w": 217,
+   "h": 336,
+   "pivotX": 76,
+   "pivotY": 333,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2570,
+   "y": 2880
+  },
+  "23-1": {
+   "src": "sprites/16_傘降ろし/23-1.webp",
+   "w": 183,
+   "h": 435,
+   "pivotX": 87,
+   "pivotY": 433,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1891,
+   "y": 487
+  },
+  "23-2": {
+   "src": "sprites/16_傘降ろし/23-2.webp",
+   "w": 181,
+   "h": 456,
+   "pivotX": 90,
+   "pivotY": 454,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2399,
+   "y": 2
+  },
+  "23-3": {
+   "src": "sprites/16_傘降ろし/23-3.webp",
+   "w": 286,
+   "h": 323,
+   "pivotX": 93,
+   "pivotY": 321,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1733,
+   "y": 3226
+  },
+  "23-4": {
+   "src": "sprites/16_傘降ろし/23-4.webp",
+   "w": 271,
+   "h": 283,
+   "pivotX": 93,
+   "pivotY": 281,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3378,
+   "y": 3881
+  },
+  "23-5": {
+   "src": "sprites/16_傘降ろし/23-5.webp",
+   "w": 259,
+   "h": 296,
+   "pivotX": 98,
+   "pivotY": 294,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3723,
+   "y": 3563
+  },
+  "23-6": {
+   "src": "sprites/16_傘降ろし/23-6.webp",
+   "w": 259,
+   "h": 296,
+   "pivotX": 98,
+   "pivotY": 294,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 3881
+  },
+  "50": {
+   "src": "sprites/17_前ステップ/50.webp",
+   "w": 170,
+   "h": 212,
+   "pivotX": 83,
+   "pivotY": 209,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1763,
+   "y": 4986
+  },
+  "50-1": {
+   "src": "sprites/17_前ステップ/50-1.webp",
+   "w": 183,
+   "h": 192,
+   "pivotX": 86,
+   "pivotY": 191,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3863,
+   "y": 4986
+  },
+  "50-2": {
+   "src": "sprites/17_前ステップ/50-2.webp",
+   "w": 212,
+   "h": 172,
+   "pivotX": 95,
+   "pivotY": 170,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 371,
+   "y": 5223
+  },
+  "50-3": {
+   "src": "sprites/17_前ステップ/50-3.webp",
+   "w": 226,
+   "h": 200,
+   "pivotX": 104,
+   "pivotY": 199,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2369,
+   "y": 4986
+  },
+  "50-4": {
+   "src": "sprites/17_前ステップ/50-4.webp",
+   "w": 187,
+   "h": 224,
+   "pivotX": 80,
+   "pivotY": 222,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 273,
+   "y": 4986
+  },
+  "30": {
+   "src": "sprites/18_前歩き/30.webp",
+   "w": 210,
+   "h": 413,
+   "pivotX": 121,
+   "pivotY": 411,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1726,
+   "y": 929
+  },
+  "31": {
+   "src": "sprites/18_前歩き/31.webp",
+   "w": 210,
+   "h": 411,
+   "pivotX": 114,
+   "pivotY": 408,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2245,
+   "y": 929
+  },
+  "32": {
+   "src": "sprites/18_前歩き/32.webp",
+   "w": 208,
+   "h": 407,
+   "pivotX": 120,
+   "pivotY": 404,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2694,
+   "y": 929
+  },
+  "33": {
+   "src": "sprites/18_前歩き/33.webp",
+   "w": 213,
+   "h": 419,
+   "pivotX": 130,
+   "pivotY": 416,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 647,
+   "y": 929
+  },
+  "33-1": {
+   "src": "sprites/18_前歩き/33-1.webp",
+   "w": 214,
+   "h": 416,
+   "pivotX": 99,
+   "pivotY": 413,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1084,
+   "y": 929
+  },
+  "33-2": {
+   "src": "sprites/18_前歩き/33-2.webp",
+   "w": 216,
+   "h": 416,
+   "pivotX": 133,
+   "pivotY": 413,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 864,
+   "y": 929
+  },
+  "45": {
+   "src": "sprites/19_勝利モーション/45.webp",
+   "w": 190,
+   "h": 355,
+   "pivotX": 72,
+   "pivotY": 353,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3136,
+   "y": 2145
+  },
+  "45-1": {
+   "src": "sprites/19_勝利モーション/45-1.webp",
+   "w": 193,
+   "h": 361,
+   "pivotX": 73,
+   "pivotY": 359,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1965,
+   "y": 2145
+  },
+  "45-2": {
+   "src": "sprites/19_勝利モーション/45-2.webp",
+   "w": 189,
+   "h": 354,
+   "pivotX": 72,
+   "pivotY": 352,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 553,
+   "y": 2522
+  },
+  "45-3": {
+   "src": "sprites/19_勝利モーション/45-3.webp",
+   "w": 197,
+   "h": 368,
+   "pivotX": 75,
+   "pivotY": 366,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 996,
+   "y": 2145
+  },
+  "45-4": {
+   "src": "sprites/19_勝利モーション/45-4.webp",
+   "w": 195,
+   "h": 353,
+   "pivotX": 74,
+   "pivotY": 351,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 746,
+   "y": 2522
+  },
+  "51": {
+   "src": "sprites/20_後ろステップ/51.webp",
+   "w": 216,
+   "h": 302,
+   "pivotX": 90,
+   "pivotY": 301,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2720,
+   "y": 3563
+  },
+  "51-1": {
+   "src": "sprites/20_後ろステップ/51-1.webp",
+   "w": 221,
+   "h": 277,
+   "pivotX": 105,
+   "pivotY": 276,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1231,
+   "y": 4181
+  },
+  "51-2": {
+   "src": "sprites/20_後ろステップ/51-2.webp",
+   "w": 239,
+   "h": 282,
+   "pivotX": 125,
+   "pivotY": 280,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3653,
+   "y": 3881
+  },
+  "51-3": {
+   "src": "sprites/20_後ろステップ/51-3.webp",
+   "w": 250,
+   "h": 247,
+   "pivotX": 138,
+   "pivotY": 245,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1378,
+   "y": 4732
+  },
+  "51-4": {
+   "src": "sprites/20_後ろステップ/51-4.webp",
+   "w": 231,
+   "h": 261,
+   "pivotX": 113,
+   "pivotY": 259,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 283,
+   "y": 4467
+  },
+  "51-5": {
+   "src": "sprites/20_後ろステップ/51-5.webp",
+   "w": 228,
+   "h": 282,
+   "pivotX": 101,
+   "pivotY": 280,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 4181
+  },
+  "51-6": {
+   "src": "sprites/20_後ろステップ/51-6.webp",
+   "w": 227,
+   "h": 294,
+   "pivotX": 92,
+   "pivotY": 292,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 577,
+   "y": 3881
+  },
+  "19-6": {
+   "src": "sprites/21_後ろ投げ/19-6.webp",
+   "w": 281,
+   "h": 305,
+   "pivotX": 83,
+   "pivotY": 302,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2127,
+   "y": 3563
+  },
+  "19-7": {
+   "src": "sprites/21_後ろ投げ/19-7.webp",
+   "w": 304,
+   "h": 301,
+   "pivotX": 83,
+   "pivotY": 298,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2940,
+   "y": 3563
+  },
+  "19-8": {
+   "src": "sprites/21_後ろ投げ/19-8.webp",
+   "w": 298,
+   "h": 340,
+   "pivotX": 84,
+   "pivotY": 338,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1107,
+   "y": 2880
+  },
+  "19-9": {
+   "src": "sprites/21_後ろ投げ/19-9.webp",
+   "w": 301,
+   "h": 411,
+   "pivotX": 175,
+   "pivotY": 409,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1940,
+   "y": 929
+  },
+  "19-10": {
+   "src": "sprites/21_後ろ投げ/19-10.webp",
+   "w": 271,
+   "h": 310,
+   "pivotX": 73,
+   "pivotY": 308,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1233,
+   "y": 3563
+  },
+  "34": {
+   "src": "sprites/22_後ろ歩き/34.webp",
+   "w": 215,
+   "h": 433,
+   "pivotX": 120,
+   "pivotY": 431,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2517,
+   "y": 487
+  },
+  "35": {
+   "src": "sprites/22_後ろ歩き/35.webp",
+   "w": 216,
+   "h": 436,
+   "pivotX": 106,
+   "pivotY": 434,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1132,
+   "y": 487
+  },
+  "36": {
+   "src": "sprites/22_後ろ歩き/36.webp",
+   "w": 216,
+   "h": 433,
+   "pivotX": 125,
+   "pivotY": 431,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2078,
+   "y": 487
+  },
+  "37": {
+   "src": "sprites/22_後ろ歩き/37.webp",
+   "w": 227,
+   "h": 437,
+   "pivotX": 115,
+   "pivotY": 435,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 227,
+   "y": 487
+  },
+  "37-1": {
+   "src": "sprites/22_後ろ歩き/37-1.webp",
+   "w": 227,
+   "h": 438,
+   "pivotX": 96,
+   "pivotY": 436,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3835,
+   "y": 2
+  },
+  "37-2": {
+   "src": "sprites/22_後ろ歩き/37-2.webp",
+   "w": 228,
+   "h": 438,
+   "pivotX": 115,
+   "pivotY": 436,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3603,
+   "y": 2
+  },
+  "19": {
+   "src": "sprites/23_投げすかりと前投げモーション/19.webp",
+   "w": 293,
+   "h": 388,
+   "pivotX": 141,
+   "pivotY": 386,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2776,
+   "y": 1359
+  },
+  "19-1": {
+   "src": "sprites/23_投げすかりと前投げモーション/19-1.webp",
+   "w": 210,
+   "h": 348,
+   "pivotX": 109,
+   "pivotY": 346,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1852,
+   "y": 2522
+  },
+  "19-2": {
+   "src": "sprites/23_投げすかりと前投げモーション/19-2.webp",
+   "w": 203,
+   "h": 327,
+   "pivotX": 110,
+   "pivotY": 325,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1050,
+   "y": 3226
+  },
+  "19-3": {
+   "src": "sprites/23_投げすかりと前投げモーション/19-3.webp",
+   "w": 183,
+   "h": 338,
+   "pivotX": 81,
+   "pivotY": 336,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1604,
+   "y": 2880
+  },
+  "19-4": {
+   "src": "sprites/23_投げすかりと前投げモーション/19-4.webp",
+   "w": 181,
+   "h": 334,
+   "pivotX": 80,
+   "pivotY": 332,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3401,
+   "y": 2880
+  },
+  "19-5": {
+   "src": "sprites/23_投げすかりと前投げモーション/19-5.webp",
+   "w": 209,
+   "h": 337,
+   "pivotX": 99,
+   "pivotY": 335,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2136,
+   "y": 2880
+  },
+  "thrown_1": {
+   "src": "sprites/24_投げられ8/thrown_1.webp",
+   "w": 193,
+   "h": 344,
+   "pivotX": 93,
+   "pivotY": 342,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3340,
+   "y": 2522
+  },
+  "thrown_2": {
+   "src": "sprites/24_投げられ8/thrown_2.webp",
+   "w": 203,
+   "h": 347,
+   "pivotX": 90,
+   "pivotY": 308,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2467,
+   "y": 2522
+  },
+  "thrown_3": {
+   "src": "sprites/24_投げられ8/thrown_3.webp",
+   "w": 272,
+   "h": 376,
+   "pivotX": 129,
+   "pivotY": 330,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2391,
+   "y": 1761
+  },
+  "thrown_4": {
+   "src": "sprites/24_投げられ8/thrown_4.webp",
+   "w": 358,
+   "h": 259,
+   "pivotX": 171,
+   "pivotY": 285,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 518,
+   "y": 4467
+  },
+  "thrown_5": {
+   "src": "sprites/24_投げられ8/thrown_5.webp",
+   "w": 272,
+   "h": 376,
+   "pivotX": 142,
+   "pivotY": 345,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2667,
+   "y": 1761
+  },
+  "thrown_6": {
+   "src": "sprites/24_投げられ8/thrown_6.webp",
+   "w": 358,
+   "h": 259,
+   "pivotX": 186,
+   "pivotY": 273,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 880,
+   "y": 4467
+  },
+  "thrown_7": {
+   "src": "sprites/24_投げられ8/thrown_7.webp",
+   "w": 517,
+   "h": 192,
+   "pivotX": 258,
+   "pivotY": 191,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3342,
+   "y": 4986
+  },
+  "thrown_8": {
+   "src": "sprites/24_投げられ8/thrown_8.webp",
+   "w": 361,
+   "h": 128,
+   "pivotX": 180,
+   "pivotY": 127,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1287,
+   "y": 5223
+  },
+  "tech_1": {
+   "src": "sprites/25_投げ抜け4/tech_1.webp",
+   "w": 193,
+   "h": 344,
+   "pivotX": 93,
+   "pivotY": 342,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3143,
+   "y": 2522
+  },
+  "tech_2": {
+   "src": "sprites/25_投げ抜け4/tech_2.webp",
+   "w": 171,
+   "h": 292,
+   "pivotX": 84,
+   "pivotY": 291,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1773,
+   "y": 3881
+  },
+  "tech_3": {
+   "src": "sprites/25_投げ抜け4/tech_3.webp",
+   "w": 227,
+   "h": 334,
+   "pivotX": 106,
+   "pivotY": 332,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3170,
+   "y": 2880
+  },
+  "tech_4": {
+   "src": "sprites/25_投げ抜け4/tech_4.webp",
+   "w": 246,
+   "h": 400,
+   "pivotX": 79,
+   "pivotY": 398,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3710,
+   "y": 929
+  },
+  "46-1": {
+   "src": "sprites/26_敗北登場/46-1.webp",
+   "w": 155,
+   "h": 360,
+   "pivotX": 68,
+   "pivotY": 358,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2359,
+   "y": 2145
+  },
+  "46-2": {
+   "src": "sprites/26_敗北登場/46-2.webp",
+   "w": 169,
+   "h": 375,
+   "pivotX": 84,
+   "pivotY": 373,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3160,
+   "y": 1761
+  },
+  "46-3": {
+   "src": "sprites/26_敗北登場/46-3.webp",
+   "w": 153,
+   "h": 356,
+   "pivotX": 77,
+   "pivotY": 352,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2979,
+   "y": 2145
+  },
+  "46-4": {
+   "src": "sprites/26_敗北登場/46-4.webp",
+   "w": 154,
+   "h": 336,
+   "pivotX": 86,
+   "pivotY": 333,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3012,
+   "y": 2880
+  },
+  "47": {
+   "src": "sprites/26_敗北登場/47.webp",
+   "w": 190,
+   "h": 355,
+   "pivotX": 72,
+   "pivotY": 353,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3330,
+   "y": 2145
+  },
+  "47-2": {
+   "src": "sprites/26_敗北登場/47-2.webp",
+   "w": 206,
+   "h": 365,
+   "pivotX": 87,
+   "pivotY": 362,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1488,
+   "y": 2145
+  },
+  "47-3": {
+   "src": "sprites/26_敗北登場/47-3.webp",
+   "w": 276,
+   "h": 429,
+   "pivotX": 79,
+   "pivotY": 427,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2736,
+   "y": 487
+  },
+  "47-4": {
+   "src": "sprites/26_敗北登場/47-4.webp",
+   "w": 244,
+   "h": 389,
+   "pivotX": 95,
+   "pivotY": 381,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2528,
+   "y": 1359
+  },
+  "47-5": {
+   "src": "sprites/26_敗北登場/47-5.webp",
+   "w": 209,
+   "h": 424,
+   "pivotX": 104,
+   "pivotY": 423,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 434,
+   "y": 929
+  },
+  "4-1": {
+   "src": "sprites/27_立くらい_吹っ飛び食らい/4-1.webp",
+   "w": 231,
+   "h": 354,
+   "pivotX": 124,
+   "pivotY": 352,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 318,
+   "y": 2522
+  },
+  "5": {
+   "src": "sprites/27_立くらい_吹っ飛び食らい/5.webp",
+   "w": 243,
+   "h": 293,
+   "pivotX": 127,
+   "pivotY": 279,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1526,
+   "y": 3881
+  },
+  "6": {
+   "src": "sprites/27_立くらい_吹っ飛び食らい/6.webp",
+   "w": 324,
+   "h": 306,
+   "pivotX": 133,
+   "pivotY": 305,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1799,
+   "y": 3563
+  },
+  "6-1": {
+   "src": "sprites/27_立くらい_吹っ飛び食らい/6-1.webp",
+   "w": 361,
+   "h": 128,
+   "pivotX": 180,
+   "pivotY": 127,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 922,
+   "y": 5223
+  },
+  "2": {
+   "src": "sprites/28_立ち関係/2.webp",
+   "w": 214,
+   "h": 428,
+   "pivotX": 118,
+   "pivotY": 426,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3269,
+   "y": 487
+  },
+  "2-1": {
+   "src": "sprites/28_立ち関係/2-1.webp",
+   "w": 213,
+   "h": 426,
+   "pivotX": 122,
+   "pivotY": 424,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 929
+  },
+  "2-2": {
+   "src": "sprites/28_立ち関係/2-2.webp",
+   "w": 211,
+   "h": 424,
+   "pivotX": 132,
+   "pivotY": 422,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 219,
+   "y": 929
+  },
+  "2-3": {
+   "src": "sprites/28_立ち関係/2-3.webp",
+   "w": 215,
+   "h": 433,
+   "pivotX": 122,
+   "pivotY": 431,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2298,
+   "y": 487
+  },
+  "3": {
+   "src": "sprites/28_立ち関係/3.webp",
+   "w": 221,
+   "h": 438,
+   "pivotX": 123,
+   "pivotY": 436,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 487
+  },
+  "4": {
+   "src": "sprites/28_立ち関係/4.webp",
+   "w": 197,
+   "h": 380,
+   "pivotX": 111,
+   "pivotY": 378,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 1761
+  },
+  "18-3": {
+   "src": "sprites/29_補足6コマ/18-3.webp",
+   "w": 373,
+   "h": 265,
+   "pivotX": 137,
+   "pivotY": 262,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1960,
+   "y": 4181
+  },
+  "26": {
+   "src": "sprites/29_補足6コマ/26.webp",
+   "w": 202,
+   "h": 314,
+   "pivotX": 68,
+   "pivotY": 312,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 821,
+   "y": 3563
+  },
+  "27": {
+   "src": "sprites/37_傘五段回し_v2/27.webp",
+   "w": 217,
+   "h": 336,
+   "pivotX": 76,
+   "pivotY": 333,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2791,
+   "y": 2880
+  },
+  "28": {
+   "src": "sprites/29_補足6コマ/28.webp",
+   "w": 319,
+   "h": 238,
+   "pivotX": 117,
+   "pivotY": 267,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2786,
+   "y": 4732
+  },
+  "29": {
+   "src": "sprites/29_補足6コマ/29.webp",
+   "w": 324,
+   "h": 354,
+   "pivotX": 156,
+   "pivotY": 322,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3524,
+   "y": 2145
+  },
+  "43": {
+   "src": "sprites/30_起き上がり投げられ/43.webp",
+   "w": 360,
+   "h": 128,
+   "pivotX": 180,
+   "pivotY": 127,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1652,
+   "y": 5223
+  },
+  "43-1": {
+   "src": "sprites/30_起き上がり投げられ/43-1.webp",
+   "w": 331,
+   "h": 169,
+   "pivotX": 166,
+   "pivotY": 168,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 587,
+   "y": 5223
+  },
+  "43-2": {
+   "src": "sprites/30_起き上がり投げられ/43-2.webp",
+   "w": 298,
+   "h": 239,
+   "pivotX": 145,
+   "pivotY": 238,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2484,
+   "y": 4732
+  },
+  "43-3": {
+   "src": "sprites/30_起き上がり投げられ/43-3.webp",
+   "w": 201,
+   "h": 388,
+   "pivotX": 73,
+   "pivotY": 386,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3073,
+   "y": 1359
+  },
+  "14": {
+   "src": "sprites/31_近距離ｋ/14.webp",
+   "w": 232,
+   "h": 396,
+   "pivotX": 118,
+   "pivotY": 394,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 497,
+   "y": 1359
+  },
+  "14-1": {
+   "src": "sprites/31_近距離ｋ/14-1.webp",
+   "w": 237,
+   "h": 396,
+   "pivotX": 118,
+   "pivotY": 394,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 256,
+   "y": 1359
+  },
+  "14-2": {
+   "src": "sprites/31_近距離ｋ/14-2.webp",
+   "w": 231,
+   "h": 410,
+   "pivotX": 87,
+   "pivotY": 408,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2459,
+   "y": 929
+  },
+  "14-3": {
+   "src": "sprites/31_近距離ｋ/14-3.webp",
+   "w": 227,
+   "h": 395,
+   "pivotX": 88,
+   "pivotY": 393,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1218,
+   "y": 1359
+  },
+  "14-4": {
+   "src": "sprites/31_近距離ｋ/14-4.webp",
+   "w": 240,
+   "h": 395,
+   "pivotX": 99,
+   "pivotY": 393,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 733,
+   "y": 1359
+  },
+  "14-5": {
+   "src": "sprites/31_近距離ｋ/14-5.webp",
+   "w": 246,
+   "h": 427,
+   "pivotX": 86,
+   "pivotY": 425,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3487,
+   "y": 487
+  },
+  "12-1": {
+   "src": "sprites/32_近距離ｐ2段目_しゃがみ_しゃがみガード/12-1.webp",
+   "w": 395,
+   "h": 377,
+   "pivotX": 112,
+   "pivotY": 375,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1194,
+   "y": 1761
+  },
+  "12-2": {
+   "src": "sprites/32_近距離ｐ2段目_しゃがみ_しゃがみガード/12-2.webp",
+   "w": 395,
+   "h": 377,
+   "pivotX": 112,
+   "pivotY": 375,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1593,
+   "y": 1761
+  },
+  "12-3": {
+   "src": "sprites/32_近距離ｐ2段目_しゃがみ_しゃがみガード/12-3.webp",
+   "w": 395,
+   "h": 377,
+   "pivotX": 112,
+   "pivotY": 375,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1992,
+   "y": 1761
+  },
+  "7": {
+   "src": "sprites/32_近距離ｐ2段目_しゃがみ_しゃがみガード/7.webp",
+   "w": 203,
+   "h": 314,
+   "pivotX": 107,
+   "pivotY": 312,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 408,
+   "y": 3563
+  },
+  "7-1": {
+   "src": "sprites/32_近距離ｐ2段目_しゃがみ_しゃがみガード/7-1.webp",
+   "w": 191,
+   "h": 339,
+   "pivotX": 89,
+   "pivotY": 337,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1409,
+   "y": 2880
+  },
+  "8": {
+   "src": "sprites/32_近距離ｐ2段目_しゃがみ_しゃがみガード/8.webp",
+   "w": 189,
+   "h": 265,
+   "pivotX": 82,
+   "pivotY": 263,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3003,
+   "y": 4181
+  },
+  "11": {
+   "src": "sprites/33_近距離ｐ_2段目の初段/11.webp",
+   "w": 239,
+   "h": 391,
+   "pivotX": 115,
+   "pivotY": 389,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1449,
+   "y": 1359
+  },
+  "11-1": {
+   "src": "sprites/33_近距離ｐ_2段目の初段/11-1.webp",
+   "w": 165,
+   "h": 370,
+   "pivotX": 76,
+   "pivotY": 368,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 827,
+   "y": 2145
+  },
+  "11-2": {
+   "src": "sprites/33_近距離ｐ_2段目の初段/11-2.webp",
+   "w": 283,
+   "h": 350,
+   "pivotX": 91,
+   "pivotY": 348,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1339,
+   "y": 2522
+  },
+  "11-3": {
+   "src": "sprites/33_近距離ｐ_2段目の初段/11-3.webp",
+   "w": 371,
+   "h": 378,
+   "pivotX": 116,
+   "pivotY": 375,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 420,
+   "y": 1761
+  },
+  "11-4": {
+   "src": "sprites/33_近距離ｐ_2段目の初段/11-4.webp",
+   "w": 405,
+   "h": 387,
+   "pivotX": 115,
+   "pivotY": 385,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3278,
+   "y": 1359
+  },
+  "12": {
+   "src": "sprites/33_近距離ｐ_2段目の初段/12.webp",
+   "w": 395,
+   "h": 377,
+   "pivotX": 112,
+   "pivotY": 375,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 795,
+   "y": 1761
+  },
+  "16": {
+   "src": "sprites/34_遠距離ｋ/16.webp",
+   "w": 277,
+   "h": 316,
+   "pivotX": 85,
+   "pivotY": 314,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2628,
+   "y": 3226
+  },
+  "16-1": {
+   "src": "sprites/34_遠距離ｋ/16-1.webp",
+   "w": 349,
+   "h": 327,
+   "pivotX": 108,
+   "pivotY": 325,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 353,
+   "y": 3226
+  },
+  "16-2": {
+   "src": "sprites/34_遠距離ｋ/16-2.webp",
+   "w": 352,
+   "h": 198,
+   "pivotX": 116,
+   "pivotY": 196,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2599,
+   "y": 4986
+  },
+  "16-3": {
+   "src": "sprites/34_遠距離ｋ/16-3.webp",
+   "w": 428,
+   "h": 201,
+   "pivotX": 125,
+   "pivotY": 199,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1937,
+   "y": 4986
+  },
+  "16-4": {
+   "src": "sprites/34_遠距離ｋ/16-4.webp",
+   "w": 457,
+   "h": 127,
+   "pivotX": 175,
+   "pivotY": 126,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2016,
+   "y": 5223
+  },
+  "16-5": {
+   "src": "sprites/34_遠距離ｋ/16-5.webp",
+   "w": 428,
+   "h": 94,
+   "pivotX": 97,
+   "pivotY": 88,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2477,
+   "y": 5223
+  },
+  "16-6": {
+   "src": "sprites/34_遠距離ｋ/16-6.webp",
+   "w": 365,
+   "h": 176,
+   "pivotX": 100,
+   "pivotY": 167,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 5223
+  },
+  "16-7": {
+   "src": "sprites/34_遠距離ｋ/16-7.webp",
+   "w": 308,
+   "h": 294,
+   "pivotX": 86,
+   "pivotY": 293,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 265,
+   "y": 3881
+  },
+  "13": {
+   "src": "sprites/35_遠距離ｐ/13.webp",
+   "w": 213,
+   "h": 379,
+   "pivotX": 115,
+   "pivotY": 377,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 203,
+   "y": 1761
+  },
+  "13-1": {
+   "src": "sprites/35_遠距離ｐ/13-1.webp",
+   "w": 213,
+   "h": 375,
+   "pivotX": 77,
+   "pivotY": 373,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2943,
+   "y": 1761
+  },
+  "13-2": {
+   "src": "sprites/35_遠距離ｐ/13-2.webp",
+   "w": 312,
+   "h": 354,
+   "pivotX": 106,
+   "pivotY": 352,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2,
+   "y": 2522
+  },
+  "13-3": {
+   "src": "sprites/35_遠距離ｐ/13-3.webp",
+   "w": 397,
+   "h": 347,
+   "pivotX": 129,
+   "pivotY": 345,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2066,
+   "y": 2522
+  },
+  "13-4": {
+   "src": "sprites/35_遠距離ｐ/13-4.webp",
+   "w": 471,
+   "h": 298,
+   "pivotX": 149,
+   "pivotY": 296,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 3248,
+   "y": 3563
+  },
+  "14-6": {
+   "src": "sprites/31_近距離ｋ/14-6.webp",
+   "w": 237,
+   "h": 395,
+   "pivotX": 120,
+   "pivotY": 393,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 977,
+   "y": 1359
+  },
+  "2-4": {
+   "src": "sprites/28_立ち関係/2-4.webp",
+   "w": 218,
+   "h": 435,
+   "pivotX": 116,
+   "pivotY": 433,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 1669,
+   "y": 487
+  },
+  "2-5": {
+   "src": "sprites/28_立ち関係/2-5.webp",
+   "w": 220,
+   "h": 436,
+   "pivotX": 109,
+   "pivotY": 434,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 908,
+   "y": 487
+  },
+  "46": {
+   "src": "sprites/26_敗北登場/46.webp",
+   "w": 138,
+   "h": 357,
+   "pivotX": 63,
+   "pivotY": 355,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2837,
+   "y": 2145
+  },
+  "47-1": {
+   "src": "sprites/26_敗北登場/47-1.webp",
+   "w": 193,
+   "h": 361,
+   "pivotX": 73,
+   "pivotY": 359,
+   "pivot": "foot",
+   "canvas": [
+    1024,
+    768
+   ],
+   "page": 0,
+   "x": 2162,
+   "y": 2145
+  }
+ },
+ "aliases": {},
+ "animations": {}
+}

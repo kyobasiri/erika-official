@@ -1,0 +1,233 @@
+{
+ "version": 3,
+ "system": {
+  "fps": 60,
+  "input": {
+   "buttons": "十字キー＋P/K/S",
+   "simultaneousWindow": 3,
+   "priority": "P+K+S > P+S/K+S > P+K > 単発",
+   "special": "方向+S",
+   "superPunch": "方向+P+S",
+   "superKick": "方向+K+S",
+   "max": "体力低下時 前+P+K+S",
+   "allButton": "P+K+S同時押しボタン：押した方向がそのキャラの超必殺技（体力低下時はMAX）の方向と一致し、ゲージがあればそれを優先。それ以外は投げ（後ろなら後ろ投げ、1・2・3ならリープアタック。優先度は最低）。歩きながら投げたい時はP+Kを使う",
+   "specialWindow": 10,
+   "buffer": 8,
+   "bufferNote": "先行入力は8Fから試して調整",
+   "stepWindow": 12
+  },
+  "fastestStartup": 5,
+  "throw": {
+   "startup": 4,
+   "whiffTotal": 25,
+   "notThrowableAfterStun": 4,
+   "techWindow": 10,
+   "techCondition": "立ち状態かつ攻撃行動中でない（しゃがみ投げ抜けなし）",
+   "techResult": "五分（両者を離す）",
+   "back": "後ろ（4・7）+P+K で後ろ投げ。1・2・3+P+K はリープアタック（しゃがみからは投げ抜けできないので、そのボタンを割り当てた）"
+  },
+  "wakeup": {
+   "invulnAfterStand": 3,
+   "actionableFrame": 4,
+   "throwInvulnAfterInvuln": 3,
+   "delay": {
+    "input": "ダウン中にS または ↓",
+    "extra": 15,
+    "show": "DELAY",
+    "note": "1回のダウンで1回だけ。無敵の扱いは通常の起き上がりと同じ"
+   }
+  },
+  "justGuard": {
+   "window": 4,
+   "lockoutAfterMiss": 12,
+   "advantage": 2,
+   "air": "なし（空中ガードがないため）"
+  },
+  "guardCrush": {
+   "stun": 45,
+   "gauge": 100,
+   "regenDelay": 90,
+   "regenPerFrame": 0.25,
+   "justGuardRecover": 10,
+   "comboScaling": 0.7,
+   "warnBelow": 0.25
+  },
+  "superMeter": {
+   "bars": 3,
+   "perBar": 1000,
+   "superCost": 1,
+   "maxCost": 2,
+   "carryOver": true,
+   "note": "1回のヒット/ガードで約100（1本あたり約10回）",
+   "onHitTaken": "攻撃を受けたら、相手が得た量の5割",
+   "onGuard": "ガードしたら、相手が得た量の3割",
+   "onWhiff": "空振りでは増えない"
+  },
+  "match": {
+   "roundsToWin": 2,
+   "roundTimeSec": 99,
+   "timeUp": "体力の多い方の勝ち。同じなら両者がラウンドを取る",
+   "suddenDeath": "両者2本になったら、体力・ゲージ満タン、99秒の1本勝負。サドンデスが2回起きたら両者負け",
+   "doubleKO": "同じフレームで両者の体力が0になったら、両者がラウンドを取る"
+  },
+  "guardLevels": {
+   "any": "上段：立ち・しゃがみどちらでもガード可",
+   "overhead": "中段：立ちガードのみ（ジャンプ攻撃はすべて中段）",
+   "low": "下段：しゃがみガードのみ",
+   "unblockable": "ガード不能（投げなど）"
+  },
+  "movement": {
+   "lockDuringMoves": true,
+   "note": "地上の技を出している間は十字キーで移動・ジャンプしない（方向入力はコマンド判定にだけ使う）。地上からジャンプする技も、技中の十字キー移動は不可"
+  },
+  "hp": {
+   "default": 1000,
+   "maxSuperThreshold": 0.5
+  },
+  "damage": {
+   "chipRate": 0.15,
+   "chipCanKO": false,
+   "maxDamage": 400,
+   "maxFromSuperRate": 0.5,
+   "hitstopLight": 10,
+   "hitstopHeavy": 15,
+   "hitstopNote": "技ごとに自由に設定。基本は10F（軽い技）／15F（重い技）"
+  },
+  "air": {
+   "guard": false,
+   "throw": false,
+   "justGuard": false
+  },
+  "counterHit": {
+   "hitstunBonus": 3,
+   "damageRate": 1.2,
+   "window": "出だし〜最後の攻撃判定の持続終わりまで（硬直中は対象外）",
+   "showText": "COUNTER",
+   "hitstopBonus": 5,
+   "note": "有利＋3F・ダメージ1.2倍とは別に、ヒットストップが＋5F長くなる"
+  },
+  "cancelOrder": "通常技→必殺技→超必殺技→MAX超必殺技（技ごとに可否を設定）",
+  "followUp": "キャラごと。基本ヒット時のみ、追加技からもキャンセル可",
+  "stepForward": {
+   "total": 18,
+   "dist": 200
+  },
+  "stepBack": {
+   "total": 22,
+   "dist": 160,
+   "throwInvuln": 7
+  },
+  "nearRange": {
+   "method": "押し合い判定のすき間（ボタンを押した瞬間に判定。立ち通常技のみ）",
+   "gap": 40,
+   "gapP": 40,
+   "gapK": 40
+  },
+  "guardCancel": {
+   "input2": "ガード硬直中に 6+P+K＝攻撃、66＝前移動、44＝後ろ移動",
+   "cost": 1,
+   "invuln": "出だしから攻撃判定の終わりまで完全無敵",
+   "damageRule": "低め（50前後）。とどめは刺せない。ヒットで相手を押し返し五分",
+   "note": "ゲージ1本。ガードクラッシュ中は使えない。移動は完全無敵で素早く進むだけ",
+   "display": "GUARD CANCEL"
+  },
+  "projectileClash": {
+   "rule": "飛び道具判定どうしが重なったら、相殺の強さを1ずつ減らし、0になった方が消える",
+   "default": 1
+  },
+  "superFreeze": {
+   "defaultLength": 20,
+   "stops": "相手・制限時間・飛び道具（自分だけ動く）",
+   "note": "相手から見た発生＝発生−暗転の長さ"
+  },
+  "push": {
+   "rule": "両者に押し合い判定があり重なったときだけ押し合う。どちらかに無ければすり抜ける。ジャンプで上下に離れれば飛び越えられる",
+   "pushSpeed": "歩きで押すときは歩く速さの半分（仮）"
+  },
+  "gameLoop": {
+   "rule": "計算は1/60秒ごとに1回（固定）。描画とは分ける。同じ入力なら必ず同じ結果（乱数はシード付き）",
+   "merit": "どのPCでも同じ速さ・入力だけでリプレイ・将来のオンライン対戦"
+  },
+  "displayText": {
+   "COUNTER": "カウンターヒット時",
+   "REVERSAL": "起き上がり・ガード硬直・くらい硬直が終わった最初のフレームに必殺技／超必殺技が出たとき",
+   "GUARD CANCEL": "ガードキャンセル行動を出したとき（攻撃・移動とも、当たらなくても表示）",
+   "CROSS UP": "相手の後ろ側からヒットしたとき（ガード時は出さない）"
+  },
+  "comboScaling": {
+   "perMove": 0.1,
+   "minRate": 0.5,
+   "unit": "技単位（多段技も1つと数える）",
+   "order": "1つ目100%、2つ目90%…6つ目以降50%",
+   "guardCrush": "ガードクラッシュ後のコンボはクラッシュ後の最初のヒットを1つ目として数え、70%を掛ける（例：超必殺技100%×70%、続くMAX 90%×70%）"
+  },
+  "juggle": {
+   "sameMove": "同じ技の出し直しは不可（多段技の続きは可）",
+   "window": 10,
+   "counterFirstHitWindow": 20,
+   "rule": "空中でくらってから猶予F以内なら追撃できる（基本10F、技ごとに変更可）。同じ技をもう一度出して当てるのは不可。1回の技の中の2段目・3段目は可。2段目以降は空中ヒットのルールに従う。カウンター時は初撃のみ猶予2倍"
+  },
+  "proximityGuard": {
+   "name": "影縫い",
+   "rule": "後ろを入れているとき、相手が攻撃判定のある行動中（発生前〜持続）で届く距離にいれば、後退せずその場でガードの構えをとる",
+   "range": "相手の技のリーチ＋余白（仮50px）／飛び道具は接近中のみ"
+  },
+  "stage": {
+   "zoom": false,
+   "viewWidth": "画面比���で決まる（16:9なら約1780px）",
+   "totalWidth": "見える範囲の2倍（初期位置を中心に前後へ同じ幅）",
+   "maxDistance": "見える範囲の横幅（画面外には出られない）",
+   "ceiling": 1500,
+   "ceilingNote": "足元の高さの上限は地面から1500px。画面に見えるのは地面から900pxまで（足元540pxを超えると頭が見切れ、900pxを超えると体ごと画面外）。画面外でも存在して普通��動き、落ちてくる。上限を超えたら位置を止めて頭打ち（折り返しは起き���い）。画面外にいる間は画面上端に位置の目印（矢印）を出す"
+  },
+  "facing": {
+   "turn": "押し合い判定が相手を追い越したら振り向く（振り向き2〜3F）",
+   "guardDir": "向きではなく相手の位置で決める。中心がほぼ重なっている（数px）ときと振り向き中は、どちらに入れてもガードできる"
+  },
+  "controls": {
+   "keyboard": "WASD移動、J=P、K=K、L=S、U=P+K、I=P+K+S",
+   "gamepad": "十字/スティック、X(□)=P、A(×)=K、B(○)=S、Y(△)=P+K、R1=P+K+S",
+   "rebind": true,
+   "note": "2人対戦はゲームパッド前提。Gamepad API対応"
+  },
+  "cpu": {
+   "required": true,
+   "note": "技データ（発生・硬直・リーチ）を同じJSONから読んで判断する"
+  },
+  "hitReaction": {
+   "types": {
+    "stagger": "のけぞり（地上のまま）",
+    "hold": "浮かせ・つなぎ：少し（基本3F）空中で止まり、その後落下",
+    "launch": "打ち上げ：高さ・横距離・追撃の有無と猶予を指定",
+    "blowback": "吹っ飛び：横距離・高さ・追撃の有無と猶予",
+    "knockdown": "ダウン：その場で倒れる",
+    "slam": "叩きつけ：地面でバウンド。バウンドの高さ・追撃の有無と猶予"
+   },
+   "unit": "攻撃判定ごと（1ヒットごと）",
+   "airHit": "空中の相手に「のけぞり」「ダウン」の技が当たった場合は、小さな打ち上げ（ダウン）として扱う",
+   "gravity": "ジャンプと同じ重力（約2.5px/F²）"
+  },
+  "trade": {
+   "attack": "同じフレームで攻撃が当たり合ったら両方にダメージ",
+   "throw": "投げ同士が同じフレームなら、1P側が投げて2P側が投げ抜けしたことにする（結果は投げ抜けと同じ五分）"
+  },
+  "pushback": {
+   "corner": "相手が画面端にいて下がれないとき、または下がる距離の途中で画面端に着いて距離が残ったときは、残りの分だけ攻撃側を下げる",
+   "perMove": "技ごとに押し返しの距離を設定",
+   "pushFrames": 8
+  },
+  "infiniteGuard": {
+   "air": "空中では同じ技は2回当たらない",
+   "ground": "技をつなげるごとにヒットバック（押し返し）が増える（何つ目から・どれだけ増やすかは調整）",
+   "display": "トレーニングモードでは「距離で届かない」原因が分かるよう、今のヒットバック量を表示する"
+  },
+  "characterStats": {
+   "method": "キャラごとに数値で直接決める（倍率ではない）",
+   "items": "体力・歩く速さ（前・後ろ）・ジャンプと大ジャンプ（踏み切り・滞空・着地・高さ・前後の横距離。大ジャンプの踏み切りはジャンプと同じ）"
+  },
+  "projectileLimit": "同じ飛び道具は画面に1つまで（違う技の飛び道具なら同時に出せる。相手とは別に数える）",
+  "commandDirection": "コマンドの前後は技を出した瞬間の向きを基準にする（2P側・左向きでは左右が入れ替わる）",
+  "hitEffects": "ヒット・ガード・ジャストガード・カウンターで火花の色と形を変える",
+  "moveInMoves": "技のコマごとに「このコマで進む距離(px)」を設定（前がプラス）。コマの表示フレーム数で均等に割って動く"
+ }
+}

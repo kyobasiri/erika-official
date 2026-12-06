@@ -20,7 +20,7 @@
   "superJumpForward": 580,
   "superJumpBack": 400,
   "nearGapP": 100,
-  "nearGapK": 80,
+  "nearGapK": 220,
   "autoCombo": {
    "button": "P",
    "steps": [
@@ -70,236 +70,6 @@
     }
    ]
   }
- },
- "system": {
-  "fps": 60,
-  "input": {
-   "buttons": "十字キー＋P/K/S",
-   "simultaneousWindow": 3,
-   "priority": "P+K+S > P+S/K+S > P+K > 単発",
-   "special": "方向+S",
-   "superPunch": "方向+P+S",
-   "superKick": "方向+K+S",
-   "max": "体力低下時 前+P+K+S",
-   "allButton": "P+K+S同時押しボタン：押した方向がそのキャラの超必殺技（体力低下時はMAX）の方向と一致し、ゲージがあればそれを優先。それ以外は投げ（後ろなら後ろ投げ、1・2・3ならリープアタック。優先度は最低）。歩きながら投げたい時はP+Kを使う",
-   "specialWindow": 10,
-   "buffer": 8,
-   "bufferNote": "先行入力は8Fから試して調整",
-   "stepWindow": 12
-  },
-  "fastestStartup": 5,
-  "throw": {
-   "startup": 4,
-   "whiffTotal": 25,
-   "notThrowableAfterStun": 4,
-   "techWindow": 10,
-   "techCondition": "立ち状態かつ攻撃行動中でない（しゃがみ投げ抜けなし）",
-   "techResult": "五分（両者を離す）",
-   "back": "後ろ（4・7）+P+K で後ろ投げ。1・2・3+P+K はリープアタック（しゃがみからは投げ抜けできないので、そのボタンを割り当てた）"
-  },
-  "wakeup": {
-   "invulnAfterStand": 3,
-   "actionableFrame": 4,
-   "throwInvulnAfterInvuln": 3,
-   "delay": {
-    "input": "ダウン中にS または ↓",
-    "extra": 15,
-    "show": "DELAY",
-    "note": "1回のダウンで1回だけ。無敵の扱いは通常の起き上がりと同じ"
-   }
-  },
-  "justGuard": {
-   "window": 4,
-   "lockoutAfterMiss": 12,
-   "advantage": 2,
-   "air": "なし（空中ガードがないため）"
-  },
-  "guardCrush": {
-   "stun": 45,
-   "gauge": 100,
-   "regenDelay": 90,
-   "regenPerFrame": 0.25,
-   "justGuardRecover": 10,
-   "comboScaling": 0.7,
-   "warnBelow": 0.25
-  },
-  "superMeter": {
-   "bars": 3,
-   "perBar": 1000,
-   "superCost": 1,
-   "maxCost": 2,
-   "carryOver": true,
-   "note": "1回のヒット/ガードで約100（1本あたり約10回）",
-   "onHitTaken": "攻撃を受けたら、相手が得た量の5割",
-   "onGuard": "ガードしたら、相手が得た量の3割",
-   "onWhiff": "空振りでは増えない"
-  },
-  "match": {
-   "roundsToWin": 2,
-   "roundTimeSec": 99,
-   "timeUp": "体力の多い方の勝ち。同じなら両者がラウンドを取る",
-   "suddenDeath": "両者2本になったら、体力・ゲージ満タン、99秒の1本勝負。サドンデスが2回起きたら両者負け",
-   "doubleKO": "同じフレームで両者の体力が0になったら、両者がラウンドを取る"
-  },
-  "guardLevels": {
-   "any": "上段：立ち・しゃがみどちらでもガード可",
-   "overhead": "中段：立ちガードのみ（ジャンプ攻撃はすべて中段）",
-   "low": "下段：しゃがみガードのみ",
-   "unblockable": "ガード不能（投げなど）"
-  },
-  "movement": {
-   "lockDuringMoves": true,
-   "note": "地上の技を出している間は十字キーで移動・ジャンプしない（方向入力はコマンド判定にだけ使う）。地上からジャンプする技も、技中の十字キー移動は不可"
-  },
-  "hp": {
-   "default": 1000,
-   "maxSuperThreshold": 0.5
-  },
-  "damage": {
-   "chipRate": 0.15,
-   "chipCanKO": false,
-   "maxDamage": 400,
-   "maxFromSuperRate": 0.5,
-   "hitstopLight": 10,
-   "hitstopHeavy": 15,
-   "hitstopNote": "技ごとに自由に設定。基本は10F（軽い技）／15F（重い技）"
-  },
-  "air": {
-   "guard": false,
-   "throw": false,
-   "justGuard": false
-  },
-  "counterHit": {
-   "hitstunBonus": 3,
-   "damageRate": 1.2,
-   "window": "出だし〜最後の攻撃判定の持続終わりまで（硬直中は対象外）",
-   "showText": "COUNTER",
-   "hitstopBonus": 5,
-   "note": "有利＋3F・ダメージ1.2倍とは別に、ヒットストップが＋5F長くなる"
-  },
-  "cancelOrder": "通常技→必殺技→超必殺技→MAX超必殺技（技ごとに可否を設定）",
-  "followUp": "キャラごと。基本ヒット時のみ、追加技からもキャンセル可",
-  "stepForward": {
-   "total": 18,
-   "dist": 200
-  },
-  "stepBack": {
-   "total": 22,
-   "dist": 160,
-   "throwInvuln": 7
-  },
-  "nearRange": {
-   "method": "押し合い判定のすき間（ボタンを押した瞬間に判定。立ち通常技のみ）",
-   "gap": 40,
-   "gapP": 40,
-   "gapK": 40
-  },
-  "guardCancel": {
-   "input2": "ガード硬直中に 6+P+K＝攻撃、66＝前移動、44＝後ろ移動",
-   "cost": 1,
-   "invuln": "出だしから攻撃判定の終わりまで完全無敵",
-   "damageRule": "低め（50前後）。とどめは刺せない。ヒットで相手を押し返し五分",
-   "note": "ゲージ1本。ガードクラッシュ中は使えない。移動は完全無敵で素早く進むだけ",
-   "display": "GUARD CANCEL"
-  },
-  "projectileClash": {
-   "rule": "飛び道具判定どうしが重なったら、相殺の強さを1ずつ減らし、0になった方が消える",
-   "default": 1
-  },
-  "superFreeze": {
-   "defaultLength": 20,
-   "stops": "相手・制限時間・飛び道具（自分だけ動く）",
-   "note": "相手から見た発生＝発生−暗転の長さ"
-  },
-  "push": {
-   "rule": "両者に押し合い判定があり重なったときだけ押し合う。どちらかに無ければすり抜ける。ジャンプで上下に離れれば飛び越えられる",
-   "pushSpeed": "歩きで押すときは歩く速さの半分（仮）"
-  },
-  "gameLoop": {
-   "rule": "計算は1/60秒ごとに1回（固定）。描画とは分ける。同じ入力なら必ず同じ結果（乱数はシード付き）",
-   "merit": "どのPCでも同じ速さ・入力だけでリプレイ・将来のオンライン対戦"
-  },
-  "displayText": {
-   "COUNTER": "カウンターヒット時",
-   "REVERSAL": "起き上がり・ガード硬直・くらい硬直が終わった最初のフレームに必殺技／超必殺技が出たとき",
-   "GUARD CANCEL": "ガードキャンセル行動を出したとき（攻撃・移動とも、当たらなくても表示）",
-   "CROSS UP": "相手の後ろ側からヒットしたとき（ガード時は出さない）"
-  },
-  "comboScaling": {
-   "perMove": 0.1,
-   "minRate": 0.5,
-   "unit": "技単位（多段技も1つと数える）",
-   "order": "1つ目100%、2つ目90%…6つ目以降50%",
-   "guardCrush": "ガードクラッシュ後のコンボはクラッシュ後の最初のヒットを1つ目として数え、70%を掛ける（例：超必殺技100%×70%、続くMAX 90%×70%）"
-  },
-  "juggle": {
-   "sameMove": "同じ技の出し直しは不可（多段技の続きは可）",
-   "window": 10,
-   "counterFirstHitWindow": 20,
-   "rule": "空中でくらってから猶予F以内なら追撃できる（基本10F、技ごとに変更可）。同じ技をもう一度出して当てるのは不可。1回の技の中の2段目・3段目は可。2段目以降は空中ヒットのルールに従う。カウンター時は初撃のみ猶予2倍"
-  },
-  "proximityGuard": {
-   "name": "影縫い",
-   "rule": "後ろを入れているとき、相手が攻撃判定のある行動中（発生前〜持続）で届く距離にいれば、後退せずその場でガードの構えをとる",
-   "range": "相手の技のリーチ＋余白（仮50px）／飛び道具は接近中のみ"
-  },
-  "stage": {
-   "zoom": false,
-   "viewWidth": "画面比率で決まる（16:9なら約1780px）",
-   "totalWidth": "見える範囲の2倍（初期位置を中心に前後へ同じ幅）",
-   "maxDistance": "見える範囲の横幅（画面外には出られない）",
-   "ceiling": 1500,
-   "ceilingNote": "足元の高さの上限は地面から1500px。画面に見えるのは地面から900pxまで（足元540pxを超えると頭が見切れ、900pxを超えると体ごと画面外）。画面外でも存在して普通に動き、落ちてくる。上限を超えたら位置を止めて頭打ち（折り返しは起きない）。画面外にいる間は画面上端に位置の目印（矢印）を出す"
-  },
-  "facing": {
-   "turn": "押し合い判定が相手を追い越したら振り向く（振り向き2〜3F）",
-   "guardDir": "向きではなく相手の位置で決める。中心がほぼ重なっている（数px）ときと振り向き中は、どちらに入れてもガードできる"
-  },
-  "controls": {
-   "keyboard": "WASD移動、J=P、K=K、L=S、U=P+K、I=P+K+S",
-   "gamepad": "十字/スティック、X(□)=P、A(×)=K、B(○)=S、Y(△)=P+K、R1=P+K+S",
-   "rebind": true,
-   "note": "2人対戦はゲームパッド前提。Gamepad API対応"
-  },
-  "cpu": {
-   "required": true,
-   "note": "技データ（発生・硬直・リーチ）を同じJSONから読んで判断する"
-  },
-  "hitReaction": {
-   "types": {
-    "stagger": "のけぞり（地上のまま）",
-    "hold": "浮かせ・つなぎ：少し（基本3F）空中で止まり、その後落下",
-    "launch": "打ち上げ：高さ・横距離・追撃の有無と猶予を指定",
-    "blowback": "吹っ飛び：横距離・高さ・追撃の有無と猶予",
-    "knockdown": "ダウン：その場で倒れる",
-    "slam": "叩きつけ：地面でバウンド。バウンドの高さ・追撃の有無と猶予"
-   },
-   "unit": "攻撃判定ごと（1ヒットごと）",
-   "airHit": "空中の相手に「のけぞり」「ダウン」の技が当たった場合は、小さな打ち上げ（ダウン）として扱う",
-   "gravity": "ジャンプと同じ重力（約2.5px/F²）"
-  },
-  "trade": {
-   "attack": "同じフレームで攻撃が当たり合ったら両方にダメージ",
-   "throw": "投げ同士が同じフレームなら、1P側が投げて2P側が投げ抜けしたことにする（結果は投げ抜けと同じ五分）"
-  },
-  "pushback": {
-   "corner": "相手が画面端にいて下がれないとき、または下がる距離の途中で画面端に着いて距離が残ったときは、残りの分だけ攻撃側を下げる",
-   "perMove": "技ごとに押し返しの距離を設定",
-   "pushFrames": 8
-  },
-  "infiniteGuard": {
-   "air": "空中では同じ技は2回当たらない",
-   "ground": "技をつなげるごとにヒットバック（押し返し）が増える（何つ目から・どれだけ増やすかは調整）",
-   "display": "トレーニングモードでは「距離で届かない」原因が分かるよう、今のヒットバック量を表示する"
-  },
-  "characterStats": {
-   "method": "キャラごとに数値で直接決める（倍率ではない）",
-   "items": "体力・歩く速さ（前・後ろ）・ジャンプと大ジャンプ（踏み切り・滞空・着地・高さ・前後の横距離。大ジャンプの踏み切りはジャンプと同じ）"
-  },
-  "projectileLimit": "同じ飛び道具は画面に1つまで（違う技の飛び道具なら同時に出せる。相手とは別に数える）",
-  "commandDirection": "コマンドの前後は技を出した瞬間の向きを基準にする（2P側・左向きでは左右が入れ替わる）",
-  "hitEffects": "ヒット・ガード・ジャストガード・カウンターで火花の色と形を変える",
-  "moveInMoves": "技のコマごとに「このコマで進む距離(px)」を設定（前がプラス）。コマの表示フレーム数で均等に割って動く"
  },
  "sprites": {
   "2": {
@@ -11396,7 +11166,7 @@
      ]
     }
    ],
-   "damage": 30,
+   "damage": 40,
    "hitstun": 13,
    "blockstun": 10,
    "hitstop": 10,
@@ -11647,7 +11417,7 @@
      ]
     }
    ],
-   "damage": 80,
+   "damage": 100,
    "hitstun": 20,
    "blockstun": 14,
    "hitstop": 20,
@@ -11687,7 +11457,7 @@
    "frames": [
     {
      "sprite": "12-1",
-     "dur": 4,
+     "dur": 2,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -11718,8 +11488,72 @@
      ]
     },
     {
+     "sprite": "11-1",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -88,
+       -348,
+       156,
+       91
+      ],
+      [
+       -117,
+       -250,
+       188,
+       113
+      ],
+      [
+       -147,
+       -130,
+       199,
+       126
+      ]
+     ],
+     "push": [
+      -38,
+      -267,
+      76,
+      266
+     ]
+    },
+    {
+     "sprite": "11-2",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -88,
+       -348,
+       204,
+       92
+      ],
+      [
+       -124,
+       -250,
+       238,
+       113
+      ],
+      [
+       -160,
+       -132,
+       227,
+       128
+      ]
+     ],
+     "push": [
+      -38,
+      -261,
+      74,
+      260
+     ]
+    },
+    {
      "sprite": "13_far_02",
-     "dur": 4,
+     "dur": 2,
      "state": "stand",
      "inv": "none",
      "phase": "startup",
@@ -11752,46 +11586,6 @@
     },
     {
      "sprite": "13_far_04",
-     "dur": 2,
-     "state": "stand",
-     "inv": "none",
-     "phase": "active",
-     "hit": [],
-     "hurt": [
-      [
-       -96,
-       -340,
-       125,
-       94
-      ],
-      [
-       -141,
-       -252,
-       206,
-       126
-      ],
-      [
-       -153,
-       -125,
-       223,
-       121
-      ],
-      [
-       41,
-       -254,
-       126,
-       55
-      ]
-     ],
-     "push": [
-      -40,
-      -281,
-      80,
-      280
-     ]
-    },
-    {
-     "sprite": "13_far_04",
      "dur": 6,
      "state": "stand",
      "inv": "none",
@@ -11800,8 +11594,8 @@
       [
        41,
        -325,
-       261,
-       126
+       309,
+       169
       ],
       [
        81,
@@ -11850,51 +11644,11 @@
      ]
     },
     {
-     "sprite": "13_far_04",
-     "dur": 3,
+     "sprite": "13_far_02",
+     "dur": 2,
      "state": "stand",
      "inv": "none",
-     "phase": "active",
-     "hit": [],
-     "hurt": [
-      [
-       -96,
-       -340,
-       125,
-       94
-      ],
-      [
-       -141,
-       -252,
-       206,
-       126
-      ],
-      [
-       -153,
-       -125,
-       223,
-       121
-      ],
-      [
-       41,
-       -254,
-       314,
-       94
-      ]
-     ],
-     "push": [
-      -40,
-      -281,
-      80,
-      280
-     ]
-    },
-    {
-     "sprite": "13_far_05",
-     "dur": 4,
-     "state": "stand",
-     "inv": "none",
-     "phase": "recovery",
+     "phase": "startup",
      "hurt": [
       [
        -99,
@@ -11923,8 +11677,72 @@
      ]
     },
     {
+     "sprite": "11-2",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -88,
+       -348,
+       204,
+       92
+      ],
+      [
+       -124,
+       -250,
+       238,
+       113
+      ],
+      [
+       -160,
+       -132,
+       227,
+       128
+      ]
+     ],
+     "push": [
+      -38,
+      -261,
+      74,
+      260
+     ]
+    },
+    {
+     "sprite": "11-1",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -88,
+       -348,
+       156,
+       91
+      ],
+      [
+       -117,
+       -250,
+       188,
+       113
+      ],
+      [
+       -147,
+       -130,
+       199,
+       126
+      ]
+     ],
+     "push": [
+      -38,
+      -267,
+      76,
+      266
+     ]
+    },
+    {
      "sprite": "12-1",
-     "dur": 4,
+     "dur": 2,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -11955,7 +11773,7 @@
      ]
     }
    ],
-   "damage": 100,
+   "damage": 85,
    "hitstun": 16,
    "blockstun": 10,
    "hitstop": 10,
@@ -12024,7 +11842,8 @@
       -225,
       64,
       224
-     ]
+     ],
+     "mx": 75
     },
     {
      "sprite": "14_kick_02",
@@ -12057,11 +11876,12 @@
       -238,
       68,
       238
-     ]
+     ],
+     "mx": 75
     },
     {
      "sprite": "14_kick_03",
-     "dur": 7,
+     "dur": 10,
      "state": "stand",
      "inv": "none",
      "phase": "active",
@@ -12073,10 +11893,10 @@
        94
       ],
       [
-       -3,
-       -374,
-       143,
-       264
+       -6,
+       -390,
+       125,
+       382
       ]
      ],
      "hurt": [
@@ -12114,7 +11934,7 @@
     },
     {
      "sprite": "14_kick_04",
-     "dur": 4,
+     "dur": 5,
      "state": "stand",
      "inv": "none",
      "phase": "recovery",
@@ -12147,7 +11967,7 @@
     },
     {
      "sprite": "14_kick_01",
-     "dur": 3,
+     "dur": 2,
      "state": "stand",
      "inv": "none",
      "phase": "startup",
@@ -12179,9 +11999,9 @@
      ]
     }
    ],
-   "damage": 120,
-   "hitstun": 16,
-   "blockstun": 12,
+   "damage": 80,
+   "hitstun": 20,
+   "blockstun": 16,
    "hitstop": 10,
    "cancel": [
     "special",
@@ -12200,7 +12020,7 @@
    "chip": 0,
    "cancelWindow": {
     "from": 7,
-    "to": 13,
+    "to": 16,
     "on": "hitguard"
    },
    "source": "v5_14_single",
@@ -12250,7 +12070,8 @@
       -238,
       68,
       238
-     ]
+     ],
+     "mx": 20
     },
     {
      "sprite": "heel_03",
@@ -12283,7 +12104,8 @@
       -238,
       68,
       238
-     ]
+     ],
+     "mx": 20
     },
     {
      "sprite": "heel_04",
@@ -12317,7 +12139,8 @@
       -247,
       70,
       246
-     ]
+     ],
+     "mx": 20
     },
     {
      "sprite": "heel_05",
@@ -12353,10 +12176,10 @@
      ],
      "hit": [
       [
-       61,
-       -192,
-       134,
-       189
+       11,
+       -206,
+       223,
+       206
       ]
      ],
      "throw": [],
@@ -12365,11 +12188,12 @@
        "type": "sparkle",
        "when": "hit"
       }
-     ]
+     ],
+     "mx": 80
     },
     {
      "sprite": "heel_06",
-     "dur": 6,
+     "dur": 2,
      "state": "stand",
      "inv": "none",
      "phase": "recovery",
@@ -12402,7 +12226,7 @@
     },
     {
      "sprite": "heel_04",
-     "dur": 3,
+     "dur": 4,
      "state": "stand",
      "inv": "none",
      "phase": "active_mid",
@@ -12436,7 +12260,7 @@
     },
     {
      "sprite": "heel_02",
-     "dur": 3,
+     "dur": 7,
      "state": "stand",
      "inv": "none",
      "phase": "startup",
@@ -12501,7 +12325,7 @@
      ]
     }
    ],
-   "damage": 65,
+   "damage": 45,
    "hitstun": 17,
    "blockstun": 12,
    "hitstop": 10,
@@ -12511,7 +12335,7 @@
     "super"
    ],
    "knockdown": false,
-   "guard": "overhead",
+   "guard": "any",
    "label": "近K追加（踵落とし）",
    "category": "normal",
    "command": "K（近Kヒット時）",
@@ -12541,8 +12365,40 @@
   "kick_far": {
    "frames": [
     {
+     "sprite": "14_kick_01",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -82,
+       -362,
+       156,
+       97
+      ],
+      [
+       -86,
+       -262,
+       149,
+       120
+      ],
+      [
+       -88,
+       -136,
+       152,
+       135
+      ]
+     ],
+     "push": [
+      -32,
+      -225,
+      64,
+      224
+     ]
+    },
+    {
      "sprite": "16_far_kick_03",
-     "dur": 6,
+     "dur": 2,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -12573,8 +12429,40 @@
      ]
     },
     {
+     "sprite": "14_kick_02",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -89,
+       -434,
+       104,
+       116
+      ],
+      [
+       -93,
+       -314,
+       204,
+       145
+      ],
+      [
+       -91,
+       -162,
+       199,
+       162
+      ]
+     ],
+     "push": [
+      -34,
+      -238,
+      68,
+      238
+     ]
+    },
+    {
      "sprite": "16_far_kick_02",
-     "dur": 6,
+     "dur": 4,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -12606,13 +12494,13 @@
     },
     {
      "sprite": "16_far_kick_04",
-     "dur": 7,
+     "dur": 9,
      "hit": [
       [
        125,
        -194,
-       263,
-       78
+       261,
+       106
       ]
      ],
      "state": "stand",
@@ -12651,41 +12539,40 @@
      ]
     },
     {
-     "sprite": "16_far_kick_04",
-     "dur": 4,
-     "hit": [],
+     "sprite": "14_kick_02",
+     "dur": 3,
      "state": "stand",
      "inv": "none",
      "hurt": [
       [
-       -73,
-       -335,
-       132,
-       88
+       -89,
+       -434,
+       104,
+       116
       ],
       [
-       -72,
-       -247,
-       397,
-       119
+       -93,
+       -314,
+       204,
+       145
       ],
       [
-       -45,
-       -127,
-       218,
-       123
+       -91,
+       -162,
+       199,
+       162
       ]
      ],
      "push": [
-      -5,
-      -211,
-      60,
-      210
+      -34,
+      -238,
+      68,
+      238
      ]
     },
     {
      "sprite": "16_far_kick_05",
-     "dur": 8,
+     "dur": 3,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -12717,7 +12604,7 @@
     },
     {
      "sprite": "16_far_kick_03",
-     "dur": 4,
+     "dur": 3,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -12746,9 +12633,41 @@
       64,
       224
      ]
+    },
+    {
+     "sprite": "14_kick_01",
+     "dur": 4,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -82,
+       -362,
+       156,
+       97
+      ],
+      [
+       -86,
+       -262,
+       149,
+       120
+      ],
+      [
+       -88,
+       -136,
+       152,
+       135
+      ]
+     ],
+     "push": [
+      -32,
+      -225,
+      64,
+      224
+     ]
     }
    ],
-   "damage": 110,
+   "damage": 100,
    "hitstun": 20,
    "blockstun": 15,
    "hitstop": 10,
@@ -13039,7 +12958,7 @@
      ]
     }
    ],
-   "damage": 50,
+   "damage": 80,
    "hitstun": 0,
    "blockstun": 15,
    "hitstop": 10,
@@ -14853,6 +14772,10 @@
       },
       {
        "type": "glitter"
+      },
+      {
+       "type": "m_spark_m",
+       "when": "hit"
       }
      ]
     },
@@ -14908,6 +14831,11 @@
       {
        "type": "crescent",
        "rot": 180
+      },
+      {
+       "type": "m_whirl",
+       "at": "body",
+       "follow": true
       }
      ]
     },
@@ -15125,10 +15053,10 @@
     }
    ],
    "loop": false,
-   "label": "月回転",
+   "label": "ジゼルトリガー",
    "category": "special",
    "command": "方向+S（仮）",
-   "damage": 80,
+   "damage": 60,
    "chip": 20,
    "hitstun": 21,
    "blockstun": 17,
@@ -15144,7 +15072,7 @@
     "special_anti_air_set:K"
    ],
    "deriveWindow": {
-    "from": 13,
+    "from": 11,
     "to": 23
    },
    "note": "派生しなければここで終わる",
@@ -15161,7 +15089,7 @@
      "type": "stagger"
     }
    ],
-   "hitPush": 135,
+   "hitPush": 40,
    "guardPush": 90
   },
   "special_push": {
@@ -15207,6 +15135,12 @@
       {
        "type": "shards",
        "x": 60
+      },
+      {
+       "type": "m_cards",
+       "at": "body",
+       "x": 10,
+       "y": -60
       }
      ]
     },
@@ -15316,7 +15250,7 @@
    "cancel": [],
    "knockdown": false,
    "guard": "any",
-   "label": "月押し出し（飛び道具）",
+   "label": "ジゼルスパイラル",
    "category": "special",
    "command": "月回転中にP",
    "meterOnHit": 150,
@@ -15324,8 +15258,8 @@
    "guardDamage": 10,
    "chip": 9,
    "spawn": {
-    "move": "projectile",
-    "frame": 6
+    "move": "projectile_2",
+    "frame": 7
    },
    "note": "自分には攻撃判定なし。spawn.frame で飛び道具(22)を出す",
    "source": "v7_21_push",
@@ -15335,6 +15269,22 @@
     "buttons": "P",
     "air": false,
     "range": ""
+   },
+   "hold": {
+    "button": "P",
+    "from": 1,
+    "to": 1,
+    "max": 60,
+    "levels": [
+     {
+      "at": 15,
+      "damage": 100,
+      "dist": 10,
+      "shot": {
+       "move": "projectile"
+      }
+     }
+    ]
    }
   },
   "projectile": {
@@ -15366,6 +15316,10 @@
       {
        "type": "trail",
        "at": "body"
+      },
+      {
+       "type": "m_spark_m",
+       "when": "hit"
       }
      ]
     },
@@ -16300,7 +16254,7 @@
      ]
     }
    ],
-   "damage": 60,
+   "damage": 75,
    "hitstun": 19,
    "blockstun": 15,
    "hitstop": 8,
@@ -16309,7 +16263,7 @@
    "knockdown": false,
    "guard": "any",
    "loop": true,
-   "label": "飛び道具",
+   "label": "スパイラル1",
    "category": "projectile",
    "command": "（月押し出しから発射）",
    "clashPower": 1,
@@ -17317,8 +17271,8 @@
       [
        27,
        -586,
-       245,
-       555
+       307,
+       572
       ],
       [
        113,
@@ -17337,8 +17291,8 @@
       [
        27,
        -585,
-       242,
-       552
+       236,
+       549
       ]
      ],
      "fx": [
@@ -17395,6 +17349,12 @@
        "type": "ring",
        "y": -200,
        "scale": 0.6
+      },
+      {
+       "type": "m_halfmoon",
+       "at": "body",
+       "x": 60,
+       "y": 80
       }
      ]
     },
@@ -17568,7 +17528,7 @@
    "cancel": [],
    "knockdown": false,
    "guard": "any",
-   "label": "置き対空",
+   "label": "ジゼルシェル",
    "category": "special",
    "command": "月回転中にK",
    "meterOnHit": 150,
@@ -17823,6 +17783,10 @@
        "type": "rise",
        "at": "foot",
        "follow": true
+      },
+      {
+       "type": "m_spark_m",
+       "when": "hit"
       }
      ]
     },
@@ -18257,7 +18221,7 @@
      "mx": 5
     }
    ],
-   "damage": 70,
+   "damage": 60,
    "hitstun": 0,
    "blockstun": 10,
    "hitstop": 10,
@@ -18266,7 +18230,7 @@
    ],
    "knockdown": true,
    "guard": "any",
-   "label": "対空",
+   "label": "ジゼルジャンプ",
    "category": "special",
    "command": "3+S（仮）",
    "meterOnHit": 100,
@@ -18402,6 +18366,13 @@
       -319,
       76,
       317
+     ],
+     "fx": [
+      {
+       "type": "m_dash",
+       "at": "foot",
+       "x": -60
+      }
      ]
     },
     {
@@ -18507,6 +18478,10 @@
        "x": -300,
        "y": 40,
        "follow": true
+      },
+      {
+       "type": "m_spark_m",
+       "when": "hit"
       }
      ]
     },
@@ -18977,7 +18952,7 @@
      ]
     }
    ],
-   "damage": 120,
+   "damage": 110,
    "hitstun": 24,
    "blockstun": 18,
    "hitstop": 15,
@@ -18986,7 +18961,7 @@
    ],
    "knockdown": false,
    "guard": "any",
-   "label": "突進",
+   "label": "ジゼルスケート",
    "category": "special",
    "command": "4+S（仮）",
    "meterOnHit": 200,
@@ -19098,6 +19073,10 @@
        "scale": 0.2,
        "x": 45,
        "y": 150
+      },
+      {
+       "type": "m_circle",
+       "at": "foot"
       }
      ]
     },
@@ -19475,6 +19454,15 @@
      "fx": [
       {
        "preset": "強い一撃"
+      },
+      {
+       "type": "m_burst",
+       "when": "hit",
+       "y": -220
+      },
+      {
+       "type": "m_spark_l",
+       "when": "hit"
       }
      ]
     },
@@ -23019,6 +23007,11 @@
        "type": "ring",
        "y": -200,
        "scale": 0.8
+      },
+      {
+       "type": "m_cardorb",
+       "at": "body",
+       "y": 40
       }
      ]
     },
@@ -23108,7 +23101,13 @@
      "inv": "strike",
      "phase": "月上昇",
      "hurt": [],
-     "push": null
+     "push": null,
+     "fx": [
+      {
+       "type": "m_pillar",
+       "at": "foot"
+      }
+     ]
     },
     {
      "sprite": "52_scene_013",
@@ -23199,6 +23198,12 @@
        "y": -530,
        "scale": 6.5,
        "x": -30
+      },
+      {
+       "type": "m_burst",
+       "when": "hit",
+       "y": -250,
+       "scale": 1.2
       }
      ]
     },
@@ -24895,6 +24900,5611 @@
     "length": 20,
     "all": true
    }
+  },
+  "special_anti_air_2": {
+   "frames": [
+    {
+     "sprite": "23_05_character",
+     "dur": 1,
+     "state": "stand",
+     "inv": "full",
+     "hurt": [
+      [
+       -79,
+       -280,
+       169,
+       73
+      ],
+      [
+       -86,
+       -200,
+       124,
+       91
+      ],
+      [
+       -119,
+       -105,
+       183,
+       101
+      ]
+     ],
+     "push": [
+      -34,
+      -239,
+      68,
+      238
+     ]
+    },
+    {
+     "sprite": "24v8_01",
+     "dur": 1,
+     "state": "stand",
+     "inv": "full",
+     "phase": "windup",
+     "hurt": [
+      [
+       29,
+       -471,
+       196,
+       128
+      ],
+      [
+       -79,
+       -339,
+       293,
+       156
+      ],
+      [
+       -118,
+       -178,
+       182,
+       175
+      ]
+     ],
+     "push": [
+      -34,
+      -239,
+      68,
+      238
+     ]
+    },
+    {
+     "sprite": "24v8_02",
+     "dur": 1,
+     "state": "stand",
+     "inv": "full",
+     "phase": "windup_hold",
+     "hurt": [
+      [
+       29,
+       -478,
+       196,
+       128
+      ],
+      [
+       -79,
+       -345,
+       293,
+       158
+      ],
+      [
+       -118,
+       -180,
+       182,
+       176
+      ]
+     ],
+     "push": [
+      -34,
+      -242,
+      68,
+      238
+     ]
+    },
+    {
+     "sprite": "24v8_03",
+     "dur": 1,
+     "state": "air",
+     "inv": "strike",
+     "phase": "takeoff",
+     "hurt": [
+      [
+       -36,
+       -464,
+       172,
+       121
+      ],
+      [
+       -78,
+       -336,
+       186,
+       148
+      ],
+      [
+       -68,
+       -181,
+       127,
+       165
+      ]
+     ],
+     "push": [
+      -34,
+      -251,
+      68,
+      238
+     ],
+     "fx": [
+      {
+       "type": "ripple",
+       "y": -180,
+       "scale": 0.75
+      },
+      {
+       "type": "orbit",
+       "y": -150,
+       "scale": 0.7
+      }
+     ]
+    },
+    {
+     "sprite": "24v8_03",
+     "dur": 1,
+     "state": "air",
+     "inv": "strike",
+     "phase": "takeoff",
+     "hurt": [
+      [
+       -36,
+       -464,
+       172,
+       121
+      ],
+      [
+       -78,
+       -336,
+       186,
+       148
+      ],
+      [
+       -68,
+       -181,
+       127,
+       165
+      ]
+     ],
+     "push": [
+      -34,
+      -251,
+      68,
+      238
+     ]
+    },
+    {
+     "sprite": "24v8_04",
+     "dur": 2,
+     "state": "air",
+     "inv": "strike",
+     "phase": "rise",
+     "hit": [
+      [
+       47,
+       -517,
+       179,
+       87
+      ],
+      [
+       92,
+       -430,
+       137,
+       415
+      ]
+     ],
+     "hurt": [
+      [
+       -34,
+       -535,
+       190,
+       133
+      ],
+      [
+       -81,
+       -396,
+       230,
+       163
+      ],
+      [
+       -70,
+       -226,
+       140,
+       183
+      ]
+     ],
+     "push": [
+      -34,
+      -278,
+      68,
+      238
+     ],
+     "my": 30,
+     "fx": [
+      {
+       "type": "rise",
+       "at": "foot",
+       "follow": true,
+       "y": -16,
+       "scale": 1.5
+      },
+      {
+       "type": "m_spark_l",
+       "when": "hit"
+      }
+     ],
+     "mx": 10
+    },
+    {
+     "sprite": "24v8_05",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "phase": "rise",
+     "hit": [
+      [
+       -25,
+       -535,
+       179,
+       87
+      ],
+      [
+       50,
+       -366,
+       114,
+       355
+      ]
+     ],
+     "hurt": [
+      [
+       -26,
+       -522,
+       173,
+       124
+      ],
+      [
+       -74,
+       -394,
+       203,
+       150
+      ],
+      [
+       -61,
+       -237,
+       128,
+       169
+      ]
+     ],
+     "push": [
+      -34,
+      -303,
+      68,
+      238
+     ],
+     "throw": [],
+     "my": 10,
+     "mx": 10
+    },
+    {
+     "sprite": "24v8_06",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "phase": "rise",
+     "hit": [],
+     "hurt": [
+      [
+       -40,
+       -605,
+       222,
+       135
+      ],
+      [
+       -81,
+       -463,
+       228,
+       168
+      ],
+      [
+       -68,
+       -290,
+       149,
+       188
+      ]
+     ],
+     "push": [
+      -36,
+      -351,
+      72,
+      252
+     ],
+     "throw": [],
+     "my": 20,
+     "mx": 10
+    },
+    {
+     "sprite": "24v8_10",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "phase": "fall",
+     "hurt": [
+      [
+       -25,
+       -605,
+       201,
+       133
+      ],
+      [
+       -75,
+       -467,
+       220,
+       163
+      ],
+      [
+       -63,
+       -297,
+       143,
+       183
+      ]
+     ],
+     "push": [
+      -36,
+      -365,
+      72,
+      252
+     ],
+     "hit": [
+      [
+       -27,
+       -567,
+       190,
+       92
+      ],
+      [
+       44,
+       -477,
+       121,
+       376
+      ]
+     ],
+     "throw": [],
+     "my": 20,
+     "mx": 10
+    },
+    {
+     "sprite": "24v8_07",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "phase": "apex",
+     "hit": [
+      [
+       -40,
+       -610,
+       220,
+       146
+      ],
+      [
+       44,
+       -477,
+       121,
+       376
+      ]
+     ],
+     "hurt": [
+      [
+       -32,
+       -605,
+       207,
+       131
+      ],
+      [
+       -76,
+       -469,
+       220,
+       160
+      ],
+      [
+       -63,
+       -302,
+       142,
+       180
+      ]
+     ],
+     "push": [
+      -36,
+      -371,
+      72,
+      252
+     ],
+     "throw": [],
+     "my": 30,
+     "mx": 10
+    },
+    {
+     "sprite": "24v8_07",
+     "dur": 10,
+     "state": "air",
+     "inv": "none",
+     "phase": "apex",
+     "hit": [],
+     "hurt": [
+      [
+       -32,
+       -605,
+       207,
+       131
+      ],
+      [
+       -76,
+       -469,
+       220,
+       160
+      ],
+      [
+       -63,
+       -302,
+       142,
+       180
+      ]
+     ],
+     "push": [
+      -36,
+      -371,
+      72,
+      252
+     ],
+     "throw": []
+    },
+    {
+     "sprite": "24v8_11",
+     "dur": 5,
+     "state": "air",
+     "inv": "none",
+     "phase": "fall",
+     "hurt": [
+      [
+       -22,
+       -567,
+       183,
+       131
+      ],
+      [
+       -71,
+       -430,
+       215,
+       159
+      ],
+      [
+       -60,
+       -264,
+       136,
+       179
+      ]
+     ],
+     "push": [
+      -36,
+      -334,
+      72,
+      252
+     ],
+     "my": -40,
+     "fx": [
+      {
+       "type": "glitter",
+       "follow": true
+      }
+     ]
+    },
+    {
+     "sprite": "24v8_12",
+     "dur": 4,
+     "state": "air",
+     "inv": "none",
+     "phase": "fall",
+     "hurt": [
+      [
+       -27,
+       -523,
+       182,
+       128
+      ],
+      [
+       -73,
+       -388,
+       202,
+       157
+      ],
+      [
+       -62,
+       -225,
+       134,
+       175
+      ]
+     ],
+     "push": [
+      -36,
+      -298,
+      72,
+      252
+     ],
+     "mx": 5,
+     "my": -30
+    },
+    {
+     "sprite": "24v8_13",
+     "dur": 3,
+     "state": "air",
+     "inv": "none",
+     "phase": "fall_recovery",
+     "hurt": [
+      [
+       -87,
+       -373,
+       134,
+       93
+      ],
+      [
+       -93,
+       -276,
+       144,
+       113
+      ],
+      [
+       -78,
+       -156,
+       120,
+       128
+      ]
+     ],
+     "push": [
+      -34,
+      -263,
+      68,
+      238
+     ],
+     "my": -20
+    },
+    {
+     "sprite": "24v8_14",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "phase": "near_ground",
+     "hurt": [
+      [
+       -96,
+       -375,
+       142,
+       98
+      ],
+      [
+       -102,
+       -272,
+       152,
+       120
+      ],
+      [
+       -87,
+       -145,
+       127,
+       136
+      ]
+     ],
+     "push": [
+      -36,
+      -260,
+      72,
+      252
+     ],
+     "mx": 5,
+     "my": -5
+    },
+    {
+     "sprite": "24v8_15",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "phase": "landing",
+     "hurt": [
+      [
+       -78,
+       -277,
+       108,
+       71
+      ],
+      [
+       -108,
+       -199,
+       146,
+       89
+      ],
+      [
+       -108,
+       -104,
+       150,
+       100
+      ]
+     ],
+     "push": [
+      -38,
+      -239,
+      76,
+      238
+     ],
+     "mx": 5
+    },
+    {
+     "sprite": "24v8_16",
+     "dur": 7,
+     "state": "stand",
+     "inv": "none",
+     "phase": "recovery",
+     "hurt": [
+      [
+       -78,
+       -313,
+       110,
+       82
+      ],
+      [
+       -108,
+       -225,
+       152,
+       102
+      ],
+      [
+       -109,
+       -117,
+       135,
+       113
+      ]
+     ],
+     "push": [
+      -38,
+      -267,
+      76,
+      266
+     ],
+     "mx": 5
+    }
+   ],
+   "damage": 80,
+   "hitstun": 0,
+   "blockstun": 10,
+   "hitstop": 10,
+   "cancel": [
+    "super_rush"
+   ],
+   "knockdown": true,
+   "guard": "any",
+   "label": "EXジゼルジャンプ",
+   "category": "special",
+   "command": "3+S（仮）",
+   "meterOnHit": 100,
+   "meterOnGuard": 25,
+   "guardDamage": 10,
+   "chip": 13,
+   "source": "v8_24_single",
+   "reactions": [
+    {
+     "type": "launch",
+     "height": 100,
+     "dist": 80,
+     "juggle": true,
+     "window": 20
+    },
+    {
+     "type": "blowback",
+     "height": 240,
+     "dist": 320,
+     "juggle": false
+    }
+   ],
+   "cmd": {
+    "use": "normal",
+    "dir": "2",
+    "buttons": "K+S",
+    "air": false,
+    "range": ""
+   },
+   "cancelWindow": {
+    "from": 6,
+    "to": 19,
+    "on": "hitguard"
+   },
+   "ex": true
+  },
+  "projectile_2": {
+   "frames": [
+    {
+     "sprite": "22_rotation_000",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -138,
+       -83,
+       216,
+       181
+      ]
+     ],
+     "clash": [
+      [
+       -75,
+       -75,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      },
+      {
+       "type": "m_spark_m",
+       "when": "hit"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_001",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -164,
+       -92,
+       242,
+       188
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_002",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -154,
+       -99,
+       228,
+       198
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       146,
+       146
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_003",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -173,
+       -100,
+       241,
+       204
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       140,
+       140
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_004",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -164,
+       -100,
+       234,
+       199
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_005",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -143,
+       -102,
+       215,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       144,
+       144
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_006",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -173,
+       -106,
+       249,
+       206
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       148,
+       148
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_007",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -174,
+       -106,
+       252,
+       204
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_008",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -135,
+       -106,
+       212,
+       203
+      ]
+     ],
+     "clash": [
+      [
+       -75,
+       -75,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_009",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -108,
+       -105,
+       186,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_010",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -125,
+       -109,
+       199,
+       193
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       146,
+       146
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_011",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -120,
+       -107,
+       190,
+       192
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_012",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -129,
+       -107,
+       199,
+       199
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_013",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -123,
+       -99,
+       195,
+       189
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       144,
+       144
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_014",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -121,
+       -98,
+       197,
+       197
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       148,
+       148
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_015",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -118,
+       -102,
+       196,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_016",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -111,
+       -95,
+       184,
+       189
+      ]
+     ],
+     "clash": [
+      [
+       -70,
+       -70,
+       143,
+       143
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_017",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -112,
+       -105,
+       190,
+       214
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_018",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -111,
+       -97,
+       181,
+       191
+      ]
+     ],
+     "clash": [
+      [
+       -67,
+       -67,
+       137,
+       137
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_019",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -109,
+       -100,
+       177,
+       206
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       140,
+       140
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_020",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -116,
+       -99,
+       187,
+       210
+      ]
+     ],
+     "clash": [
+      [
+       -71,
+       -71,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_021",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -110,
+       -98,
+       182,
+       206
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       144,
+       144
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_022",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -117,
+       -99,
+       193,
+       204
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       148,
+       148
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_023",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -111,
+       -98,
+       189,
+       211
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_024",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -99,
+       -97,
+       176,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -75,
+       -75,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_025",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -101,
+       -97,
+       179,
+       212
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_026",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -101,
+       -84,
+       175,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       146,
+       146
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_027",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -106,
+       -82,
+       176,
+       193
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_028",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -98,
+       -86,
+       168,
+       194
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_029",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -105,
+       -90,
+       177,
+       196
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       144,
+       144
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_030",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -101,
+       -84,
+       177,
+       192
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       148,
+       148
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_031",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -103,
+       -91,
+       181,
+       190
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    }
+   ],
+   "damage": 75,
+   "hitstun": 23,
+   "blockstun": 19,
+   "hitstop": 8,
+   "speed": 16,
+   "cancel": [],
+   "knockdown": false,
+   "guard": "any",
+   "loop": true,
+   "label": "スパイラル2",
+   "category": "projectile",
+   "command": "（月押し出しから発射）",
+   "clashPower": 1,
+   "cmd": {
+    "use": "none",
+    "dir": "any",
+    "buttons": "",
+    "air": false,
+    "range": ""
+   },
+   "reactions": [
+    {
+     "type": "stagger"
+    }
+   ],
+   "meterOnHit": 50,
+   "meterOnGuard": 25,
+   "guardDamage": 10,
+   "hitPush": 70,
+   "guardPush": 100,
+   "hitCount": 1
+  },
+  "special_rush_2": {
+   "frames": [
+    {
+     "sprite": "25_windup_squash",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "phase": "windup",
+     "hurt": [
+      [
+       -136,
+       -284,
+       236,
+       73
+      ],
+      [
+       -146,
+       -204,
+       221,
+       90
+      ],
+      [
+       -168,
+       -107,
+       242,
+       102
+      ]
+     ],
+     "push": [
+      -40,
+      -334,
+      85,
+      332
+     ]
+    },
+    {
+     "sprite": "CGS25_02",
+     "dur": 3,
+     "state": "stand",
+     "inv": "none",
+     "phase": "windup",
+     "hurt": [
+      [
+       -79,
+       -311,
+       121,
+       90
+      ],
+      [
+       -119,
+       -223,
+       228,
+       103
+      ],
+      [
+       -174,
+       -117,
+       243,
+       114
+      ]
+     ],
+     "push": [
+      -36,
+      -310,
+      73,
+      308
+     ]
+    },
+    {
+     "sprite": "25_dash_02",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "phase": "launch",
+     "mx": 48,
+     "hurt": [
+      [
+       -83,
+       -320,
+       121,
+       89
+      ],
+      [
+       -121,
+       -230,
+       236,
+       112
+      ],
+      [
+       -171,
+       -119,
+       232,
+       117
+      ]
+     ],
+     "push": [
+      -36,
+      -319,
+      76,
+      317
+     ],
+     "fx": [
+      {
+       "type": "m_groundwave",
+       "at": "foot",
+       "x": -120
+      }
+     ]
+    },
+    {
+     "sprite": "25_launch_stretch",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "phase": "launch",
+     "mx": 48,
+     "hurt": [
+      [
+       -87,
+       -322,
+       143,
+       92
+      ],
+      [
+       -133,
+       -230,
+       253,
+       112
+      ],
+      [
+       -187,
+       -125,
+       259,
+       120
+      ]
+     ],
+     "push": [
+      -40,
+      -322,
+      71,
+      320
+     ]
+    },
+    {
+     "sprite": "25_dash_03",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "phase": "rush",
+     "hit": [
+      [
+       -19,
+       -359,
+       328,
+       363
+      ]
+     ],
+     "mx": 64,
+     "hurt": [
+      [
+       -154,
+       -304,
+       201,
+       88
+      ],
+      [
+       -242,
+       -219,
+       361,
+       104
+      ],
+      [
+       -249,
+       -114,
+       361,
+       113
+      ]
+     ],
+     "push": [
+      -40,
+      -303,
+      80,
+      301
+     ],
+     "fx": [
+      {
+       "type": "shooting",
+       "at": "body",
+       "rot": 180,
+       "x": -200,
+       "y": -100,
+       "follow": true
+      },
+      {
+       "type": "blade",
+       "rot": 180,
+       "x": 100,
+       "y": 20,
+       "follow": true
+      },
+      {
+       "type": "shooting",
+       "x": -400,
+       "rot": 200,
+       "follow": true
+      },
+      {
+       "type": "shooting",
+       "rot": 220,
+       "x": -300,
+       "y": 40,
+       "follow": true
+      },
+      {
+       "type": "m_spark_l",
+       "when": "hit"
+      }
+     ]
+    },
+    {
+     "sprite": "25_rush_03_04_a",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "phase": "rush_interpolated",
+     "hit": [
+      [
+       -19,
+       -359,
+       328,
+       363
+      ]
+     ],
+     "mx": 90,
+     "hurt": [
+      [
+       -163,
+       -314,
+       434,
+       82
+      ],
+      [
+       -253,
+       -229,
+       395,
+       113
+      ],
+      [
+       -260,
+       -117,
+       402,
+       114
+      ]
+     ],
+     "push": [
+      -40,
+      -272,
+      82,
+      271
+     ],
+     "fx": [
+      {
+       "type": "shooting",
+       "at": "body",
+       "rot": 180,
+       "x": -200,
+       "y": -100,
+       "follow": true
+      },
+      {
+       "type": "blade",
+       "rot": 180,
+       "x": 100,
+       "y": 20,
+       "follow": true
+      },
+      {
+       "type": "shooting",
+       "x": -400,
+       "rot": 200,
+       "follow": true
+      },
+      {
+       "type": "shooting",
+       "rot": 220,
+       "x": -300,
+       "y": 40,
+       "follow": true
+      }
+     ],
+     "throw": []
+    },
+    {
+     "sprite": "25_rush_03_04_b",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "phase": "rush_interpolated",
+     "hit": [
+      [
+       -19,
+       -359,
+       328,
+       363
+      ]
+     ],
+     "mx": 90,
+     "hurt": [
+      [
+       -160,
+       -322,
+       434,
+       84
+      ],
+      [
+       -255,
+       -231,
+       395,
+       113
+      ],
+      [
+       -260,
+       -120,
+       402,
+       117
+      ]
+     ],
+     "push": [
+      -42,
+      -322,
+      82,
+      321
+     ],
+     "throw": []
+    },
+    {
+     "sprite": "25_dash_04",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "phase": "rush",
+     "hit": [
+      [
+       -19,
+       -359,
+       328,
+       363
+      ]
+     ],
+     "mx": 90,
+     "hurt": [
+      [
+       -162,
+       -323,
+       443,
+       85
+      ],
+      [
+       -259,
+       -232,
+       383,
+       112
+      ],
+      [
+       -262,
+       -121,
+       383,
+       122
+      ]
+     ],
+     "push": [
+      -44,
+      -327,
+      85,
+      325
+     ],
+     "throw": []
+    },
+    {
+     "sprite": "25_rush_04_05_a",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "phase": "rush_interpolated",
+     "hit": [
+      [
+       -19,
+       -359,
+       328,
+       363
+      ]
+     ],
+     "mx": 90,
+     "hurt": [
+      [
+       -162,
+       -328,
+       444,
+       85
+      ],
+      [
+       -259,
+       -236,
+       389,
+       113
+      ],
+      [
+       -264,
+       -123,
+       323,
+       119
+      ]
+     ],
+     "push": [
+      -41,
+      -327,
+      81,
+      326
+     ],
+     "throw": []
+    },
+    {
+     "sprite": "25_rush_04_05_b",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "phase": "rush_interpolated",
+     "hit": [
+      [
+       -19,
+       -359,
+       328,
+       363
+      ]
+     ],
+     "mx": 90,
+     "hurt": [
+      [
+       -161,
+       -324,
+       440,
+       85
+      ],
+      [
+       -256,
+       -238,
+       377,
+       110
+      ],
+      [
+       -262,
+       -130,
+       322,
+       127
+      ]
+     ],
+     "push": [
+      -38,
+      -325,
+      78,
+      325
+     ],
+     "throw": []
+    },
+    {
+     "sprite": "25_dash_05",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "phase": "rush",
+     "hit": [
+      [
+       -19,
+       -359,
+       328,
+       363
+      ]
+     ],
+     "mx": 90,
+     "hurt": [
+      [
+       -159,
+       -320,
+       437,
+       84
+      ],
+      [
+       -253,
+       -235,
+       394,
+       109
+      ],
+      [
+       -259,
+       -125,
+       315,
+       122
+      ]
+     ],
+     "push": [
+      -43,
+      -319,
+      83,
+      319
+     ],
+     "throw": []
+    },
+    {
+     "sprite": "25_03",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -165,
+       -296,
+       426,
+       77
+      ],
+      [
+       -309,
+       -220,
+       452,
+       104
+      ],
+      [
+       -311,
+       -111,
+       373,
+       110
+      ]
+     ],
+     "push": [
+      -41,
+      -296,
+      77,
+      295
+     ],
+     "hit": [
+      [
+       -19,
+       -359,
+       328,
+       363
+      ]
+     ],
+     "throw": [],
+     "mx": 90
+    },
+    {
+     "sprite": "25_04",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -161,
+       -295,
+       425,
+       76
+      ],
+      [
+       -308,
+       -221,
+       442,
+       103
+      ],
+      [
+       -308,
+       -113,
+       351,
+       112
+      ]
+     ],
+     "push": [
+      -37,
+      -297,
+      72,
+      296
+     ],
+     "hit": [
+      [
+       -19,
+       -359,
+       328,
+       363
+      ]
+     ],
+     "throw": [],
+     "mx": 90
+    },
+    {
+     "sprite": "25_03",
+     "dur": 10,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -146,
+       -299,
+       208,
+       81
+      ],
+      [
+       -309,
+       -220,
+       452,
+       104
+      ],
+      [
+       -311,
+       -111,
+       373,
+       110
+      ]
+     ],
+     "push": [
+      -38,
+      -300,
+      74,
+      299
+     ],
+     "hit": [],
+     "throw": []
+    },
+    {
+     "sprite": "25_brake_squash",
+     "dur": 6,
+     "state": "stand",
+     "inv": "none",
+     "phase": "brake",
+     "hurt": [
+      [
+       -92,
+       -348,
+       225,
+       103
+      ],
+      [
+       -136,
+       -250,
+       260,
+       119
+      ],
+      [
+       -195,
+       -129,
+       333,
+       124
+      ]
+     ],
+     "push": [
+      -44,
+      -323,
+      84,
+      321
+     ]
+    },
+    {
+     "sprite": "25_brake_rebound",
+     "dur": 5,
+     "state": "stand",
+     "inv": "none",
+     "phase": "recovery",
+     "hurt": [
+      [
+       -139,
+       -290,
+       244,
+       75
+      ],
+      [
+       -150,
+       -208,
+       228,
+       92
+      ],
+      [
+       -172,
+       -109,
+       249,
+       104
+      ]
+     ],
+     "push": [
+      -43,
+      -307,
+      83,
+      305
+     ]
+    }
+   ],
+   "damage": 130,
+   "hitstun": 24,
+   "blockstun": 24,
+   "hitstop": 15,
+   "cancel": [
+    "super_rush"
+   ],
+   "knockdown": false,
+   "guard": "any",
+   "label": "EXジゼルスケート",
+   "category": "special",
+   "command": "4+S（仮）",
+   "meterOnHit": 200,
+   "meterOnGuard": 50,
+   "guardDamage": 10,
+   "chip": 12,
+   "source": "v6_25_full",
+   "reactions": [
+    {
+     "type": "blowback",
+     "height": 600,
+     "dist": 100,
+     "juggle": true,
+     "window": 60
+    }
+   ],
+   "cmd": {
+    "use": "normal",
+    "dir": "4",
+    "buttons": "K+S",
+    "air": false,
+    "range": ""
+   },
+   "guardPush": 80,
+   "cancelWindow": {
+    "from": 15,
+    "to": 27,
+    "on": "hitguard"
+   },
+   "ex": true
+  },
+  "special_spin_2": {
+   "frames": [
+    {
+     "sprite": "20_4_original",
+     "dur": 3,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -74,
+       -356,
+       117,
+       93
+      ],
+      [
+       -80,
+       -256,
+       151,
+       118
+      ],
+      [
+       -69,
+       -133,
+       107,
+       129
+      ]
+     ],
+     "push": [
+      -40,
+      -281,
+      80,
+      280
+     ]
+    },
+    {
+     "sprite": "20_1_character",
+     "dur": 3,
+     "state": "stand",
+     "inv": "none",
+     "phase": "charge",
+     "hurt": [
+      [
+       -79,
+       -341,
+       153,
+       90
+      ],
+      [
+       -95,
+       -244,
+       163,
+       111
+      ],
+      [
+       -114,
+       -128,
+       166,
+       124
+      ]
+     ],
+     "push": [
+      -36,
+      -253,
+      72,
+      252
+     ]
+    },
+    {
+     "sprite": "CGS20_01",
+     "dur": 3,
+     "state": "stand",
+     "inv": "none",
+     "phase": "startup",
+     "hurt": [
+      [
+       -81,
+       -342,
+       153,
+       89
+      ],
+      [
+       -97,
+       -246,
+       173,
+       111
+      ],
+      [
+       -114,
+       -128,
+       165,
+       124
+      ]
+     ],
+     "push": [
+      -38,
+      -267,
+      76,
+      266
+     ]
+    },
+    {
+     "sprite": "20_moon_03",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -79,
+       -345,
+       349,
+       51
+      ],
+      [
+       -95,
+       -296,
+       194,
+       162
+      ],
+      [
+       -114,
+       -128,
+       166,
+       124
+      ]
+     ],
+     "push": [
+      -38,
+      -267,
+      76,
+      266
+     ],
+     "hit": [
+      [
+       7,
+       -365,
+       339,
+       293
+      ]
+     ],
+     "clash": [
+      [
+       15,
+       -359,
+       320,
+       280
+      ]
+     ],
+     "fx": [
+      {
+       "preset": "トリガーの光"
+      },
+      {
+       "type": "glitter"
+      },
+      {
+       "type": "m_spark_m",
+       "when": "hit"
+      }
+     ]
+    },
+    {
+     "sprite": "20-2",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -79,
+       -348,
+       328,
+       60
+      ],
+      [
+       -95,
+       -293,
+       177,
+       158
+      ],
+      [
+       -114,
+       -128,
+       167,
+       124
+      ]
+     ],
+     "push": [
+      -36,
+      -253,
+      72,
+      252
+     ],
+     "hit": [
+      [
+       7,
+       -365,
+       339,
+       293
+      ]
+     ],
+     "throw": [],
+     "clash": [
+      [
+       19,
+       -365,
+       314,
+       333
+      ]
+     ],
+     "fx": [
+      {
+       "type": "crescent",
+       "rot": 180
+      },
+      {
+       "type": "m_whirl",
+       "at": "body",
+       "follow": true
+      }
+     ]
+    },
+    {
+     "sprite": "20-3",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -79,
+       -338,
+       334,
+       49
+      ],
+      [
+       -99,
+       -294,
+       185,
+       164
+      ],
+      [
+       -114,
+       -128,
+       166,
+       124
+      ]
+     ],
+     "push": [
+      -36,
+      -253,
+      72,
+      252
+     ],
+     "hit": [
+      [
+       7,
+       -365,
+       339,
+       293
+      ]
+     ],
+     "throw": [],
+     "clash": [
+      [
+       15,
+       -361,
+       317,
+       336
+      ]
+     ]
+    },
+    {
+     "sprite": "20_moon_02",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -91,
+       -352,
+       347,
+       71
+      ],
+      [
+       -95,
+       -294,
+       169,
+       169
+      ],
+      [
+       -114,
+       -128,
+       166,
+       124
+      ]
+     ],
+     "push": [
+      -38,
+      -267,
+      76,
+      266
+     ],
+     "hit": [
+      [
+       7,
+       -365,
+       339,
+       293
+      ]
+     ],
+     "throw": [],
+     "clash": [
+      [
+       23,
+       -358,
+       289,
+       339
+      ]
+     ]
+    },
+    {
+     "sprite": "CGS20_01",
+     "dur": 3,
+     "state": "stand",
+     "inv": "none",
+     "phase": "startup",
+     "hurt": [
+      [
+       -81,
+       -342,
+       153,
+       89
+      ],
+      [
+       -97,
+       -246,
+       173,
+       111
+      ],
+      [
+       -114,
+       -128,
+       165,
+       124
+      ]
+     ],
+     "push": [
+      -38,
+      -267,
+      76,
+      266
+     ],
+     "clash": [
+      [
+       23,
+       -300,
+       239,
+       240
+      ]
+     ]
+    },
+    {
+     "sprite": "20_1_character",
+     "dur": 3,
+     "state": "stand",
+     "inv": "none",
+     "phase": "recovery",
+     "hurt": [
+      [
+       -79,
+       -341,
+       153,
+       90
+      ],
+      [
+       -95,
+       -244,
+       163,
+       111
+      ],
+      [
+       -114,
+       -128,
+       166,
+       124
+      ]
+     ],
+     "push": [
+      -36,
+      -253,
+      72,
+      252
+     ],
+     "clash": [
+      [
+       26,
+       -272,
+       207,
+       201
+      ]
+     ]
+    },
+    {
+     "sprite": "20_4_original",
+     "dur": 3,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -74,
+       -356,
+       117,
+       93
+      ],
+      [
+       -80,
+       -256,
+       151,
+       118
+      ],
+      [
+       -69,
+       -133,
+       107,
+       129
+      ]
+     ],
+     "push": [
+      -40,
+      -281,
+      80,
+      280
+     ]
+    }
+   ],
+   "loop": false,
+   "label": "EXジゼルトリガー",
+   "category": "special",
+   "command": "方向+S（仮）",
+   "damage": 120,
+   "chip": 20,
+   "hitstun": 21,
+   "blockstun": 17,
+   "hitstop": 10,
+   "knockdown": false,
+   "guard": "any",
+   "cancel": [],
+   "meterOnHit": 150,
+   "meterOnGuard": 50,
+   "guardDamage": 10,
+   "derive": [
+    "special_push_2:P",
+    "special_anti_air_set_2:K"
+   ],
+   "deriveWindow": {
+    "from": 10,
+    "to": 23
+   },
+   "note": "派生しなければここで終わる",
+   "source": "v7_20_spin",
+   "cmd": {
+    "use": "normal",
+    "dir": "any",
+    "buttons": "K+S",
+    "air": false,
+    "range": ""
+   },
+   "reactions": [
+    {
+     "type": "blowback",
+     "height": 120,
+     "dist": 10,
+     "juggle": true,
+     "window": 60
+    }
+   ],
+   "hitPush": 90,
+   "guardPush": 90,
+   "ex": true
+  },
+  "special_push_2": {
+   "frames": [
+    {
+     "sprite": "21_04_character",
+     "dur": 6,
+     "state": "stand",
+     "inv": "none",
+     "phase": "push",
+     "hurt": [
+      [
+       -94,
+       -306,
+       304,
+       87
+      ],
+      [
+       -142,
+       -219,
+       349,
+       102
+      ],
+      [
+       -213,
+       -119,
+       299,
+       116
+      ]
+     ],
+     "push": [
+      -34,
+      -238,
+      68,
+      238
+     ],
+     "fx": [
+      {
+       "type": "cross",
+       "at": "body",
+       "x": 60
+      },
+      {
+       "type": "shards",
+       "x": 60
+      },
+      {
+       "type": "m_cards",
+       "at": "body",
+       "x": 10,
+       "y": -60
+      }
+     ]
+    },
+    {
+     "sprite": "21_04",
+     "dur": 6,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -93,
+       -320,
+       364,
+       84
+      ],
+      [
+       -142,
+       -229,
+       434,
+       105
+      ],
+      [
+       -213,
+       -120,
+       289,
+       117
+      ]
+     ],
+     "push": [
+      -34,
+      -238,
+      68,
+      238
+     ]
+    },
+    {
+     "sprite": "21_04_character",
+     "dur": 20,
+     "state": "stand",
+     "inv": "none",
+     "phase": "recoil",
+     "hurt": [
+      [
+       -94,
+       -306,
+       225,
+       80
+      ],
+      [
+       -142,
+       -219,
+       254,
+       99
+      ],
+      [
+       -213,
+       -113,
+       289,
+       111
+      ]
+     ],
+     "push": [
+      -34,
+      -238,
+      68,
+      238
+     ]
+    },
+    {
+     "sprite": "21_02_character",
+     "dur": 6,
+     "state": "stand",
+     "inv": "none",
+     "phase": "recovery",
+     "hurt": [
+      [
+       -79,
+       -341,
+       154,
+       90
+      ],
+      [
+       -95,
+       -244,
+       163,
+       111
+      ],
+      [
+       -114,
+       -128,
+       167,
+       124
+      ]
+     ],
+     "push": [
+      -36,
+      -253,
+      72,
+      252
+     ]
+    }
+   ],
+   "damage": 60,
+   "hitstun": 20,
+   "blockstun": 18,
+   "hitstop": 15,
+   "cancel": [],
+   "knockdown": false,
+   "guard": "any",
+   "label": "EXジゼルスパイラル",
+   "category": "special",
+   "command": "月回転中にP",
+   "meterOnHit": 150,
+   "meterOnGuard": 50,
+   "guardDamage": 10,
+   "chip": 9,
+   "spawn": {
+    "move": "projectile_2_2",
+    "frame": 7
+   },
+   "note": "自分には攻撃判定なし。spawn.frame で飛び道具(22)を出す",
+   "source": "v7_21_push",
+   "cmd": {
+    "use": "followup",
+    "dir": "any",
+    "buttons": "P",
+    "air": false,
+    "range": ""
+   },
+   "hold": {
+    "button": "P",
+    "from": 1,
+    "to": 1,
+    "max": 60,
+    "levels": [
+     {
+      "at": 15,
+      "damage": 100,
+      "dist": 10,
+      "shot": {
+       "move": "projectile_2_2_2",
+       "count": 3
+      }
+     }
+    ]
+   }
+  },
+  "special_anti_air_set_2": {
+   "frames": [
+    {
+     "sprite": "23_02_character",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "phase": "raise",
+     "hurt": [
+      [
+       -80,
+       -347,
+       156,
+       92
+      ],
+      [
+       -97,
+       -248,
+       166,
+       114
+      ],
+      [
+       -117,
+       -132,
+       169,
+       128
+      ]
+     ],
+     "push": [
+      -38,
+      -255,
+      72,
+      254
+     ]
+    },
+    {
+     "sprite": "20-1",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -81,
+       -349,
+       157,
+       92
+      ],
+      [
+       -97,
+       -250,
+       173,
+       116
+      ],
+      [
+       -116,
+       -130,
+       170,
+       126
+      ]
+     ],
+     "push": [
+      -36,
+      -259,
+      74,
+      258
+     ]
+    },
+    {
+     "sprite": "20-2",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -79,
+       -341,
+       166,
+       107
+      ],
+      [
+       -95,
+       -244,
+       173,
+       120
+      ],
+      [
+       -114,
+       -128,
+       167,
+       124
+      ]
+     ],
+     "push": [
+      -36,
+      -253,
+      72,
+      252
+     ]
+    },
+    {
+     "sprite": "23_04_character",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "phase": "anti_air_hold",
+     "hit": [],
+     "hurt": [
+      [
+       -97,
+       -341,
+       208,
+       90
+      ],
+      [
+       -104,
+       -247,
+       152,
+       110
+      ],
+      [
+       -144,
+       -127,
+       225,
+       124
+      ]
+     ],
+     "push": [
+      -38,
+      -276,
+      79,
+      275
+     ]
+    },
+    {
+     "sprite": "23_05",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -84,
+       -480,
+       232,
+       251
+      ],
+      [
+       -132,
+       -222,
+       227,
+       217
+      ]
+     ],
+     "push": [
+      -27,
+      -295,
+      84,
+      294
+     ],
+     "hit": []
+    },
+    {
+     "sprite": "23_05",
+     "dur": 9,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -84,
+       -449,
+       404,
+       221
+      ],
+      [
+       -132,
+       -222,
+       227,
+       217
+      ]
+     ],
+     "push": [
+      -27,
+      -295,
+      84,
+      294
+     ],
+     "hit": [
+      [
+       27,
+       -586,
+       491,
+       571
+      ],
+      [
+       113,
+       -706,
+       403,
+       231
+      ],
+      [
+       41,
+       -632,
+       291,
+       229
+      ]
+     ],
+     "clash": [
+      [
+       27,
+       -585,
+       228,
+       557
+      ]
+     ],
+     "fx": [
+      {
+       "type": "ring",
+       "scale": 0.8,
+       "delay": 3
+      },
+      {
+       "type": "ring",
+       "y": 100,
+       "scale": 0.9,
+       "delay": 4
+      },
+      {
+       "type": "ring",
+       "y": 200,
+       "delay": 5
+      },
+      {
+       "type": "ring",
+       "y": -100,
+       "scale": 0.7,
+       "delay": 1
+      },
+      {
+       "type": "orbit",
+       "y": 200,
+       "delay": 5
+      },
+      {
+       "type": "orbit",
+       "y": 100,
+       "scale": 0.9,
+       "delay": 4
+      },
+      {
+       "type": "orbit",
+       "scale": 0.8,
+       "delay": 3
+      },
+      {
+       "type": "orbit",
+       "y": -100,
+       "scale": 0.7,
+       "delay": 1
+      },
+      {
+       "type": "orbit",
+       "y": -200,
+       "scale": 0.6
+      },
+      {
+       "type": "ring",
+       "y": -200,
+       "scale": 0.6
+      },
+      {
+       "type": "m_halfmoon",
+       "at": "body",
+       "x": 60,
+       "y": 80
+      }
+     ]
+    },
+    {
+     "sprite": "23_03",
+     "dur": 4,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -109,
+       -534,
+       229,
+       157
+      ],
+      [
+       -118,
+       -430,
+       236,
+       210
+      ],
+      [
+       -146,
+       -221,
+       228,
+       217
+      ]
+     ],
+     "push": [
+      -40,
+      -281,
+      80,
+      280
+     ]
+    },
+    {
+     "sprite": "23_05_character",
+     "dur": 1,
+     "state": "stand",
+     "inv": "none",
+     "phase": "anti_air_return",
+     "hurt": [
+      [
+       -79,
+       -280,
+       169,
+       73
+      ],
+      [
+       -86,
+       -200,
+       124,
+       91
+      ],
+      [
+       -119,
+       -105,
+       183,
+       101
+      ]
+     ],
+     "push": [
+      -34,
+      -239,
+      68,
+      238
+     ]
+    },
+    {
+     "sprite": "20-2",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -79,
+       -341,
+       317,
+       90
+      ],
+      [
+       -95,
+       -244,
+       337,
+       111
+      ],
+      [
+       -114,
+       -128,
+       167,
+       124
+      ]
+     ],
+     "push": [
+      -36,
+      -253,
+      72,
+      252
+     ]
+    },
+    {
+     "sprite": "20-1",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "hurt": [
+      [
+       -81,
+       -349,
+       157,
+       92
+      ],
+      [
+       -97,
+       -250,
+       258,
+       113
+      ],
+      [
+       -116,
+       -130,
+       170,
+       126
+      ]
+     ],
+     "push": [
+      -36,
+      -259,
+      74,
+      258
+     ]
+    },
+    {
+     "sprite": "23_02_character",
+     "dur": 2,
+     "state": "stand",
+     "inv": "none",
+     "phase": "raise",
+     "hurt": [
+      [
+       -80,
+       -347,
+       156,
+       92
+      ],
+      [
+       -97,
+       -248,
+       166,
+       114
+      ],
+      [
+       -117,
+       -132,
+       169,
+       128
+      ]
+     ],
+     "push": [
+      -38,
+      -255,
+      72,
+      254
+     ]
+    }
+   ],
+   "damage": 120,
+   "hitstun": 18,
+   "blockstun": 18,
+   "hitstop": 20,
+   "cancel": [],
+   "knockdown": false,
+   "guard": "any",
+   "label": "EXジゼルシェル",
+   "category": "special",
+   "command": "月回転中にK",
+   "meterOnHit": 150,
+   "meterOnGuard": 50,
+   "guardDamage": 10,
+   "chip": 10,
+   "source": "v7_23_upper",
+   "cmd": {
+    "use": "followup",
+    "dir": "any",
+    "buttons": "K",
+    "air": false,
+    "range": ""
+   },
+   "reactions": [
+    {
+     "type": "launch",
+     "height": 800,
+     "dist": 300,
+     "juggle": true,
+     "window": 60
+    }
+   ]
+  },
+  "projectile_2_2": {
+   "frames": [
+    {
+     "sprite": "22_rotation_000",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -138,
+       -83,
+       216,
+       181
+      ]
+     ],
+     "clash": [
+      [
+       -75,
+       -75,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      },
+      {
+       "type": "m_spark_m",
+       "when": "hit"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_001",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -164,
+       -92,
+       242,
+       188
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_002",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -154,
+       -99,
+       228,
+       198
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       146,
+       146
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_003",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -173,
+       -100,
+       241,
+       204
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       140,
+       140
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_004",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -164,
+       -100,
+       234,
+       199
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_005",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -143,
+       -102,
+       215,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       144,
+       144
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_006",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -173,
+       -106,
+       249,
+       206
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       148,
+       148
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_007",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -174,
+       -106,
+       252,
+       204
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_008",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -135,
+       -106,
+       212,
+       203
+      ]
+     ],
+     "clash": [
+      [
+       -75,
+       -75,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_009",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -108,
+       -105,
+       186,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_010",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -125,
+       -109,
+       199,
+       193
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       146,
+       146
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_011",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -120,
+       -107,
+       190,
+       192
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_012",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -129,
+       -107,
+       199,
+       199
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_013",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -123,
+       -99,
+       195,
+       189
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       144,
+       144
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_014",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -121,
+       -98,
+       197,
+       197
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       148,
+       148
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_015",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -118,
+       -102,
+       196,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_016",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -111,
+       -95,
+       184,
+       189
+      ]
+     ],
+     "clash": [
+      [
+       -70,
+       -70,
+       143,
+       143
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_017",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -112,
+       -105,
+       190,
+       214
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_018",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -111,
+       -97,
+       181,
+       191
+      ]
+     ],
+     "clash": [
+      [
+       -67,
+       -67,
+       137,
+       137
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_019",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -109,
+       -100,
+       177,
+       206
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       140,
+       140
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_020",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -116,
+       -99,
+       187,
+       210
+      ]
+     ],
+     "clash": [
+      [
+       -71,
+       -71,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_021",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -110,
+       -98,
+       182,
+       206
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       144,
+       144
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_022",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -117,
+       -99,
+       193,
+       204
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       148,
+       148
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_023",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -111,
+       -98,
+       189,
+       211
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_024",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -99,
+       -97,
+       176,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -75,
+       -75,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_025",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -101,
+       -97,
+       179,
+       212
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_026",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -101,
+       -84,
+       175,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       146,
+       146
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_027",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -106,
+       -82,
+       176,
+       193
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_028",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -98,
+       -86,
+       168,
+       194
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_029",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -105,
+       -90,
+       177,
+       196
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       144,
+       144
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_030",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -101,
+       -84,
+       177,
+       192
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       148,
+       148
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_031",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -103,
+       -91,
+       181,
+       190
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    }
+   ],
+   "damage": 85,
+   "hitstun": 23,
+   "blockstun": 19,
+   "hitstop": 8,
+   "speed": 18,
+   "cancel": [],
+   "knockdown": false,
+   "guard": "any",
+   "loop": true,
+   "label": "EXスパイラル",
+   "category": "projectile",
+   "command": "（月押し出しから発射）",
+   "clashPower": 2,
+   "cmd": {
+    "use": "none",
+    "dir": "any",
+    "buttons": "",
+    "air": false,
+    "range": ""
+   },
+   "reactions": [
+    {
+     "type": "launch",
+     "height": 220,
+     "dist": 80,
+     "juggle": true
+    }
+   ],
+   "meterOnHit": 50,
+   "meterOnGuard": 25,
+   "guardDamage": 10,
+   "hitPush": 70,
+   "guardPush": 100,
+   "hitCount": 2,
+   "noDelayWakeup": true
+  },
+  "projectile_2_2_2": {
+   "frames": [
+    {
+     "sprite": "22_rotation_000",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -138,
+       -83,
+       216,
+       181
+      ]
+     ],
+     "clash": [
+      [
+       -75,
+       -75,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      },
+      {
+       "type": "m_spark_m",
+       "when": "hit"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_001",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -164,
+       -92,
+       242,
+       188
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_002",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -154,
+       -99,
+       228,
+       198
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       146,
+       146
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_003",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -173,
+       -100,
+       241,
+       204
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       140,
+       140
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_004",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -164,
+       -100,
+       234,
+       199
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_005",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -143,
+       -102,
+       215,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       144,
+       144
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_006",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -173,
+       -106,
+       249,
+       206
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       148,
+       148
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_007",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -174,
+       -106,
+       252,
+       204
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_008",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -135,
+       -106,
+       212,
+       203
+      ]
+     ],
+     "clash": [
+      [
+       -75,
+       -75,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_009",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -108,
+       -105,
+       186,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_010",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -125,
+       -109,
+       199,
+       193
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       146,
+       146
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_011",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -120,
+       -107,
+       190,
+       192
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_012",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -129,
+       -107,
+       199,
+       199
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_013",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -123,
+       -99,
+       195,
+       189
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       144,
+       144
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_014",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -121,
+       -98,
+       197,
+       197
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       148,
+       148
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_015",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -118,
+       -102,
+       196,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_016",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -111,
+       -95,
+       184,
+       189
+      ]
+     ],
+     "clash": [
+      [
+       -70,
+       -70,
+       143,
+       143
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_017",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -112,
+       -105,
+       190,
+       214
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_018",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -111,
+       -97,
+       181,
+       191
+      ]
+     ],
+     "clash": [
+      [
+       -67,
+       -67,
+       137,
+       137
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_019",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -109,
+       -100,
+       177,
+       206
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       140,
+       140
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_020",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -116,
+       -99,
+       187,
+       210
+      ]
+     ],
+     "clash": [
+      [
+       -71,
+       -71,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_021",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -110,
+       -98,
+       182,
+       206
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       144,
+       144
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_022",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -117,
+       -99,
+       193,
+       204
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       148,
+       148
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_023",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -111,
+       -98,
+       189,
+       211
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_024",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -99,
+       -97,
+       176,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -75,
+       -75,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_025",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -101,
+       -97,
+       179,
+       212
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_026",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -101,
+       -84,
+       175,
+       202
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       146,
+       146
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_027",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -106,
+       -82,
+       176,
+       193
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_028",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -98,
+       -86,
+       168,
+       194
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       142,
+       142
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_029",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -105,
+       -90,
+       177,
+       196
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       144,
+       144
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_030",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -101,
+       -84,
+       177,
+       192
+      ]
+     ],
+     "clash": [
+      [
+       -72,
+       -72,
+       148,
+       148
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    },
+    {
+     "sprite": "22_rotation_031",
+     "dur": 2,
+     "state": "air",
+     "inv": "none",
+     "hit": [
+      [
+       -103,
+       -91,
+       181,
+       190
+      ]
+     ],
+     "clash": [
+      [
+       -74,
+       -74,
+       152,
+       152
+      ]
+     ],
+     "hurt": [],
+     "push": null,
+     "fx": [
+      {
+       "type": "trail",
+       "at": "body"
+      }
+     ]
+    }
+   ],
+   "damage": 85,
+   "hitstun": 23,
+   "blockstun": 19,
+   "hitstop": 8,
+   "speed": 24,
+   "cancel": [],
+   "knockdown": false,
+   "guard": "any",
+   "loop": true,
+   "label": "EXスパイラル2",
+   "category": "projectile",
+   "command": "（月押し出しから発射）",
+   "clashPower": 1,
+   "cmd": {
+    "use": "none",
+    "dir": "any",
+    "buttons": "",
+    "air": false,
+    "range": ""
+   },
+   "reactions": [
+    {
+     "type": "launch",
+     "holdF": 3,
+     "height": 120,
+     "dist": 80,
+     "juggle": true,
+     "window": 30
+    }
+   ],
+   "meterOnHit": 50,
+   "meterOnGuard": 25,
+   "guardDamage": 10,
+   "hitPush": 70,
+   "guardPush": 100,
+   "hitCount": 1
   }
  },
  "boxesPerFrame": true

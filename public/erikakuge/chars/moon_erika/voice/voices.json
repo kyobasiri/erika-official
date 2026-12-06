@@ -19,7 +19,14 @@
     "special_rush": "rush",
     "super_rush": "super",
     "throw_back_success": "throw_back",
-    "max_super": "max"
+    "max_super": "max",
+    "special_anti_air_2": "anti_air",
+    "special_rush_2": "rush",
+    "guard_cancel_attack": "kick_far",
+    "leap": "kick_2",
+    "special_anti_air_set_2": "anti_air_set",
+    "special_spin_2": "spin",
+    "special_push_2": "push"
   },
   "damage": "launch",
   "thrown": "thrown",
@@ -27,5 +34,15 @@
   "intro": "intro",
   "win": "win",
   "matchWin": "match_win",
-  "lose": "lose"
+  "lose": "lose",
+  "hold": {
+    "special_push_2": {
+      "charged": "push",
+      "tap": "push"
+    },
+    "special_push": {
+      "charged": "push",
+      "tap": "push"
+    }
+  }
 }

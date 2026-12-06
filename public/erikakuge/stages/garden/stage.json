@@ -1,0 +1,178 @@
+{
+  "name": "月夜の庭",
+  "base": "#0b1430",
+  "layers": [
+    {
+      "image": "far.webp",
+      "factor": 0.1,
+      "y": 0,
+      "shake": false
+    },
+    {
+      "image": "mid.webp",
+      "factor": 0.15,
+      "y": 80
+    },
+    {
+      "image": "near.webp",
+      "factor": 0.7,
+      "y": 660
+    },
+    {
+      "image": "floor.webp",
+      "factor": 1,
+      "y": 880
+    }
+  ],
+  "twinkles": {
+    "factor": 0.1,
+    "points": [
+      [
+        828,
+        86,
+        2
+      ],
+      [
+        951,
+        56,
+        2
+      ],
+      [
+        1091,
+        61,
+        2
+      ],
+      [
+        1019,
+        135,
+        2
+      ],
+      [
+        1700,
+        37,
+        2
+      ],
+      [
+        1390,
+        22,
+        2
+      ],
+      [
+        300,
+        40,
+        2
+      ],
+      [
+        560,
+        120,
+        2
+      ]
+    ]
+  },
+  "glints": {
+    "factor": 0.15,
+    "area": [
+      830,
+      770,
+      830,
+      50
+    ],
+    "count": 16,
+    "color": "rgba(255,225,160,ALPHA)"
+  },
+  "lamps": {
+    "factor": 0.7,
+    "points": [
+      [
+        361,
+        742,
+        6
+      ],
+      [
+        1585,
+        758,
+        4
+      ],
+      [
+        1862,
+        752,
+        6
+      ],
+      [
+        3735,
+        742,
+        6
+      ],
+      [
+        2511,
+        758,
+        4
+      ],
+      [
+        2234,
+        752,
+        6
+      ]
+    ],
+    "color": "rgba(255,215,140,ALPHA)",
+    "period": 120
+  },
+  "falls": {
+    "images": [
+      "props/petal_pink_01.png",
+      "props/petal_pink_02.png",
+      "props/petal_pink_03.png",
+      "props/petal_pink_04.png",
+      "props/petal_pink_05.png",
+      "props/petal_pink_06.png",
+      "props/petal_red_01.png",
+      "props/petal_red_02.png",
+      "props/petal_red_03.png",
+      "props/petal_red_04.png",
+      "props/petal_red_05.png",
+      "props/petal_red_06.png",
+      "props/petal_white_01.png",
+      "props/petal_white_02.png",
+      "props/petal_white_03.png",
+      "props/petal_white_04.png",
+      "props/petal_white_05.png",
+      "props/petal_white_06.png",
+      "props/flower_pink.png",
+      "props/flower_red.png",
+      "props/flower_white.png"
+    ],
+    "count": 26,
+    "scale": [
+      0.1,
+      0.18
+    ],
+    "speed": [
+      0.7,
+      1.5
+    ],
+    "drift": -0.4,
+    "sway": 28,
+    "factor": 0.8,
+    "alpha": 0.9
+  },
+  "hangs": [
+    {
+      "image": "props/chime_01.png",
+      "x": 420,
+      "y": -40,
+      "scale": 0.42,
+      "factor": 0.85,
+      "swing": 4,
+      "period": 170
+    },
+    {
+      "image": "props/chime_02.png",
+      "x": 2350,
+      "y": -60,
+      "scale": 0.42,
+      "factor": 0.85,
+      "swing": 4,
+      "period": 190
+    }
+  ]
+}

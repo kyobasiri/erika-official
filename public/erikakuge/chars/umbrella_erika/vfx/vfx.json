@@ -1,0 +1,106 @@
+{
+  "note": "傘エリカの絵のエフェクト。書き方は src/game/render/moonFx.ts の ImageFxDef。画像はコマを横1列に並べたもの（基準点はどのコマも同じ位置）。",
+  "effects": [
+    {
+      "id": "umb_pillar",
+      "name": "光の柱",
+      "note": "MAXなどの、とどめ（足元から立つ）",
+      "image": "umb_pillar.webp",
+      "cells": 6,
+      "cellW": 512,
+      "cellH": 576,
+      "pivotX": 256,
+      "pivotY": 560,
+      "frameTime": 4,
+      "size": 1.0,
+      "blend": "normal"
+    },
+    {
+      "id": "umb_swirl_flower",
+      "name": "花の渦",
+      "note": "回る技・対空",
+      "image": "umb_swirl_flower.webp",
+      "cells": 6,
+      "cellW": 544,
+      "cellH": 544,
+      "frameTime": 3,
+      "size": 0.8,
+      "blend": "normal"
+    },
+    {
+      "id": "umb_umbrella",
+      "name": "傘と月",
+      "note": "傘を開く技",
+      "image": "umb_umbrella.webp",
+      "cells": 6,
+      "cellW": 544,
+      "cellH": 544,
+      "frameTime": 3,
+      "size": 0.75,
+      "blend": "normal"
+    },
+    {
+      "id": "umb_swirl_snow",
+      "name": "雪の渦",
+      "note": "回る技・空中の技",
+      "image": "umb_swirl_snow.webp",
+      "cells": 6,
+      "cellW": 544,
+      "cellH": 544,
+      "frameTime": 3,
+      "size": 0.8,
+      "blend": "normal"
+    },
+    {
+      "id": "umb_slash",
+      "name": "三日月の斬撃",
+      "note": "傘を振る技の軌跡",
+      "image": "umb_slash.webp",
+      "cells": 6,
+      "cellW": 512,
+      "cellH": 512,
+      "frameTime": 2,
+      "size": 0.9,
+      "blend": "normal"
+    },
+    {
+      "id": "umb_spark",
+      "name": "火花（傘）",
+      "note": "当たったとき",
+      "image": "umb_spark.webp",
+      "cells": 6,
+      "cellW": 544,
+      "cellH": 544,
+      "frameTime": 2,
+      "size": 0.5,
+      "blend": "normal"
+    },
+    {
+      "id": "umb_dust",
+      "name": "砂けむり",
+      "note": "地面を突く・踏み込む（足元に置く）",
+      "image": "umb_dust.webp",
+      "cells": 6,
+      "cellW": 576,
+      "cellH": 224,
+      "pivotX": 288,
+      "pivotY": 208,
+      "frameTime": 3,
+      "size": 0.7,
+      "blend": "normal"
+    },
+    {
+      "id": "umb_shield",
+      "name": "傘の魔法陣",
+      "note": "構え・溜め・大技の発動（最後は自動で消える）",
+      "image": "umb_shield.webp",
+      "cells": 6,
+      "cellW": 544,
+      "cellH": 544,
+      "frameTime": 3,
+      "size": 0.9,
+      "blend": "normal",
+      "fadeOut": 8
+    }
+  ]
+}

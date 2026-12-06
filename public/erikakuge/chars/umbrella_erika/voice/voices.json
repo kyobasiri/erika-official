@@ -1,0 +1,47 @@
+{
+  "moves": {
+    "punch_near": "punch_near",
+    "punch_near_2": "punch_2",
+    "punch_far": "punch_far",
+    "kick_near": "kick_near",
+    "kick_far": "kick_far",
+    "crouch_punch": "crouch_punch",
+    "crouch_kick": "crouch_kick",
+    "jump_punch": "jump_punch",
+    "jump_kick": "jump_kick",
+    "punch_forward": "punch_forward",
+    "throw_success": "throw",
+    "throw_back_success": "throw_back",
+    "umbrella_thrust": "thrust",
+    "umbrella_rise": "rise",
+    "umbrella_stab": "crouch_kick",
+    "umbrella_drop": "drop",
+    "umbrella_float": "float",
+    "umbrella_slash": "slash",
+    "umbrella_max": "max",
+    "step_forward": "step",
+    "guard_cancel_attack": "punch_forward",
+    "lose": "lose",
+    "umbrella_stab_success": "stab",
+    "leap": "jump_kick",
+    "umbrella_drop_2": "drop",
+    "umbrella_float_2": "float",
+    "umbrella_rise_2": "rise",
+    "umbrella_thrust_2": "thrust_release",
+    "umbrella_stab_2": "crouch_kick",
+    "win": "win"
+  },
+  "damage": "damage",
+  "thrown": "damage",
+  "launch": "down",
+  "intro": "intro",
+  "win": "win",
+  "matchWin": "win",
+  "lose": "lose",
+  "hold": {
+    "umbrella_thrust": {
+      "charged": "thrust_release",
+      "tap": "thrust_release"
+    }
+  }
+}
