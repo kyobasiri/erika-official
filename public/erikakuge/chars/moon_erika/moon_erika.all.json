@@ -11306,10 +11306,10 @@
      ],
      "hit": [
       [
-       43,
-       -316,
-       108,
-       278
+       31,
+       -373,
+       120,
+       366
       ]
      ],
      "fx": [
@@ -11436,7 +11436,7 @@
    "guardDamage": 7,
    "chip": 0,
    "cancelWindow": {
-    "from": 12,
+    "from": 10,
     "to": 19,
     "on": "hitguard"
    },
@@ -17086,7 +17086,7 @@
    "frames": [
     {
      "sprite": "23_02_character",
-     "dur": 3,
+     "dur": 2,
      "state": "stand",
      "inv": "none",
      "phase": "raise",
@@ -17119,7 +17119,7 @@
     },
     {
      "sprite": "20-1",
-     "dur": 3,
+     "dur": 2,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -17151,7 +17151,7 @@
     },
     {
      "sprite": "20-2",
-     "dur": 3,
+     "dur": 2,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -17183,7 +17183,7 @@
     },
     {
      "sprite": "23_04_character",
-     "dur": 2,
+     "dur": 1,
      "state": "stand",
      "inv": "none",
      "phase": "anti_air_hold",
@@ -18963,7 +18963,8 @@
    "blockstun": 18,
    "hitstop": 15,
    "cancel": [
-    "super_rush"
+    "super_rush",
+    "max"
    ],
    "knockdown": false,
    "guard": "any",
@@ -22975,7 +22976,7 @@
   "max_super": {
    "label": "MAX超必殺（ジヘルオーバーヘッド）",
    "category": "max",
-   "command": "6+P+K+S（仮）",
+   "command": "2+P+K+S",
    "frames": [
     {
      "sprite": "52_scene_000",
@@ -24239,7 +24240,7 @@
    },
    "cmd": {
     "use": "normal",
-    "dir": "6",
+    "dir": "down",
     "buttons": "P+K+S",
     "air": false,
     "range": ""
@@ -28028,7 +28029,7 @@
       "dist": 10,
       "shot": {
        "move": "projectile_2_2_2",
-       "count": 3
+       "count": 5
       }
      }
     ]
@@ -29472,7 +29473,7 @@
      ]
     }
    ],
-   "damage": 85,
+   "damage": 65,
    "hitstun": 23,
    "blockstun": 19,
    "hitstop": 8,
@@ -29497,7 +29498,8 @@
      "type": "launch",
      "height": 220,
      "dist": 80,
-     "juggle": true
+     "juggle": true,
+     "window": 30
     }
    ],
    "meterOnHit": 50,
@@ -30475,11 +30477,11 @@
      ]
     }
    ],
-   "damage": 85,
+   "damage": 70,
    "hitstun": 23,
    "blockstun": 19,
    "hitstop": 8,
-   "speed": 24,
+   "speed": 36,
    "cancel": [],
    "knockdown": false,
    "guard": "any",
@@ -30497,7 +30499,7 @@
    },
    "reactions": [
     {
-     "type": "launch",
+     "type": "stagger",
      "holdF": 3,
      "height": 120,
      "dist": 80,

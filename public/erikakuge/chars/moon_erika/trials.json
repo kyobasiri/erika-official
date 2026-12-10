@@ -166,7 +166,92 @@
       },
       {
         "move": "max_super",
-        "cmd": "6+P+K+S"
+        "cmd": "2+P+K+S"
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "title": "EXトリガーから拾い直す",
+    "hint": "2K2発からEXジゼルトリガー（K+S）、回転中にPでEXスパイラル。当たったら近Kから拾って、近K 2段目からEXジゼルジャンプ（2+K+S）",
+    "setup": {
+      "meter": 2000
+    },
+    "steps": [
+      {
+        "move": "crouch_kick",
+        "label": "2K（しゃがみK）",
+        "cmd": "2+K"
+      },
+      {
+        "move": "crouch_kick",
+        "label": "2K",
+        "cmd": "2+K"
+      },
+      {
+        "move": "special_spin_2",
+        "cmd": "K+S"
+      },
+      {
+        "move": "special_push_2",
+        "cmd": "P（トリガー中に）"
+      },
+      {
+        "move": "kick_near",
+        "label": "近K",
+        "cmd": "K（近くで）"
+      },
+      {
+        "move": "kick_near_2",
+        "label": "近K 2段目",
+        "cmd": "K"
+      },
+      {
+        "move": "special_anti_air_2",
+        "cmd": "2+K+S"
+      }
+    ]
+  },
+  {
+    "level": 7,
+    "title": "画面端 EXスケートからMAX",
+    "hint": "画面端限定。近K 2段目からEXジゼルスケート（4+K+S）、落ちてくる所をジゼルトリガー（S）→ジゼルシェル（K）で拾う。ジゼルシェルが当たったら少し待って、相手が落ちてきた所で 4+S（早すぎると当たるのが遅れてMAXにつながらない）。当たったらすぐ 2+P+K+S",
+    "setup": {
+      "corner": true,
+      "meter": 3000,
+      "maxIn": true
+    },
+    "steps": [
+      {
+        "move": "kick_near",
+        "label": "近K",
+        "cmd": "K（近くで）"
+      },
+      {
+        "move": "kick_near_2",
+        "label": "近K 2段目",
+        "cmd": "K"
+      },
+      {
+        "move": "special_rush_2",
+        "cmd": "4+K+S"
+      },
+      {
+        "move": "special_spin",
+        "cmd": "S"
+      },
+      {
+        "move": "special_anti_air_set",
+        "cmd": "K（トリガー中に）"
+      },
+      {
+        "move": "special_rush",
+        "cmd": "4+S",
+        "wait": 50
+      },
+      {
+        "move": "max_super",
+        "cmd": "2+P+K+S"
       }
     ]
   }
