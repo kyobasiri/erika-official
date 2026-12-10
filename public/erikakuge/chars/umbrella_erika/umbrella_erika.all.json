@@ -6,8 +6,8 @@
   "hp": 1000,
   "standHeight": 360,
   "atlas": "atlas.json",
-  "walkForward": 3,
-  "walkBack": 2,
+  "walkForward": 2,
+  "walkBack": 1,
   "jumpPre": 4,
   "jumpAir": 38,
   "jumpLand": 3,
@@ -8029,7 +8029,8 @@
       -235,
       76,
       234
-     ]
+     ],
+     "mx": -80
     },
     {
      "sprite": "51-1",
@@ -8061,7 +8062,8 @@
       -226,
       76,
       225
-     ]
+     ],
+     "mx": -70
     },
     {
      "sprite": "51-2",
@@ -8093,10 +8095,44 @@
       -227,
       76,
       226
-     ]
+     ],
+     "mx": -70
     },
     {
      "sprite": "51-3",
+     "dur": 2,
+     "state": "stand",
+     "inv": "full",
+     "hurt": [
+      [
+       -60,
+       -340,
+       120,
+       98
+      ],
+      [
+       -68,
+       -242,
+       136,
+       122
+      ],
+      [
+       -60,
+       -120,
+       120,
+       120
+      ]
+     ],
+     "push": [
+      -38,
+      -272,
+      76,
+      272
+     ],
+     "mx": -100
+    },
+    {
+     "sprite": "51-4",
      "dur": 4,
      "state": "stand",
      "inv": "none",
@@ -8128,40 +8164,8 @@
      ]
     },
     {
-     "sprite": "51-4",
-     "dur": 3,
-     "state": "stand",
-     "inv": "none",
-     "hurt": [
-      [
-       -60,
-       -340,
-       120,
-       98
-      ],
-      [
-       -68,
-       -242,
-       136,
-       122
-      ],
-      [
-       -60,
-       -120,
-       120,
-       120
-      ]
-     ],
-     "push": [
-      -38,
-      -272,
-      76,
-      272
-     ]
-    },
-    {
      "sprite": "51-5",
-     "dur": 3,
+     "dur": 4,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -10361,10 +10365,10 @@
      ],
      "hit": [
       [
-       104,
-       -310,
-       167,
-       240
+       92,
+       -411,
+       203,
+       341
       ]
      ],
      "fx": [
@@ -10408,9 +10412,9 @@
      "hit": [
       [
        50,
-       -325,
-       164,
-       271
+       -404,
+       234,
+       350
       ]
      ],
      "newHit": true
@@ -10449,16 +10453,16 @@
      "hit": [
       [
        56,
-       -325,
-       179,
-       291
+       -411,
+       239,
+       377
       ]
      ],
      "newHit": true
     },
     {
      "sprite": "11-4",
-     "dur": 7,
+     "dur": 9,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -10490,7 +10494,7 @@
     },
     {
      "sprite": "11-1",
-     "dur": 5,
+     "dur": 7,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -10538,13 +10542,21 @@
    "chip": 0,
    "reactions": [
     {
-     "type": "stagger"
+     "type": "stagger",
+     "height": 100,
+     "dist": 10,
+     "juggle": true,
+     "window": 30
     },
     {
      "type": "stagger"
     },
     {
-     "type": "stagger"
+     "type": "launch",
+     "height": 220,
+     "dist": 80,
+     "juggle": true,
+     "window": 30
     }
    ],
    "cancelWindow": {
@@ -10555,10 +10567,10 @@
    "hits": [
     {},
     {
-     "damage": 15
+     "damage": 30
     },
     {
-     "damage": 20
+     "damage": 30
     }
    ],
    "hitPush": 20,
@@ -12046,7 +12058,7 @@
     },
     {
      "sprite": "15-3",
-     "dur": 3,
+     "dur": 4,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -12120,7 +12132,7 @@
     },
     {
      "sprite": "15-5",
-     "dur": 6,
+     "dur": 4,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -12153,7 +12165,7 @@
     },
     {
      "sprite": "15-6",
-     "dur": 4,
+     "dur": 3,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -14351,7 +14363,7 @@
    "command": "2+S",
    "cmd": {
     "use": "normal",
-    "dir": "2",
+    "dir": "down",
     "buttons": "S",
     "air": false,
     "range": ""
@@ -14456,7 +14468,7 @@
     },
     {
      "sprite": "21-3",
-     "dur": 3,
+     "dur": 2,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -14489,7 +14501,7 @@
     },
     {
      "sprite": "21-4",
-     "dur": 3,
+     "dur": 2,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -14554,10 +14566,10 @@
      ],
      "hit": [
       [
-       -71,
-       -493,
-       204,
-       180
+       -157,
+       -549,
+       348,
+       204
       ]
      ],
      "newHit": true,
@@ -14569,7 +14581,9 @@
        "type": "umb_spark",
        "when": "hit"
       }
-     ]
+     ],
+     "throw": [],
+     "mx": 40
     },
     {
      "sprite": "21-5",
@@ -14604,17 +14618,17 @@
      ],
      "hit": [
       [
-       -97,
-       -502,
-       258,
-       189
+       -157,
+       -549,
+       353,
+       206
       ]
      ],
      "throw": []
     },
     {
      "sprite": "21-6",
-     "dur": 8,
+     "dur": 6,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -14646,7 +14660,7 @@
     },
     {
      "sprite": "21-2",
-     "dur": 7,
+     "dur": 5,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -14679,7 +14693,7 @@
     },
     {
      "sprite": "21-1",
-     "dur": 6,
+     "dur": 4,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -14710,9 +14724,9 @@
      ]
     }
    ],
-   "damage": 100,
+   "damage": 120,
    "hitstun": 0,
-   "blockstun": 18,
+   "blockstun": 10,
    "hitstop": 10,
    "cancel": [
     "super",
@@ -14723,7 +14737,7 @@
    "meterOnHit": 100,
    "meterOnGuard": 25,
    "guardDamage": 10,
-   "chip": 10,
+   "chip": 8,
    "reactions": [
     {
      "type": "launch",
@@ -15253,7 +15267,8 @@
      "grab": {
       "x": 150,
       "y": 0
-     }
+     },
+     "mx": 20
     },
     {
      "sprite": "22-7",
@@ -15285,10 +15300,11 @@
       -283,
       84,
       282
-     ]
+     ],
+     "mx": 80
     }
    ],
-   "damage": 30,
+   "damage": 10,
    "hitstun": 40,
    "blockstun": 0,
    "hitstop": 0,
@@ -15305,7 +15321,8 @@
     }
    ],
    "loop": false,
-   "note": "足を崩して立ちくらいにする（仮：投げたあと少し有利）"
+   "note": "足を崩して立ちくらいにする（仮：投げたあと少し有利）",
+   "hitPush": 0
   },
   "umbrella_drop": {
    "label": "傘降ろし（中段：傘を頭上に掲げて地面に振り下ろす）",
@@ -15609,7 +15626,7 @@
    "command": "空中で 2+S",
    "cmd": {
     "use": "normal",
-    "dir": "2",
+    "dir": "down",
     "buttons": "S",
     "air": true,
     "range": ""
@@ -15715,7 +15732,7 @@
     },
     {
      "sprite": "24-3",
-     "dur": 2,
+     "dur": 4,
      "state": "air",
      "inv": "none",
      "hurt": [
@@ -15782,7 +15799,7 @@
     },
     {
      "sprite": "24-4",
-     "dur": 5,
+     "dur": 10,
      "state": "air",
      "inv": "none",
      "hurt": [
@@ -15992,7 +16009,7 @@
      "my": 4
     }
    ],
-   "damage": 80,
+   "damage": 120,
    "hitstun": 20,
    "blockstun": 20,
    "hitstop": 10,
@@ -17891,7 +17908,7 @@
      ]
     }
    ],
-   "damage": 100,
+   "damage": 155,
    "hitstun": 17,
    "blockstun": 12,
    "hitstop": 12,
@@ -17930,7 +17947,7 @@
    "command": "2+S",
    "cmd": {
     "use": "normal",
-    "dir": "2",
+    "dir": "down",
     "buttons": "K+S",
     "air": false,
     "range": ""
@@ -18294,7 +18311,7 @@
      ]
     }
    ],
-   "damage": 140,
+   "damage": 130,
    "hitstun": 0,
    "blockstun": 18,
    "hitstop": 10,
@@ -18605,7 +18622,7 @@
      ]
     }
    ],
-   "damage": 140,
+   "damage": 150,
    "hitstun": 20,
    "blockstun": 15,
    "hitstop": 10,
@@ -18621,11 +18638,12 @@
    "chip": 10,
    "reactions": [
     {
-     "type": "slam",
-     "bounce": 200,
+     "type": "launch",
+     "bounce": 400,
      "dist": 40,
      "juggle": true,
-     "window": 10
+     "window": 20,
+     "height": 400
     }
    ],
    "hitPush": 40,
@@ -18644,7 +18662,7 @@
    "command": "空中で 2+S",
    "cmd": {
     "use": "normal",
-    "dir": "2",
+    "dir": "down",
     "buttons": "K+S",
     "air": true,
     "range": ""
@@ -19035,7 +19053,7 @@
      "my": 4
     }
    ],
-   "damage": 100,
+   "damage": 170,
    "hitstun": 20,
    "blockstun": 35,
    "hitstop": 10,
@@ -19073,7 +19091,7 @@
    "ex": true
   },
   "umbrella_stab_2": {
-   "label": "傘刺し（コマンド投げ：相手の足に傘を刺して体勢を崩す）（複製）",
+   "label": "EX傘刺し",
    "category": "throw",
    "command": "6+S",
    "cmd": {
