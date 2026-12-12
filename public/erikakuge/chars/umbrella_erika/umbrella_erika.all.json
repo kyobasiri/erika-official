@@ -12,13 +12,13 @@
   "jumpAir": 38,
   "jumpLand": 3,
   "jumpHeight": 450,
-  "jumpForward": 320,
-  "jumpBack": 320,
+  "jumpForward": 600,
+  "jumpBack": 450,
   "superJumpAir": 42,
   "superJumpLand": 3,
-  "superJumpHeight": 500,
-  "superJumpForward": 580,
-  "superJumpBack": 400,
+  "superJumpHeight": 450,
+  "superJumpForward": 800,
+  "superJumpBack": 650,
   "nearGapP": 180,
   "nearGapK": 300,
   "autoCombo": {
@@ -12020,7 +12020,7 @@
       76,
       240
      ],
-     "mx": 30
+     "mx": 25
     },
     {
      "sprite": "15-2",
@@ -12054,7 +12054,7 @@
       238
      ],
      "hit": [],
-     "mx": 75
+     "mx": 120
     },
     {
      "sprite": "15-3",
@@ -12094,8 +12094,7 @@
        188,
        317
       ]
-     ],
-     "mx": 80
+     ]
     },
     {
      "sprite": "15-4",
@@ -12128,7 +12127,7 @@
       76,
       235
      ],
-     "mx": 10
+     "mx": 30
     },
     {
      "sprite": "15-5",
@@ -14951,7 +14950,7 @@
     },
     {
      "sprite": "22-10",
-     "dur": 7,
+     "dur": 10,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -14983,7 +14982,7 @@
     },
     {
      "sprite": "22-11",
-     "dur": 7,
+     "dur": 10,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -15015,7 +15014,7 @@
     },
     {
      "sprite": "22-12",
-     "dur": 7,
+     "dur": 10,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -15080,7 +15079,7 @@
    "frames": [
     {
      "sprite": "22-2",
-     "dur": 4,
+     "dur": 7,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -15098,7 +15097,7 @@
       ],
       [
        -23,
-       -134,
+       -128,
        138,
        134
       ]
@@ -15117,7 +15116,7 @@
     },
     {
      "sprite": "22-3",
-     "dur": 4,
+     "dur": 7,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -15154,7 +15153,7 @@
     },
     {
      "sprite": "22-4",
-     "dur": 5,
+     "dur": 8,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -15198,7 +15197,7 @@
     },
     {
      "sprite": "22-5",
-     "dur": 6,
+     "dur": 9,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -15235,7 +15234,7 @@
     },
     {
      "sprite": "22-6",
-     "dur": 8,
+     "dur": 3,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -15305,9 +15304,9 @@
     }
    ],
    "damage": 10,
-   "hitstun": 40,
+   "hitstun": 60,
    "blockstun": 0,
-   "hitstop": 0,
+   "hitstop": 20,
    "cancel": [],
    "knockdown": false,
    "guard": "unblockable",
@@ -15322,7 +15321,8 @@
    ],
    "loop": false,
    "note": "足を崩して立ちくらいにする（仮：投げたあと少し有利）",
-   "hitPush": 0
+   "hitPush": 0,
+   "guardPush": 40
   },
   "umbrella_drop": {
    "label": "傘降ろし（中段：傘を頭上に掲げて地面に振り下ろす）",
@@ -18546,7 +18546,8 @@
        "type": "umb_spark",
        "when": "hit"
       }
-     ]
+     ],
+     "mx": 80
     },
     {
      "sprite": "23-5",
@@ -18587,11 +18588,12 @@
        153
       ]
      ],
-     "throw": []
+     "throw": [],
+     "mx": 80
     },
     {
      "sprite": "23-6",
-     "dur": 13,
+     "dur": 9,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -18642,7 +18644,7 @@
      "bounce": 400,
      "dist": 40,
      "juggle": true,
-     "window": 20,
+     "window": 40,
      "height": 400
     }
    ],
@@ -19172,7 +19174,7 @@
      "sprite": "22-1",
      "dur": 2,
      "state": "stand",
-     "inv": "full",
+     "inv": "strike",
      "hurt": [
       [
        -57,
@@ -19281,7 +19283,7 @@
     },
     {
      "sprite": "22-10",
-     "dur": 9,
+     "dur": 8,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -19313,7 +19315,7 @@
     },
     {
      "sprite": "22-11",
-     "dur": 9,
+     "dur": 8,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -19345,7 +19347,7 @@
     },
     {
      "sprite": "22-12",
-     "dur": 9,
+     "dur": 8,
      "state": "stand",
      "inv": "none",
      "hurt": [

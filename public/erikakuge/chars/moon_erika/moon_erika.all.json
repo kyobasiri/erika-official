@@ -6,19 +6,19 @@
   "hp": 1000,
   "standHeight": 360,
   "atlas": "atlas.json",
-  "walkForward": 4,
-  "walkBack": 3,
+  "walkForward": 7,
+  "walkBack": 5,
   "jumpPre": 4,
   "jumpAir": 38,
   "jumpLand": 3,
   "jumpHeight": 450,
-  "jumpForward": 320,
-  "jumpBack": 320,
+  "jumpForward": 650,
+  "jumpBack": 500,
   "superJumpAir": 42,
   "superJumpLand": 3,
   "superJumpHeight": 500,
-  "superJumpForward": 580,
-  "superJumpBack": 400,
+  "superJumpForward": 1000,
+  "superJumpBack": 700,
   "nearGapP": 100,
   "nearGapK": 220,
   "autoCombo": {
@@ -10477,7 +10477,7 @@
    "frames": [
     {
      "sprite": "30",
-     "dur": 5,
+     "dur": 4,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -10505,11 +10505,12 @@
       -282,
       80,
       280
-     ]
+     ],
+     "mx": 70
     },
     {
      "sprite": "31",
-     "dur": 4,
+     "dur": 3,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -10531,11 +10532,12 @@
       -281,
       80,
       280
-     ]
+     ],
+     "mx": 70
     },
     {
      "sprite": "32",
-     "dur": 5,
+     "dur": 4,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -10557,11 +10559,12 @@
       -281,
       80,
       280
-     ]
+     ],
+     "mx": 70
     },
     {
      "sprite": "33",
-     "dur": 4,
+     "dur": 3,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -10583,7 +10586,8 @@
       -281,
       80,
       280
-     ]
+     ],
+     "mx": 80
     }
    ],
    "loop": false,
