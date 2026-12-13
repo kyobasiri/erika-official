@@ -1,16 +1,19 @@
 [
   {
     "level": 1,
-    "title": "飛び込みから傘突",
-    "hint": "前ジャンプの落ち際に P。着地して近P、当たったらすぐ S",
+    "title": "垂直ジャンプPから傘突",
+    "hint": "密着から垂直ジャンプ（8）して、落ち際に P。着地して近P、当たったらすぐ S",
     "setup": {
-      "gap": 300
+      "gap": 0
+    },
+    "demo": {
+      "jump": "up"
     },
     "steps": [
       {
         "move": "jump_punch",
         "label": "ジャンプP",
-        "cmd": "ジャンプ中に P"
+        "cmd": "垂直ジャンプ中に P"
       },
       {
         "move": "punch_near",
@@ -56,10 +59,11 @@
   },
   {
     "level": 3,
-    "title": "EX傘浮遊から傘一閃",
-    "hint": "前ジャンプの落ち際に 2+K+S（EX傘浮遊）。着地したら、相手が落ちてくるのを待って 2+S。当たったらすぐ S、当たったらすぐ 6+P+S",
+    "title": "EX傘浮遊から傘降ろし→傘一閃",
+    "hint": "前ジャンプの落ち際に 2+K+S（EX傘浮遊）。着地したら、相手が落ちてくるのを待って 2+S。当たったらすぐ 4+S（傘降ろし）、当たったらすぐ 6+P+S",
     "setup": {
-      "meter": 1500
+      "meter": 1500,
+      "gap": 300
     },
     "steps": [
       {
@@ -71,12 +75,12 @@
         "move": "umbrella_rise",
         "label": "傘上げ",
         "cmd": "2+S",
-        "wait": 42
+        "wait": 41
       },
       {
-        "move": "umbrella_thrust",
-        "label": "傘突",
-        "cmd": "S"
+        "move": "umbrella_drop",
+        "label": "傘降ろし",
+        "cmd": "4+S"
       },
       {
         "move": "umbrella_slash",
