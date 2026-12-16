@@ -1,5 +1,5 @@
 {
-  "name": "漁港の夜",
+  "name": "月待ちの港",
   "base": "#0b1430",
   "layers": [
     {
@@ -9,42 +9,393 @@
       "shake": false
     },
     {
-      "image": "mid.webp",
-      "factor": 0.293,
-      "y": 0
+      "image": "moonlight.webp",
+      "factor": 0.1,
+      "y": 0,
+      "shake": false,
+      "pulse": {
+        "period": 300,
+        "min": 0.72,
+        "max": 1
+      }
     },
     {
-      "image": "near.webp",
-      "factor": 0.7,
-      "y": 600
+      "image": "mid.webp",
+      "factor": 0.152,
+      "y": 63
     },
     {
       "image": "floor.webp",
       "factor": 1,
-      "y": 780
+      "y": 773
     }
   ],
-  "glints": {
-    "factor": 0.293,
-    "area": [
-      0,
-      600,
-      2299,
-      270
-    ],
-    "count": 24,
-    "color": "rgba(160,190,255,ALPHA)"
-  },
-  "lamps": {
-    "factor": 0.293,
+  "twinkles": {
+    "factor": 0.1,
     "points": [
       [
-        1986,
-        449,
-        5
+        190,
+        133,
+        2
+      ],
+      [
+        329,
+        271,
+        2
+      ],
+      [
+        362,
+        188,
+        2
+      ],
+      [
+        573,
+        22,
+        2
+      ],
+      [
+        586,
+        99,
+        2
+      ],
+      [
+        620,
+        103,
+        2
+      ],
+      [
+        643,
+        33,
+        2
+      ],
+      [
+        670,
+        310,
+        2
+      ],
+      [
+        672,
+        69,
+        2
+      ],
+      [
+        702,
+        27,
+        2
+      ],
+      [
+        710,
+        156,
+        2
+      ],
+      [
+        715,
+        330,
+        2
+      ],
+      [
+        754,
+        59,
+        2
+      ],
+      [
+        782,
+        106,
+        2
+      ],
+      [
+        856,
+        146,
+        2
+      ],
+      [
+        869,
+        188,
+        2
+      ],
+      [
+        891,
+        247,
+        2
+      ],
+      [
+        895,
+        62,
+        2
+      ],
+      [
+        946,
+        25,
+        2
+      ],
+      [
+        1002,
+        266,
+        2
+      ],
+      [
+        1070,
+        24,
+        2
+      ],
+      [
+        1114,
+        191,
+        2
+      ],
+      [
+        1205,
+        22,
+        2
+      ],
+      [
+        1369,
+        17,
+        2
+      ],
+      [
+        1465,
+        17,
+        2
+      ],
+      [
+        1512,
+        86,
+        2
+      ],
+      [
+        1538,
+        114,
+        2
+      ],
+      [
+        1578,
+        150,
+        2
+      ],
+      [
+        1595,
+        24,
+        2
+      ],
+      [
+        1630,
+        103,
+        2
+      ],
+      [
+        1645,
+        56,
+        2
+      ],
+      [
+        1671,
+        42,
+        2
+      ],
+      [
+        1715,
+        20,
+        2
+      ],
+      [
+        1757,
+        62,
+        2
+      ],
+      [
+        1866,
+        276,
+        2
+      ],
+      [
+        1876,
+        213,
+        2
+      ],
+      [
+        1928,
+        15,
+        2
+      ]
+    ]
+  },
+  "beams": [
+    {
+      "image": "props/harbor_lighthouse_beam.webp",
+      "x": 1776,
+      "y": 466,
+      "pivotX": 1000,
+      "pivotY": 128,
+      "scale": 0.7,
+      "factor": 0.152,
+      "period": 420,
+      "alpha": 0.85,
+      "after": 1
+    }
+  ],
+  "lamps": {
+    "factor": 0.152,
+    "points": [
+      [
+        1776,
+        466,
+        4
       ]
     ],
-    "color": "rgba(255,220,140,ALPHA)",
+    "color": "rgba(255,225,150,ALPHA)",
     "period": 90
+  },
+  "sparks": {
+    "images": [
+      "props/01_spark.webp",
+      "props/02_small_cluster.webp",
+      "props/03_wave_crest.webp",
+      "props/04_broken_wave.webp",
+      "props/05_scattered.webp",
+      "props/06_soft_flash.webp"
+    ],
+    "count": 14,
+    "area": [
+      0,
+      610,
+      2489,
+      240
+    ],
+    "factor": 0.4,
+    "scale": [
+      0.45,
+      0.9
+    ],
+    "period": [
+      150,
+      260
+    ],
+    "alpha": 0.8,
+    "after": 2
+  },
+  "floats": [
+    {
+      "image": "props/harbor_boat_01.webp",
+      "x": 229,
+      "y": 816,
+      "pivotX": 108,
+      "pivotY": 106,
+      "scale": 1,
+      "factor": 0.7,
+      "period": 318,
+      "bob": 2.0,
+      "phase": 0.0,
+      "after": 2
+    },
+    {
+      "image": "props/harbor_boat_02.webp",
+      "x": 780,
+      "y": 796,
+      "pivotX": 71,
+      "pivotY": 30,
+      "scale": 1,
+      "factor": 0.7,
+      "period": 264,
+      "bob": 1.5,
+      "phase": 1.4,
+      "after": 2
+    },
+    {
+      "image": "props/harbor_boat_03.webp",
+      "x": 1493,
+      "y": 820,
+      "pivotX": 108,
+      "pivotY": 98,
+      "scale": 1,
+      "factor": 0.7,
+      "period": 390,
+      "bob": 2.2,
+      "phase": 2.8,
+      "after": 2
+    },
+    {
+      "image": "props/harbor_boat_04.webp",
+      "x": 1905,
+      "y": 798,
+      "pivotX": 67,
+      "pivotY": 24,
+      "scale": 1,
+      "factor": 0.7,
+      "period": 294,
+      "bob": 1.4,
+      "phase": 4.2,
+      "after": 2
+    },
+    {
+      "image": "props/harbor_boat_02.webp",
+      "x": 2330,
+      "y": 770,
+      "pivotX": 71,
+      "pivotY": 30,
+      "scale": 1,
+      "factor": 0.7,
+      "period": 287,
+      "bob": 1.5,
+      "phase": 0.6,
+      "flip": true,
+      "after": 2
+    },
+    {
+      "image": "props/harbor_boat_04.webp",
+      "x": 2780,
+      "y": 790,
+      "pivotX": 67,
+      "pivotY": 24,
+      "scale": 1,
+      "factor": 0.7,
+      "period": 317,
+      "bob": 1.4,
+      "phase": 2.1,
+      "flip": true,
+      "after": 2
+    }
+  ],
+  "hangs": [
+    {
+      "image": "props/harbor_wood_frame.webp",
+      "x": 264,
+      "y": 0,
+      "scale": 1.243,
+      "factor": 1,
+      "swing": 0
+    },
+    {
+      "image": "props/windchime.webp",
+      "x": 410,
+      "y": 72,
+      "scale": 0.3,
+      "factor": 1,
+      "swing": 3,
+      "period": 210
+    }
+  ],
+  "falls": {
+    "images": [
+      "props/petal_01.webp",
+      "props/petal_02.webp",
+      "props/petal_03.webp",
+      "props/petal_04.webp",
+      "props/petal_05.webp",
+      "props/petal_06.webp"
+    ],
+    "count": 10,
+    "scale": [
+      0.09,
+      0.2
+    ],
+    "speed": [
+      0.15,
+      0.35
+    ],
+    "drift": -0.4,
+    "sway": 22,
+    "factor": 0.85,
+    "alpha": 0.75
   }
 }

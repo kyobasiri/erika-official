@@ -3,7 +3,7 @@
  "character": {
   "id": "moon_erika",
   "name": "ムーンエリカ",
-  "hp": 1000,
+  "hp": 1500,
   "standHeight": 360,
   "atlas": "atlas.json",
   "walkForward": 7,
@@ -28410,7 +28410,13 @@
       "dist": 10,
       "shot": {
        "move": "projectile_2_2_2",
-       "count": 5
+       "count": 3
+      },
+      "reaction": {
+       "height": 100,
+       "dist": 20,
+       "juggle": true,
+       "type": "launch"
       }
      }
     ]
@@ -30880,10 +30886,10 @@
    },
    "reactions": [
     {
-     "type": "stagger",
+     "type": "launch",
      "holdF": 3,
      "height": 120,
-     "dist": 80,
+     "dist": 30,
      "juggle": true,
      "window": 30
     }

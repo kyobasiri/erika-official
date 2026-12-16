@@ -3,7 +3,7 @@
  "character": {
   "id": "umbrella_erika",
   "name": "傘エリカ",
-  "hp": 1000,
+  "hp": 1500,
   "standHeight": 360,
   "atlas": "atlas.json",
   "walkForward": 2,
@@ -19,8 +19,8 @@
   "superJumpHeight": 450,
   "superJumpForward": 800,
   "superJumpBack": 650,
-  "nearGapP": 180,
-  "nearGapK": 300,
+  "nearGapP": 250,
+  "nearGapK": 320,
   "autoCombo": {
    "button": "P",
    "steps": [
@@ -15360,7 +15360,8 @@
    "loop": false,
    "note": "足を崩して立ちくらいにする（仮：投げたあと少し有利）",
    "hitPush": 0,
-   "guardPush": 40
+   "guardPush": 40,
+   "scalingAfter": 20
   },
   "umbrella_drop": {
    "label": "傘降ろし（中段：傘を頭上に掲げて地面に振り下ろす）",
@@ -15376,7 +15377,7 @@
    "frames": [
     {
      "sprite": "23",
-     "dur": 2,
+     "dur": 3,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -15408,7 +15409,7 @@
     },
     {
      "sprite": "23-1",
-     "dur": 7,
+     "dur": 8,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -15440,7 +15441,7 @@
     },
     {
      "sprite": "23-2",
-     "dur": 5,
+     "dur": 7,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -15500,11 +15501,21 @@
       -253,
       76,
       252
-     ]
+     ],
+     "hit": [
+      [
+       27,
+       -451,
+       208,
+       459
+      ]
+     ],
+     "throw": [],
+     "mx": 120
     },
     {
      "sprite": "23-4",
-     "dur": 2,
+     "dur": 1,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -15559,7 +15570,7 @@
     },
     {
      "sprite": "23-5",
-     "dur": 4,
+     "dur": 1,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -15600,7 +15611,7 @@
     },
     {
      "sprite": "23-6",
-     "dur": 16,
+     "dur": 14,
      "state": "stand",
      "inv": "none",
      "hurt": [
