@@ -16461,7 +16461,7 @@
      ]
     }
    ],
-   "damage": 200,
+   "damage": 400,
    "hitstun": 0,
    "blockstun": 24,
    "hitstop": 20,
@@ -16473,14 +16473,14 @@
    "meterOnHit": 0,
    "meterOnGuard": 0,
    "guardDamage": 10,
-   "chip": 30,
+   "chip": 40,
    "reactions": [
     {
      "type": "launch",
-     "height": 400,
+     "height": 100,
      "dist": 80,
      "juggle": true,
-     "window": 15
+     "window": 30
     },
     {
      "type": "launch",
@@ -16970,7 +16970,7 @@
      "throw": []
     }
    ],
-   "damage": 80,
+   "damage": 120,
    "hitstun": 30,
    "blockstun": 30,
    "hitstop": 12,
@@ -16980,7 +16980,7 @@
    "meterOnHit": 0,
    "meterOnGuard": 0,
    "guardDamage": 0,
-   "chip": 8,
+   "chip": 12,
    "reactions": [
     {
      "type": "hold",
@@ -17020,7 +17020,7 @@
     {},
     {},
     {
-     "damage": 60
+     "damage": 90
     },
     {
      "damage": 150
@@ -18422,7 +18422,7 @@
    "frames": [
     {
      "sprite": "23",
-     "dur": 2,
+     "dur": 3,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -18454,7 +18454,7 @@
     },
     {
      "sprite": "23-1",
-     "dur": 6,
+     "dur": 7,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -18486,7 +18486,7 @@
     },
     {
      "sprite": "23-2",
-     "dur": 4,
+     "dur": 6,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -18518,7 +18518,7 @@
     },
     {
      "sprite": "23-3",
-     "dur": 4,
+     "dur": 6,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -18546,7 +18546,16 @@
       -253,
       76,
       252
-     ]
+     ],
+     "hit": [
+      [
+       27,
+       -477,
+       224,
+       485
+      ]
+     ],
+     "throw": []
     },
     {
      "sprite": "23-4",
@@ -18561,7 +18570,7 @@
        91
       ],
       [
-       -81,
+       -79,
        -226,
        136,
        114
@@ -18582,9 +18591,9 @@
      "hit": [
       [
        27,
-       -218,
-       157,
-       226
+       -345,
+       179,
+       353
       ]
      ],
      "fx": [
@@ -18606,7 +18615,7 @@
     },
     {
      "sprite": "23-5",
-     "dur": 4,
+     "dur": 2,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -18638,9 +18647,9 @@
      "hit": [
       [
        27,
-       -145,
-       146,
-       153
+       -187,
+       158,
+       195
       ]
      ],
      "throw": [],
@@ -18706,8 +18715,8 @@
    "hitPush": 40,
    "guardPush": 60,
    "cancelWindow": {
-    "from": 20,
-    "to": 26,
+    "from": 19,
+    "to": 24,
     "on": "hit"
    },
    "ex": true,

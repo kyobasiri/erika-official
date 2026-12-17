@@ -101,6 +101,22 @@
       "size": 0.9,
       "blend": "normal",
       "fadeOut": 8
+    },
+    {
+      "id": "umb_max_aura",
+      "name": "MAXキャンセルの輪（傘・花・雪）",
+      "note": "MAXキャンセルで自動で出す（role: maxCancel）",
+      "image": "umb_max_aura.webp",
+      "cells": 3,
+      "cellW": 724,
+      "cellH": 724,
+      "pivotX": 362,
+      "pivotY": 640,
+      "frameTime": 5,
+      "size": 0.95,
+      "blend": "normal",
+      "fadeOut": 12,
+      "role": "maxCancel"
     }
   ]
 }
