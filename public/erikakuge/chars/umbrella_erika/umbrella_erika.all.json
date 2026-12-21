@@ -13483,7 +13483,7 @@
     },
     {
      "sprite": "19-5",
-     "dur": 30,
+     "dur": 29,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -13518,7 +13518,7 @@
      }
     }
    ],
-   "damage": 120,
+   "damage": 240,
    "hitstun": 0,
    "blockstun": 0,
    "hitstop": 0,
@@ -13709,7 +13709,7 @@
     },
     {
      "sprite": "19-9",
-     "dur": 36,
+     "dur": 42,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -13752,7 +13752,7 @@
      ]
     }
    ],
-   "damage": 120,
+   "damage": 240,
    "hitstun": 0,
    "blockstun": 0,
    "hitstop": 0,
@@ -16506,7 +16506,8 @@
     "to": 18,
     "on": "hit"
    },
-   "note": "斬った跡から雪が舞う（絵に描いてある）。暗転のあと一瞬で前へ抜ける（仮）"
+   "note": "斬った跡から雪が舞う（絵に描いてある）。暗転のあと一瞬で前へ抜ける（仮）",
+   "scalingAfter": 20
   },
   "umbrella_max": {
    "label": "MAX超必殺 傘五段回し（傘を突き出し→開いて3回転（雪・月・花）→突き上げて吹き飛ばす）",
@@ -18690,7 +18691,7 @@
    ],
    "damage": 150,
    "hitstun": 20,
-   "blockstun": 15,
+   "blockstun": 10,
    "hitstop": 10,
    "cancel": [
     "super",
@@ -18715,8 +18716,8 @@
    "hitPush": 40,
    "guardPush": 60,
    "cancelWindow": {
-    "from": 19,
-    "to": 24,
+    "from": 18,
+    "to": 26,
     "on": "hit"
    },
    "ex": true,

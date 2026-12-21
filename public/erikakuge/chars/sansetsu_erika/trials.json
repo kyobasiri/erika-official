@@ -1,0 +1,130 @@
+[
+ {
+  "level": 1,
+  "title": "近Kから中段突き",
+  "hint": "近K が当たったらもう一度 K（2段目）。2段目が当たったらすぐ S",
+  "setup": {},
+  "steps": [
+   {
+    "move": "kick_near",
+    "label": "近K",
+    "cmd": "K（近くで）"
+   },
+   {
+    "move": "kick_near_2",
+    "label": "近K 2段目",
+    "cmd": "K"
+   },
+   {
+    "move": "san_thrust",
+    "label": "三節棍中段突き",
+    "cmd": "S"
+   }
+  ]
+ },
+ {
+  "level": 2,
+  "title": "下段から中段突き",
+  "hint": "2Kは押しっぱなしにせず、2回押す。2回目の2Kが当たったらすぐ S",
+  "setup": {},
+  "steps": [
+   {
+    "move": "crouch_kick",
+    "label": "2K（しゃがみK）",
+    "cmd": "2+K"
+   },
+   {
+    "move": "crouch_kick",
+    "label": "2K",
+    "cmd": "2+K"
+   },
+   {
+    "move": "san_thrust",
+    "label": "三節棍中段突き",
+    "cmd": "S"
+   }
+  ]
+ },
+ {
+  "level": 3,
+  "title": "近Kから超必殺技",
+  "hint": "近K→近K 2段目。2段目が当たったらすぐ 2+P+S",
+  "setup": {
+   "meter": 1000
+  },
+  "steps": [
+   {
+    "move": "kick_near",
+    "label": "近K",
+    "cmd": "K（近くで）"
+   },
+   {
+    "move": "kick_near_2",
+    "label": "近K 2段目",
+    "cmd": "K"
+   },
+   {
+    "move": "san_super",
+    "label": "三節棍三回ぶったたき",
+    "cmd": "2+P+S"
+   }
+  ]
+ },
+ {
+  "level": 4,
+  "title": "EX中段突きから斜め打ち",
+  "hint": "近Pが当たったらすぐ K+S（EX中段突き）で浮かせ、落ちてくる所に 2+S",
+  "setup": {
+   "meter": 500
+  },
+  "steps": [
+   {
+    "move": "punch_near",
+    "label": "近P",
+    "cmd": "P（近くで）"
+   },
+   {
+    "move": "san_thrust_2",
+    "label": "EX中段突き",
+    "cmd": "K+S"
+   },
+   {
+    "move": "san_diag",
+    "label": "三節棍斜め打ち",
+    "cmd": "2+S",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "level": 5,
+  "title": "超必殺技からMAXまで",
+  "hint": "近K→近K 2段目→2+P+S。3回目のたたきつけが当たったらすぐ 2+P+K+S",
+  "setup": {
+   "meter": 2000,
+   "maxIn": true
+  },
+  "steps": [
+   {
+    "move": "kick_near",
+    "label": "近K",
+    "cmd": "K（近くで）"
+   },
+   {
+    "move": "kick_near_2",
+    "label": "近K 2段目",
+    "cmd": "K"
+   },
+   {
+    "move": "san_super",
+    "label": "三節棍三回ぶったたき",
+    "cmd": "2+P+S"
+   },
+   {
+    "move": "san_max",
+    "label": "三節棍乱れ打ち",
+    "cmd": "2+P+K+S"
+   }
+  ]
+ }
+]

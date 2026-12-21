@@ -1,0 +1,158 @@
+{
+ "name": "桃花仙境 ― 胡蝶の夜明け",
+ "base": "#f3d6c8",
+ "layers": [
+  {
+   "image": "far.webp",
+   "factor": 0.1,
+   "y": 0,
+   "shake": false
+  },
+  {
+   "image": "sunlight.webp",
+   "factor": 0.1,
+   "y": 0,
+   "shake": false,
+   "blend": "add",
+   "pulse": {
+    "period": 420,
+    "min": 0.42,
+    "max": 0.66
+   }
+  },
+  {
+   "image": "mid.webp",
+   "factor": 0.152,
+   "y": 70
+  },
+  {
+   "image": "near.webp",
+   "factor": 0.7,
+   "y": 690
+  },
+  {
+   "image": "floor.webp",
+   "factor": 1,
+   "y": 874
+  }
+ ],
+ "sparks": {
+  "images": [
+   "props/glow_01_spark.webp",
+   "props/glow_02_cluster.webp",
+   "props/glow_03_ripple.webp",
+   "props/glow_05_scattered.webp"
+  ],
+  "count": 12,
+  "area": [
+   60,
+   650,
+   1840,
+   190
+  ],
+  "factor": 0.1,
+  "scale": [
+   0.5,
+   1.0
+  ],
+  "period": [
+   100,
+   200
+  ],
+  "alpha": 0.75,
+  "after": 1
+ },
+ "floats": [
+  {
+   "image": "props/peach_tree.webp",
+   "x": 66,
+   "y": -64,
+   "pivotX": 0,
+   "pivotY": 0,
+   "scale": 0.921,
+   "factor": 0.4,
+   "period": 600,
+   "bob": 2,
+   "after": 1
+  },
+  {
+   "image": "props/butterfly_02.webp",
+   "x": 851,
+   "y": 630,
+   "pivotX": 128,
+   "pivotY": 128,
+   "scale": 0.305,
+   "factor": 0.76,
+   "period": 70,
+   "bob": 10,
+   "phase": 0.0,
+   "flip": false,
+   "after": 3
+  },
+  {
+   "image": "props/butterfly_04.webp",
+   "x": 977,
+   "y": 711,
+   "pivotX": 128,
+   "pivotY": 128,
+   "scale": 0.207,
+   "factor": 0.76,
+   "period": 83,
+   "bob": 10,
+   "phase": 1.3,
+   "flip": false,
+   "after": 3
+  },
+  {
+   "image": "props/butterfly_02.webp",
+   "x": 2194,
+   "y": 670,
+   "pivotX": 128,
+   "pivotY": 128,
+   "scale": 0.293,
+   "factor": 0.76,
+   "period": 96,
+   "bob": 10,
+   "phase": 2.6,
+   "flip": true,
+   "after": 3
+  },
+  {
+   "image": "props/butterfly_04.webp",
+   "x": 2319,
+   "y": 725,
+   "pivotX": 128,
+   "pivotY": 128,
+   "scale": 0.359,
+   "factor": 0.76,
+   "period": 109,
+   "bob": 10,
+   "phase": 3.9000000000000004,
+   "flip": true,
+   "after": 3
+  }
+ ],
+ "falls": {
+  "images": [
+   "props/petal_01.webp",
+   "props/petal_02.webp",
+   "props/petal_03.webp",
+   "props/petal_04.webp",
+   "props/petal_05.webp",
+   "props/petal_06.webp"
+  ],
+  "count": 12,
+  "scale": [
+   0.22,
+   0.4
+  ],
+  "speed": [
+   0.7,
+   1.4
+  ],
+  "drift": -0.5,
+  "sway": 22,
+  "factor": 0.8,
+  "alpha": 0.9
+ }
+}

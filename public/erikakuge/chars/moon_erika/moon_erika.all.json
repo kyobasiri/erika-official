@@ -14615,7 +14615,7 @@
      }
     }
    ],
-   "damage": 120,
+   "damage": 240,
    "hitstun": 0,
    "blockstun": 0,
    "hitstop": 0,
@@ -14921,7 +14921,7 @@
      ]
     }
    ],
-   "damage": 120,
+   "damage": 240,
    "hitstun": 0,
    "blockstun": 0,
    "hitstop": 0,
@@ -20324,7 +20324,8 @@
     "from": 8,
     "length": 15,
     "all": true
-   }
+   },
+   "scalingAfter": 20
   },
   "hit_stand": {
    "frames": [
@@ -24612,7 +24613,7 @@
    "meterOnGuard": 0,
    "guardDamage": 0,
    "source": "v11_52_max_20_start",
-   "note": "場面画像81枚（月を合成済み）。降ってくる月の判定はコードで飛び道具として出す想定のため、ここでは攻撃判定なし",
+   "note": "場面画像81枚（月を合成済み）。降ってくる月の判定はコードで飛び道具として出す想定のため、ここでは攻���判定なし",
    "superFreeze": {
     "from": 19,
     "length": 30,
