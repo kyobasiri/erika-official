@@ -11306,7 +11306,7 @@
    ],
    "damage": 40,
    "hitstun": 15,
-   "blockstun": 10,
+   "blockstun": 11,
    "hitstop": 10,
    "cancel": [
     "special",
@@ -12023,7 +12023,8 @@
    "hitstop": 10,
    "cancel": [
     "special",
-    "max_super"
+    "max",
+    "super"
    ],
    "knockdown": false,
    "guard": "any",
@@ -14275,10 +14276,10 @@
      "inv": "none",
      "throw": [
       [
-       4,
+       -39,
        -348,
-       106,
-       337
+       196,
+       348
       ]
      ],
      "hurt": [
@@ -19362,7 +19363,7 @@
      "height": 235,
      "dist": 675,
      "juggle": true,
-     "window": 24
+     "window": 35
     }
    ],
    "cmd": {
@@ -25719,7 +25720,7 @@
     },
     {
      "sprite": "24v8_07",
-     "dur": 10,
+     "dur": 6,
      "state": "air",
      "inv": "none",
      "phase": "apex",
@@ -25754,7 +25755,7 @@
     },
     {
      "sprite": "24v8_11",
-     "dur": 5,
+     "dur": 4,
      "state": "air",
      "inv": "none",
      "phase": "fall",
@@ -25794,7 +25795,7 @@
     },
     {
      "sprite": "24v8_12",
-     "dur": 4,
+     "dur": 3,
      "state": "air",
      "inv": "none",
      "phase": "fall",
@@ -25829,7 +25830,7 @@
     },
     {
      "sprite": "24v8_13",
-     "dur": 3,
+     "dur": 2,
      "state": "air",
      "inv": "none",
      "phase": "fall_recovery",
@@ -25863,7 +25864,7 @@
     },
     {
      "sprite": "24v8_14",
-     "dur": 2,
+     "dur": 1,
      "state": "air",
      "inv": "none",
      "phase": "near_ground",
@@ -25898,7 +25899,7 @@
     },
     {
      "sprite": "24v8_15",
-     "dur": 2,
+     "dur": 1,
      "state": "stand",
      "inv": "none",
      "phase": "landing",
@@ -25932,7 +25933,7 @@
     },
     {
      "sprite": "24v8_16",
-     "dur": 7,
+     "dur": 5,
      "state": "stand",
      "inv": "none",
      "phase": "recovery",
@@ -25991,10 +25992,11 @@
      "window": 20
     },
     {
-     "type": "blowback",
-     "height": 240,
-     "dist": 320,
-     "juggle": false
+     "type": "launch",
+     "height": 400,
+     "dist": 360,
+     "juggle": true,
+     "window": 60
     }
    ],
    "cmd": {
