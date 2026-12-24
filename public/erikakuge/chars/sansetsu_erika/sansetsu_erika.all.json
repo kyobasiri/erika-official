@@ -62,7 +62,7 @@
     64,
     255
    ],
-   "scale": 85
+   "scale": 88
   },
   "02_02": {
    "hurt": [
@@ -120,7 +120,7 @@
     66,
     261
    ],
-   "scale": 87
+   "scale": 88
   },
   "02_04": {
    "hurt": [
@@ -149,7 +149,7 @@
     66,
     261
    ],
-   "scale": 87
+   "scale": 89
   },
   "30_01": {
    "hurt": [
@@ -4384,7 +4384,7 @@
     64,
     255
    ],
-   "scale": 85
+   "scale": 86
   },
   "16_02": {
    "hurt": [
@@ -14741,7 +14741,7 @@
      "fx": [
       {
        "type": "san_kick",
-       "scale": 0.453,
+       "scale": 1.4,
        "when": "always",
        "at": "hit"
       },
@@ -14812,6 +14812,15 @@
        482,
        359
       ]
+     ],
+     "fx": [
+      {
+       "type": "san_dive",
+       "when": "hit",
+       "rot": 45,
+       "y": -200,
+       "x": 30
+      }
      ]
     },
     {
@@ -19248,7 +19257,7 @@
     },
     {
      "sprite": "21_07",
-     "dur": 3,
+     "dur": 2,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -19281,7 +19290,7 @@
     },
     {
      "sprite": "21_08",
-     "dur": 5,
+     "dur": 4,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -19313,7 +19322,7 @@
     },
     {
      "sprite": "21_09",
-     "dur": 6,
+     "dur": 5,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -19345,7 +19354,7 @@
     },
     {
      "sprite": "21_10",
-     "dur": 6,
+     "dur": 5,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -19411,7 +19420,7 @@
    "reactions": [
     {
      "type": "launch",
-     "height": 500,
+     "height": 750,
      "dist": 80,
      "juggle": true,
      "window": 80
@@ -19654,7 +19663,7 @@
     },
     {
      "sprite": "21_07",
-     "dur": 2,
+     "dur": 5,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -19687,7 +19696,7 @@
     },
     {
      "sprite": "21_08",
-     "dur": 4,
+     "dur": 7,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -19719,7 +19728,7 @@
     },
     {
      "sprite": "21_09",
-     "dur": 5,
+     "dur": 8,
      "state": "stand",
      "inv": "none",
      "hurt": [
@@ -19751,7 +19760,7 @@
     },
     {
      "sprite": "21_10",
-     "dur": 3,
+     "dur": 6,
      "state": "stand",
      "inv": "none",
      "hurt": [
