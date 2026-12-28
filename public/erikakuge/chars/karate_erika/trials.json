@@ -25,18 +25,18 @@
  {
   "level": 2,
   "title": "下段から浮かせて昇竜脚",
-  "hint": "2Kは押しっぱなしにせず、2回押す。2回目が当たったらすぐ 1か3+S（空中回し蹴り）。着地したら 2+S で拾う",
+  "hint": "1+K は押しっぱなしにせず、2回押す。2回目が当たったらすぐ 1か3+S（空中回し蹴り）。着地したら 2+S で拾う",
   "setup": {},
   "steps": [
    {
     "move": "crouch_kick",
     "label": "小足",
-    "cmd": "2+K"
+    "cmd": "1+K"
    },
    {
     "move": "crouch_kick",
     "label": "小足",
-    "cmd": "2+K"
+    "cmd": "1+K"
    },
    {
     "move": "spin_kick",
@@ -52,17 +52,21 @@
  },
  {
   "level": 3,
-  "title": "遠Pから疾風七連脚",
-  "hint": "キャンセルではなく目押し。遠Pの動きが終わる少し前に 6+P+S を押しておくと、動けるようになった瞬間に出る",
+  "title": "しゃがみ中パンチから超必殺",
+  "hint": "しゃがみ中パンチは、1発目が終わる少し前にもう一度押すと続けて当たる。2発目が当たったらすぐ 6+P+S",
   "setup": {
-   "gap": 380,
    "meter": 1000
   },
   "steps": [
    {
-    "move": "punch_far",
-    "label": "遠P",
-    "cmd": "P（離れて）"
+    "move": "crouch_punch_mid",
+    "label": "しゃがみ中パンチ",
+    "cmd": "1か3+P"
+   },
+   {
+    "move": "crouch_punch_mid",
+    "label": "しゃがみ中パンチ",
+    "cmd": "1か3+P"
    },
    {
     "move": "gale_super",
@@ -73,10 +77,57 @@
  },
  {
   "level": 4,
-  "title": "上向き掌底から昇竜脚2回",
-  "hint": "6+S の突きが当たったら K で上向き掌底。相手が落ちてくるのを待って 2+K+S（EX昇竜脚）、着地したらもう一度 2+S",
+  "title": "掌底で浮かせて対空で拾う",
+  "hint": "突きが当たったら S で上向き掌底。高く浮くので、顔の高さまで落ちてくるのを待って 2+P。当たったらすぐ 2+S",
   "setup": {
    "meter": 500
+  },
+  "steps": [
+   {
+    "move": "crouch_kick",
+    "label": "小足",
+    "cmd": "1+K"
+   },
+   {
+    "move": "crouch_kick",
+    "label": "小足",
+    "cmd": "1+K"
+   },
+   {
+    "move": "spin_kick_2",
+    "label": "EX空中回し蹴り",
+    "cmd": "1か3+K+S"
+   },
+   {
+    "move": "gale_thrust",
+    "label": "風打ち込み突き",
+    "cmd": "6+S"
+   },
+   {
+    "move": "gale_rise",
+    "label": "上向き掌底",
+    "cmd": "S"
+   },
+   {
+    "move": "crouch_punch",
+    "label": "しゃがみアッパー",
+    "cmd": "2+P",
+    "wait": 43
+   },
+   {
+    "move": "rising_kick",
+    "label": "昇竜脚",
+    "cmd": "2+S"
+   }
+  ]
+ },
+ {
+  "level": 5,
+  "title": "掌底・大足・3連撃からMAX",
+  "hint": "掌底のあとはすぐ 3+K（大足）、続けて 4+S。3連撃の2回目の S は少し待ち、3回目はすぐ。超必殺の最後の蹴り上げが当たったら 2+P+K+S",
+  "setup": {
+   "meter": 2000,
+   "maxIn": true
   },
   "steps": [
    {
@@ -97,67 +148,49 @@
    {
     "move": "gale_rise",
     "label": "上向き掌底",
-    "cmd": "K"
-   },
-   {
-    "move": "rising_kick_2",
-    "label": "EX昇竜脚",
-    "cmd": "2+K+S",
-    "wait": 47
-   },
-   {
-    "move": "rising_kick",
-    "label": "昇竜脚",
-    "cmd": "2+S",
-    "wait": 78
-   }
-  ]
- },
- {
-  "level": 5,
-  "title": "大足で拾って昇竜脚2回",
-  "hint": "空中回し蹴りで浮かせ、着地したらすぐ 1+K（大足）。大足のあとすぐ 2+K+S（EX昇竜脚）、着地したら 2+S",
-  "setup": {
-   "meter": 500
-  },
-  "steps": [
-   {
-    "move": "crouch_kick",
-    "label": "小足",
-    "cmd": "2+K"
-   },
-   {
-    "move": "crouch_kick",
-    "label": "小足",
-    "cmd": "2+K"
-   },
-   {
-    "move": "spin_kick",
-    "label": "空中回し蹴り",
-    "cmd": "1か3+S"
+    "cmd": "S"
    },
    {
     "move": "crouch_kick_big",
     "label": "大足",
-    "cmd": "1+K"
+    "cmd": "3+K"
    },
    {
-    "move": "rising_kick_2",
-    "label": "EX昇竜脚",
-    "cmd": "2+K+S"
+    "move": "triple_1",
+    "label": "3連撃",
+    "cmd": "4+S",
+    "wait": 21
    },
    {
-    "move": "rising_kick",
-    "label": "昇竜脚",
-    "cmd": "2+S",
-    "wait": 79
+    "move": "triple_2",
+    "label": "3連撃 2段目",
+    "cmd": "S",
+    "wait": 23
+   },
+   {
+    "move": "triple_3",
+    "label": "3連撃 3段目",
+    "cmd": "S",
+    "wait": 13
+   },
+   {
+    "move": "gale_super",
+    "label": "疾風七連脚",
+    "cmd": "6+P+S",
+    "wait": 17
+   },
+   {
+    "move": "gale_max",
+    "label": "風の一撃",
+    "cmd": "2+P+K+S",
+    "wait": 147
    }
   ]
  },
  {
   "level": 6,
   "title": "3連撃からMAXまで",
-  "hint": "6+K で浮かせたら、落ちてくるのを待って 4+S。2回目の S は少し待ち、3回目はすぐ。踵落としではずんだら少し待って 6+P+S、最後の蹴り上げが当たったら 2+P+K+S",
+  "hint": "6+K で浮かせたら、落ちてくるのを待って 4+S。2回目の S は少し待ち、3回目はすぐ。踵落としではずんだら 6+P+S、最後の蹴り上げが当たったら 2+P+K+S",
   "setup": {
    "meter": 2500,
    "maxIn": true
@@ -166,12 +199,12 @@
    {
     "move": "crouch_kick",
     "label": "小足",
-    "cmd": "2+K"
+    "cmd": "1+K"
    },
    {
     "move": "crouch_kick",
     "label": "小足",
-    "cmd": "2+K"
+    "cmd": "1+K"
    },
    {
     "move": "spin_kick_2",
@@ -187,7 +220,7 @@
     "move": "triple_1",
     "label": "3連撃",
     "cmd": "4+S",
-    "wait": 43
+    "wait": 41
    },
    {
     "move": "triple_2",
@@ -199,19 +232,19 @@
     "move": "triple_3",
     "label": "3連撃 3段目",
     "cmd": "S",
-    "wait": 12
+    "wait": 13
    },
    {
     "move": "gale_super",
     "label": "疾風七連脚",
     "cmd": "6+P+S",
-    "wait": 30
+    "wait": 17
    },
    {
     "move": "gale_max",
     "label": "風の一撃",
     "cmd": "2+P+K+S",
-    "wait": 146
+    "wait": 147
    }
   ]
  }
