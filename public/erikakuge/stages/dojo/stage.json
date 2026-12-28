@@ -1,0 +1,62 @@
+{
+  "name": "紅蓮天翔 ― 黄金銀杏の山頂道場",
+  "base": "#24203c",
+  "layers": [
+    {
+      "image": "far.webp",
+      "factor": 0.1,
+      "y": 0,
+      "shake": false
+    },
+    {
+      "image": "sunlight.webp",
+      "factor": 0.1,
+      "y": 0,
+      "shake": false,
+      "blend": "add",
+      "pulse": {
+        "period": 420,
+        "min": 0.42,
+        "max": 0.66
+      }
+    },
+    {
+      "image": "mid.webp",
+      "factor": 0.152,
+      "y": 0
+    },
+    {
+      "image": "near.webp",
+      "factor": 0.7,
+      "y": 690
+    },
+    {
+      "image": "floor.webp",
+      "factor": 1,
+      "y": 874
+    }
+  ],
+  "falls": {
+    "images": [
+      "props/ginkgo_01.webp",
+      "props/ginkgo_02.webp",
+      "props/ginkgo_03.webp",
+      "props/ginkgo_04.webp",
+      "props/ginkgo_05.webp",
+      "props/ginkgo_06.webp"
+    ],
+    "count": 21,
+    "scale": [
+      0.12,
+      0.26
+    ],
+    "speed": [
+      0.7,
+      1.4
+    ],
+    "drift": 0.48,
+    "sway": 31,
+    "factor": 0.8,
+    "alpha": 0.9
+  }
+}
